@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T12:32:59.379Z",
+  "title": "Design System: Eashaan Manohar",
+  "extensions": {
+    "colorMeta": {
+      "orange": {
+        "role": "primary",
+        "displayName": "Burnt Title Orange",
+        "canonical": "oklch(62.2% 0.171 40)",
+        "tonalRamp": [
+          "#1B0300",
+          "#480800",
+          "#7C0900",
+          "#A72B00",
+          "#CD5018",
+          "#F27444",
+          "#FFAC8D",
+          "#FFE5D7"
+        ]
+      },
+      "ochre": {
+        "role": "secondary",
+        "displayName": "Kiln Ochre",
+        "canonical": "oklch(64.2% 0.132 66)",
+        "tonalRamp": [
+          "#150700",
+          "#3C1A00",
+          "#672E00",
+          "#8E4A00",
+          "#B16A00",
+          "#D48C3A",
+          "#EABA89",
+          "#FFEAD5"
+        ]
+      },
+      "midnight": {
+        "role": "secondary",
+        "displayName": "Projector Midnight",
+        "canonical": "oklch(39.5% 0.046 237)",
+        "tonalRamp": [
+          "#060C10",
+          "#172630",
+          "#2B4353",
+          "#456275",
+          "#648295",
+          "#85A3B7",
+          "#B3C7D5",
+          "#E7F0F6"
+        ]
+      },
+      "olive": {
+        "role": "secondary",
+        "displayName": "Field Olive",
+        "canonical": "oklch(46.4% 0.043 100)",
+        "tonalRamp": [
+          "#0C0B06",
+          "#272416",
+          "#444029",
+          "#635F42",
+          "#827E61",
+          "#A4A082",
+          "#C8C5B1",
+          "#F0EFE6"
+        ]
+      },
+      "accent": {
+        "role": "tertiary",
+        "displayName": "Ledger Rust",
+        "canonical": "oklch(49.8% 0.150 38)",
+        "tonalRamp": [
+          "#190401",
+          "#450E00",
+          "#761800",
+          "#A03409",
+          "#C55733",
+          "#EA7A56",
+          "#FBAF96",
+          "#FFE6DA"
+        ]
+      },
+      "data-warm": {
+        "role": "tertiary",
+        "displayName": "Data Warm",
+        "canonical": "oklch(57.1% 0.160 40)",
+        "tonalRamp": [
+          "#1A0400",
+          "#470B00",
+          "#791300",
+          "#A33100",
+          "#C95424",
+          "#EE784B",
+          "#FEAE90",
+          "#FFE5D8"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Print Ink",
+        "canonical": "oklch(18.4% 0.005 67)",
+        "tonalRamp": [
+          "#0C0B0A",
+          "#252422",
+          "#413F3D",
+          "#605D5B",
+          "#7F7D7A",
+          "#A19E9B",
+          "#C5C4C2",
+          "#EFEEED"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Bone Stock",
+        "canonical": "oklch(92.7% 0.028 86)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#28241B",
+          "#463F30",
+          "#655D4C",
+          "#857C6A",
+          "#A69E8B",
+          "#C9C4B7",
+          "#F1EEE9"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground (light)",
+        "canonical": "oklch(92.7% 0.028 86)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#28241B",
+          "#463F30",
+          "#655D4C",
+          "#857C6A",
+          "#A69E8B",
+          "#C9C4B7",
+          "#F1EEE9"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Sheet",
+        "canonical": "oklch(95.9% 0.018 86)",
+        "tonalRamp": [
+          "#0C0B09",
+          "#26241E",
+          "#443F36",
+          "#625D52",
+          "#827D71",
+          "#A39E92",
+          "#C7C4BC",
+          "#F0EEEB"
+        ]
+      },
+      "fg-2": {
+        "role": "neutral",
+        "displayName": "Ink Two",
+        "canonical": "oklch(42.1% 0.019 73)",
+        "tonalRamp": [
+          "#0D0B09",
+          "#27231E",
+          "#453E36",
+          "#645C52",
+          "#847C71",
+          "#A69D92",
+          "#C9C3BB",
+          "#F1EEEB"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Ink Three",
+        "canonical": "oklch(49.4% 0.025 76)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#28231C",
+          "#473E33",
+          "#665C4E",
+          "#867C6D",
+          "#A79D8E",
+          "#CAC3B9",
+          "#F1EEE9"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(80.9% 0.042 85)",
+        "tonalRamp": [
+          "#0D0B06",
+          "#2A2316",
+          "#493E28",
+          "#695C42",
+          "#897C61",
+          "#AA9D81",
+          "#CCC3B1",
+          "#F2EEE6"
+        ]
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Ground (dark theme)"
+      },
+      "sheet-dark": {
+        "role": "neutral",
+        "displayName": "Sheet (dark theme)"
+      },
+      "fg-2-dark": {
+        "role": "neutral",
+        "displayName": "Ink Two (dark theme)"
+      },
+      "ink-3-dark": {
+        "role": "neutral",
+        "displayName": "Ink Three (dark theme)"
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark theme)"
+      },
+      "accent-dark": {
+        "role": "tertiary",
+        "displayName": "Ledger Rust (dark theme)"
+      },
+      "data-cool-dark": {
+        "role": "tertiary",
+        "displayName": "Data Cool (dark theme)"
+      },
+      "data-warm-dark": {
+        "role": "tertiary",
+        "displayName": "Data Warm (dark theme)"
+      },
+      "end-black-dark": {
+        "role": "neutral",
+        "displayName": "End Credits Black (dark theme)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero name only, bone on orange, cut letters; second line indented .42em and tilted -1.4deg."
+      },
+      "act-title": {
+        "displayName": "Act Title",
+        "purpose": "The one word on each act field, cut letters."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Project title cards, role titles, quiet section heads."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Demo heads, community, facets, in-the-works entries."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Measured values on spec sheets and demo metrics."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, nav, segments, stacks, credit roles, status credits. Always uppercase."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text at 60 to 74ch."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Thesis, section openers, act subtitles."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Machine output only: logs, ladders, tapes, timestamps, terminal."
+      }
+    },
+    "textures": [
+      {
+        "name": "grain",
+        "value": "SVG feTurbulence fractalNoise, baseFrequency .85, 2 octaves, 220px tile, opacity .24",
+        "purpose": "Silk-screen grain over every colour field (hero, header over the hero, act openers, tala band, contact)."
+      }
+    ],
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state-step",
+        "value": ".12s steps(2)",
+        "purpose": "Hover, toggle, disclosure rotation, Raft node state."
+      },
+      {
+        "name": "cut-in",
+        "value": ".42s steps(3,end), 34ms stagger per letter",
+        "purpose": "The one authored entrance: hero name letters cut in from -.3em, -7deg."
+      },
+      {
+        "name": "disc-in",
+        "value": ".36s steps(3,end), 60ms stagger",
+        "purpose": "Raft discs scale in from .4 with the hero entrance."
+      },
+      {
+        "name": "flash",
+        "value": ".9s steps(4); 1.4s steps(5) for research rows",
+        "purpose": "Orange flash on a changed ledger row, a new tape trade, a located publication."
+      },
+      {
+        "name": "bar-step",
+        "value": ".2s steps(3)",
+        "purpose": "Order-book depth bars."
+      },
+      {
+        "name": "jitter",
+        "value": "path redrawn every 120ms",
+        "purpose": "The jittery line re-randomises its path; frozen under reduced motion."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transition:none; animation:none",
+        "purpose": "Nothing animates under prefers-reduced-motion; the entrance is also skipped on deep links."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "520px"
+      },
+      {
+        "name": "narrow",
+        "value": "720px"
+      },
+      {
+        "name": "tablet",
+        "value": "820px"
+      },
+      {
+        "name": "hero-stack",
+        "value": "980px"
+      },
+      {
+        "name": "nav-hide",
+        "value": "1060px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Default action: ink-outlined box with condensed caps.",
+      "html": "<button class=\"ds-btn\">Copy email</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;min-height:44px;padding:.52em 1.05em .4em;border-radius:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.18rem;letter-spacing:.07em;line-height:1;cursor:pointer;transition:background-color .12s,color .12s,transform .12s steps(2);border:2px solid currentColor;background:transparent;color:var(--fg,#141210)}.ds-btn:hover{background:var(--fg,#141210);color:var(--ground,#EFE6D2);border-color:var(--fg,#141210)}.ds-btn:focus-visible{outline:3px solid #D85A26;outline-offset:3px}.ds-btn:active{transform:rotate(-1.2deg) translateY(1px)}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action: an ink slab that turns orange on hover.",
+      "html": "<button class=\"ds-btn-primary\">Resume</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;min-height:44px;padding:.52em 1.05em .4em;border-radius:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.18rem;letter-spacing:.07em;line-height:1;cursor:pointer;transition:background-color .12s,color .12s,transform .12s steps(2);border:2px solid var(--fg,#141210);background:var(--fg,#141210);color:var(--ground,#EFE6D2)}.ds-btn-primary:hover{background:#D85A26;color:#141210;border-color:#D85A26}.ds-btn-primary:focus-visible{outline:3px solid #D85A26;outline-offset:3px}.ds-btn-primary:active{transform:rotate(-1.2deg) translateY(1px)}"
+    },
+    {
+      "name": "Primary Button on Field",
+      "kind": "button",
+      "refersTo": "button-primary-on-field",
+      "description": "On the orange field the primary stays ink with bone caps and inverts to bone on hover.",
+      "html": "<div class=\"ds-field\"><button class=\"ds-btn-field\">Resume</button></div>",
+      "css": ".ds-field{background:#D85A26;padding:24px}.ds-btn-field{display:inline-flex;align-items:center;min-height:44px;padding:.52em 1.05em .4em;border-radius:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.18rem;letter-spacing:.07em;line-height:1;cursor:pointer;transition:background-color .12s,color .12s,transform .12s steps(2);border:2px solid #141210;background:#141210;color:#EFE6D2}.ds-btn-field:hover{background:#EFE6D2;color:#141210}.ds-btn-field:focus-visible{outline:3px solid #141210;outline-offset:3px}.ds-btn-field:active{transform:rotate(-1.2deg) translateY(1px)}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "chip",
+      "refersTo": "segment-selected",
+      "description": "Adjacent ink boxes; the chosen option is cut from ink and carries the jittery line.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Everything<svg class=\"ds-jl\" viewBox=\"0 0 100 8\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 4.6 L8 3.1 L16 5.2 L24 3.8 L32 4.9 L40 2.9 L48 4.4 L56 5.6 L64 3.3 L72 4.7 L80 3.6 L88 5.1 L96 4.0\"/></svg></button><button aria-pressed=\"false\">SDE roles</button><button aria-pressed=\"false\">AI, ML and data roles</button></div>",
+      "css": ".ds-seg{display:flex;flex-wrap:wrap;color:var(--fg,#141210)}.ds-seg button{position:relative;min-height:44px;border:2px solid currentColor;margin:0 -2px -2px 0;border-radius:0;background:transparent;color:inherit;padding:.55em .95em .42em;cursor:pointer;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.12rem;letter-spacing:.06em;line-height:1}.ds-seg button[aria-pressed=\"true\"]{background:var(--fg,#141210);color:var(--ground,#EFE6D2);z-index:1}.ds-seg button:not([aria-pressed=\"true\"]):hover{background:rgba(20,18,16,.1)}.ds-seg button:focus-visible{outline:3px solid #D85A26;outline-offset:3px}.ds-jl{position:absolute;left:4px;bottom:-9px;height:8px;width:calc(100% - 8px);overflow:visible;pointer-events:none}.ds-jl path{fill:none;stroke:#D85A26;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}"
+    },
+    {
+      "name": "Header Nav",
+      "kind": "nav",
+      "description": "Sticky 64px bar with a 2px ink rule; the active link carries the jittery line.",
+      "html": "<nav class=\"ds-top\"><a class=\"ds-mark\" href=\"#\">Eashaan Manohar</a><div class=\"ds-nav\"><a href=\"#\">Work</a><a href=\"#\">Projects<svg class=\"ds-jl ds-jl-nav\" viewBox=\"0 0 100 8\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 4.6 L8 3.1 L16 5.2 L24 3.8 L32 4.9 L40 2.9 L48 4.4 L56 5.6 L64 3.3 L72 4.7 L80 3.6 L88 5.1 L96 4.0\"/></svg></a><a href=\"#\">Research</a></div></nav>",
+      "css": ".ds-top{display:flex;align-items:center;gap:22px;height:64px;padding:0 20px;background:var(--ground,#EFE6D2);color:var(--fg,#141210);border-bottom:2px solid var(--fg,#141210)}.ds-mark{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.65rem;letter-spacing:.03em;line-height:1;text-decoration:none;color:inherit}.ds-nav{display:flex;gap:2px;margin-left:auto}.ds-nav a{position:relative;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.12rem;letter-spacing:.07em;text-decoration:none;padding:10px 9px 7px;line-height:1;color:inherit}.ds-nav a:hover{text-decoration:underline}.ds-nav a:focus-visible{outline:3px solid #D85A26;outline-offset:3px}.ds-jl{position:absolute;left:4px;bottom:-9px;height:8px;width:calc(100% - 8px);overflow:visible;pointer-events:none}.ds-jl path{fill:none;stroke:#D85A26;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}.ds-jl-nav{bottom:-3px}"
+    },
+    {
+      "name": "Act Opener",
+      "kind": "custom",
+      "description": "Full-bleed flat field with grain, one cut-letter act word and a bleeding cut-paper silhouette.",
+      "html": "<div class=\"ds-act\"><div><h2><span style=\"display:inline-block;transform:translateY(.02em) rotate(-.8deg)\">W</span><span style=\"display:inline-block;transform:translateY(-.015em) rotate(1.1deg)\">o</span><span style=\"display:inline-block;transform:translateY(.01em) rotate(-.4deg)\">r</span><span style=\"display:inline-block;transform:translateY(-.02em) rotate(.9deg)\">k</span></h2><p>Bridging the gap between development and real-world impact.</p></div><svg viewBox=\"0 0 300 260\" aria-hidden=\"true\"><rect fill=\"#141210\" x=\"12\" y=\"34\" width=\"48\" height=\"226\" transform=\"rotate(-3 36 147)\"/><rect fill=\"#141210\" x=\"80\" y=\"92\" width=\"48\" height=\"168\" transform=\"rotate(2 104 176)\"/><rect fill=\"#141210\" x=\"148\" y=\"148\" width=\"48\" height=\"112\" transform=\"rotate(-2 172 204)\"/><rect fill=\"#141210\" x=\"216\" y=\"204\" width=\"48\" height=\"56\" transform=\"rotate(4 240 232)\"/></svg></div>",
+      "css": ".ds-act{position:relative;overflow:hidden;background:#C27A1F;color:#141210;padding:72px 24px 36px;min-height:300px;display:flex;align-items:flex-end}.ds-act>div{position:relative;z-index:1;max-width:62%}.ds-act h2{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;text-transform:uppercase;font-size:7rem;line-height:.82;letter-spacing:.006em}.ds-act p{margin:14px 0 0;font-family:\"Libre Franklin\",system-ui,sans-serif;font-weight:500;font-size:1.1rem;max-width:38ch;line-height:1.45}.ds-act svg{position:absolute;right:-24px;bottom:-26px;width:240px;height:auto}"
+    },
+    {
+      "name": "Title Card with Spec Sheet",
+      "kind": "card",
+      "description": "A project as a title card: headline name, kind with state tag, stack in caps, and a measured spec sheet.",
+      "html": "<article class=\"ds-proj\"><div><h3>RaftKV</h3><p class=\"ds-kind\">Distributed key-value store <span>Live</span></p><ul class=\"ds-stack\"><li>Go</li><li>gRPC</li><li>Docker</li></ul></div><dl class=\"ds-spec\"><dt>Linearizability violations in ~399K faulted operations</dt><dd>0</dd><dt>Writes per second, 3 nodes, 256 clients</dt><dd>39.6K</dd><dt>p99 write latency, 5 nodes, 64 clients</dt><dd>13.8<small>ms</small></dd></dl></article>",
+      "css": ".ds-proj{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 40px;padding:32px 0;border-bottom:2px solid var(--fg,#141210);color:var(--fg,#141210);font-family:\"Libre Franklin\",system-ui,sans-serif}.ds-proj h3{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;text-transform:uppercase;font-size:4.4rem;line-height:.84}.ds-kind{margin:10px 0 0;font-weight:600}.ds-kind span{margin-left:8px;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.08em;color:#A63A12}.ds-stack{display:flex;flex-wrap:wrap;margin:14px 0 0;padding:0;list-style:none;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;letter-spacing:.07em;color:#544C42}.ds-stack li+li::before{content:\"/\";margin:0 .6em;color:#6A6052}.ds-spec{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-self:start;border-top:2px solid var(--fg,#141210)}.ds-spec dt,.ds-spec dd{padding:11px 0 9px;border-bottom:1px solid #CDBFA2}.ds-spec dt{font-size:.95rem;color:#544C42;padding-right:14px;line-height:1.35}.ds-spec dd{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-size:2.1rem;line-height:1;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.ds-spec dd small{font-size:.55em;letter-spacing:.06em;margin-left:3px;text-transform:uppercase}"
+    },
+    {
+      "name": "Demo Sheet",
+      "kind": "card",
+      "refersTo": "demo-sheet",
+      "description": "The frame every live demo sits in: sheet surface, 2px ink border, square corners.",
+      "html": "<section class=\"ds-demo\"><div class=\"ds-demo-head\"><h4>Idempotent ledger</h4><p>Retry a payment. The journal never posts twice.</p></div><button class=\"ds-demo-btn\">Pay 500</button> <button class=\"ds-demo-btn\">Retry</button><p class=\"ds-demo-foot\">Synthetic data, run in your browser.</p></section>",
+      "css": ".ds-demo{background:var(--sheet,#F7F1E4);border:2px solid var(--fg,#141210);border-radius:0;padding:18px 22px 20px;color:var(--fg,#141210);font-family:\"Libre Franklin\",system-ui,sans-serif}.ds-demo-head{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;justify-content:space-between;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #CDBFA2}.ds-demo-head h4{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1;letter-spacing:.02em}.ds-demo-head p{margin:0;font-size:.92rem;color:#544C42}.ds-demo-btn{min-height:40px;padding:.5em .85em .38em;border:2px solid currentColor;border-radius:0;background:transparent;color:inherit;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.04rem;letter-spacing:.07em;line-height:1;cursor:pointer;transition:background-color .12s,color .12s}.ds-demo-btn:hover{background:#141210;color:#EFE6D2}.ds-demo-btn:focus-visible{outline:3px solid #D85A26;outline-offset:3px}.ds-demo-foot{margin:14px 0 0;font-size:.88rem;color:#544C42}"
+    },
+    {
+      "name": "Screen Credits Row",
+      "kind": "custom",
+      "description": "Toolkit as credits: right-aligned role, dot-separated names, working knowledge in italic.",
+      "html": "<div class=\"ds-cr\"><h3>Distributed systems</h3><p><span>Raft</span><span>gRPC</span><span class=\"f\">Kafka</span><span>Docker</span></p></div>",
+      "css": ".ds-cr{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:10px 32px;padding:16px 0 14px;border-top:2px solid var(--fg,#141210);border-bottom:1px solid #CDBFA2;color:var(--fg,#141210)}.ds-cr h3{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.07em;font-size:1.45rem;line-height:1.05;text-align:right}.ds-cr p{margin:0;display:flex;flex-wrap:wrap;font-family:\"Libre Franklin\",system-ui,sans-serif;font-size:1.02rem;line-height:1.5}.ds-cr span:not(:last-child)::after{content:\"\\00B7\";margin:0 .55em;color:#6A6052}.ds-cr .f{font-style:italic;color:#544C42}"
+    },
+    {
+      "name": "Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "Confirmation credit: ink box, bone border, caps.",
+      "html": "<div class=\"ds-toast\">Email copied</div>",
+      "css": ".ds-toast{display:inline-block;background:#141210;color:#EFE6D2;border:2px solid #EFE6D2;border-radius:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:1.2rem;line-height:1;padding:12px 18px 9px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Title Sequence",
+    "overview": "The page plays like a mid-century opening title sequence. Each act opens on one flat colour field, carries one idea, and cuts to the next; the cut-paper shapes on those fields are not decoration but the live demos themselves (the Raft cluster is five ink discs on orange, the tala is eight paper hands). Between the acts, reading happens on bone stock under ink rules, set like screen credits: right-aligned role, left-aligned names, a centred end-credits roll.\n\nDensity is cinematic at the openers and documentary inside them. Titles are enormous skinny caps set slightly off their baseline, as if each letter were cut and pasted; reading text is a sober grotesque at a comfortable measure; numbers that prove something are set in the title face, large and tabular, on measured spec sheets. Everything is square-edged and flat. Depth comes from colour fields, ink rules and a faint silk-screen grain, never from shadow. Motion is staccato: stepped timing, one authored entrance, nothing animated under reduced motion.\n\nThe world refuses the developer-portfolio default: rounded cards, pill chips and a dark neon hero.",
+    "keyCharacteristics": [
+      "One flat colour field per act (orange, ochre, midnight, olive), with a cut-paper silhouette bleeding off the edge.",
+      "League Gothic skinny caps for every title, label and button; Libre Franklin for reading; JetBrains Mono for data only.",
+      "Square corners everywhere; 2px ink rules carry structure, 1px hairlines divide inside.",
+      "A jittery hand-drawn line marks whatever is live.",
+      "Stepped motion; no easing curves on state change."
+    ],
+    "rules": [
+      {
+        "name": "The Field Keeps Its Ink Rule",
+        "body": "Orange fields (hero, contact, header over the hero) pin ink type, ink buttons and ink focus rings in both themes. The dark theme changes the ground, never the fields.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Field Per Act Rule",
+        "body": "Each act opener is a single flat field with a single silhouette. Fields never gradient, never split, never stack two colours.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cut Letter Rule",
+        "body": "Act titles and the hero name are set letter by letter off the baseline: each letter is translated by up to ±0.035em and rotated by up to ±1.3deg, from a deterministic seed so the cut is the same on every load. Never more; the title must still read at a glance.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Is Data Rule",
+        "body": "JetBrains Mono appears only where a value is machine output: logs, prices, timestamps, terminal. Never for headings, labels or decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Caps Are Condensed Rule",
+        "body": "Every uppercase string is League Gothic. Franklin is never set in caps.",
+        "section": "typography"
+      },
+      {
+        "name": "The Credits Alignment Rule",
+        "body": "Lists of roles and names (toolkit, awards, education) are set as screen credits: role right-aligned in the left column, names left-aligned in the right, meeting at a shared gutter.",
+        "section": "layout"
+      },
+      {
+        "name": "The Paper Has No Shadow Rule",
+        "body": "Cut paper lies flat on the field. Separation is a rule, a field change or a tonal step; never a drop shadow, glow or blur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** open every major act on one flat field (orange #D85A26, ochre #C27A1F, midnight #2E4A5C or olive #5E5A3E) with grain and a single cut-paper silhouette.",
+      "**Do** set every title, label, button and status credit in League Gothic uppercase, and run act titles through the cut-letter treatment (±0.035em, ±1.3deg, seeded).",
+      "**Do** keep ink type, ink buttons and ink focus rings on the orange fields in both themes.",
+      "**Do** carry structure with 2px ink rules and divide inside with 1px hairlines (#CDBFA2 light, #3B342C dark).",
+      "**Do** set proving numbers in the figure style on a spec sheet, with the source or hardware caveat beneath.",
+      "**Do** mark the live thing with the jittery line, and only the live thing.",
+      "**Do** time state changes with `steps()`: 0.12s steps(2) for hover and toggles, steps(3) to steps(5) for flashes and bars.",
+      "**Do** show existing photographs and thumbnails grayscale at rest, colour on hover."
+    ],
+    "donts": [
+      "**Don't** round a corner. Circles are allowed only where the content is a disc.",
+      "**Don't** use pill chips, rounded cards or a dark neon hero.",
+      "**Don't** add drop shadows, glows or blurs to lift a surface.",
+      "**Don't** use JetBrains Mono for anything that is not data.",
+      "**Don't** gradient or split a field, or put two silhouettes on one act.",
+      "**Don't** add a second authored entrance; the hero title and cluster cut in once (steps(3), 34ms per letter), and nothing animates under reduced motion.",
+      "**Don't** set Orange #D85A26 as text on bone; use Ledger Rust #A63A12 for text-weight accents."
+    ]
+  }
+}

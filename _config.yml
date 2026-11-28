@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) settings. index.html has no front matter, so it is served as-is.
+# Keep the product and design records in the repo but off the public site.
+exclude:
+  - PRODUCT.md
+  - DESIGN.md

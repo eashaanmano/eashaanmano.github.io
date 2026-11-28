@@ -1,0 +1,6 @@
+# Local preview setup for Claude Code
+.claude/
+
+# Design working files (the decision round and downloaded reference boards)
+.impeccable/decision/
+.impeccable/reference/

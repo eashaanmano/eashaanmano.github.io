@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:33:36.285Z",
+  "generatedAt": "2026-12-01T12:35:48.053Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -28,9 +28,9 @@
           "pct": 1
         }
       ],
-      "hash": "d0a997aaa18e7b6e",
-      "summary": "The project currently includes a policy engine that evaluates tool calls, a response scanner that masks credentials and flags personal data, and a hash-chained ledger that records all activity. Development is ongoing with these core components integrated. Next steps likely involve refining policies and expanding scanning capabilities.",
-      "recent": "In the last 30 days, the project added the policy engine with a default policy and reference, implemented the response scanner for secrets and injections, and set up the monorepo along with the hash-chained ledger.",
+      "hash": "c6bf311b9d8c4a46",
+      "summary": "The project currently includes a policy engine that evaluates tool calls against YAML-defined rules, a response scanner that masks credentials and flags personal data, and a hash-chained ledger that records all activity with tamper-evident entries. Development has focused on these three core components, with no additional features mentioned as upcoming.",
+      "recent": "In the last 30 days, the project added the policy engine with a default policy and reference, implemented the response scanner for secrets and prompt injection, and established the monorepo along with the hash-chained ledger.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -55,9 +55,9 @@
           "pct": 1
         }
       ],
-      "hash": "c9dd12ba59a906af",
-      "summary": "TinyInfer has implemented INT8 GEMM with per-channel weights and dynamic per-row activations, along with BLIS-style packed GEMM using AVX-512, AVX2, and NEON micro-kernels plus OpenMP. Naive and cache-tiled scalar GEMM reference kernels are also built. Current work focuses on refining these kernels and expanding runtime utilities.",
-      "recent": "The last 30 days added INT8 GEMM with VNNI paths, BLIS-style packed GEMM with SIMD and OpenMP, naive and cache-tiled scalar GEMM kernels, and project scaffolding including aligned tensors and runtime utilities.",
+      "hash": "4ba1a19e700c67fe",
+      "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes GEMM implementations with AVX-512, AVX2, and NEON micro-kernels, as well as runtime configuration and timing utilities. Development is ongoing with a focus on performance optimization and kernel variety.",
+      "recent": "Recent commits added INT8 GEMM with per-channel weights and dynamic activations, BLIS-style packed GEMM with AVX-512/AVX2/NEON micro-kernels, naive and cache-tiled scalar GEMM kernels, and project scaffolding including aligned tensors and runtime utilities.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -90,9 +90,9 @@
           "pct": 1
         }
       ],
-      "hash": "f57d0c2d4ab05046",
-      "summary": "The project has a fully implemented low-latency limit order book and matching engine with price-time priority, differential fuzzing for correctness, and a synthetic market data replay system. Current work includes a threaded pipeline and an Avellaneda–Stoikov market-making strategy with backtesting. Next steps involve experimenting with an identity-hash variant for the flat map to improve performance with sequential keys.",
-      "recent": "Recent commits added the README, market maker and backtester, Binance data recorder, threaded pipeline, replay tooling, benchmark suite, binary formats, unit tests, reference engine, differential fuzzer, and core matching engine with allocation-free building blocks.",
+      "hash": "740511b58d5708f6",
+      "summary": "The project has a low-latency limit order book and matching engine implemented in C++20 with price-time priority matching and support for limit, market, IOC, FOK orders, cancel, and modify. It includes a zero-allocation hot path, differential fuzzing for correctness, replay of Binance market data, and an Avellaneda–Stoikov market maker strategy. The README details design choices, correctness validation, replay caveats, and benchmark results.",
+      "recent": "The last 30 days of commits added the README, Avellaneda-Stoikov market maker and backtester, Binance depth and trade recorder, threaded pipeline, replay tooling, benchmark suite, binary formats, unit tests, SPSC ring buffer, latency histogram, reference engine, differential fuzzer, matching engine, and allocation-free building blocks.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -121,9 +121,9 @@
           "pct": 4
         }
       ],
-      "hash": "7c8be6ef2bb8fe6b",
-      "summary": "HireFlo is a placement drive operations platform with core features including constraint-based scheduling, live re-planning, explainable eligibility rules, and a grounded AI assistant. The system supports multi-day drives, live updates via WebSockets, and integrates with existing tools. Current work focuses on refining job notification forms, alert systems, and Google sign-in integration, with next steps likely improving user workflows and deployment.",
-      "recent": "Recent commits added job notification form pages, cell review and approval workflows, improved alert wording, integrated Google sign-in for NITC accounts, and enhanced demo data refresh and AI workflow tracing.",
+      "hash": "2246d1ee919b9e53",
+      "summary": "The project has built a platform that integrates with existing placement cell tools to manage campus placement drives, featuring constraint-based scheduling, live re-planning, explainable eligibility rules, and a grounded AI assistant. It supports multi-day drives, live updates via WebSockets, and includes a drive simulator. The platform is production-ready with security features and deployment options.",
+      "recent": "Recent commits added the job notification form with cell review and approval, improved alert wording for interviews running late, enhanced Google sign-in restricted to NITC accounts, and introduced a demo data refresh workflow.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -156,9 +156,9 @@
           "pct": 4
         }
       ],
-      "hash": "8c3184ca5c9b91a2",
-      "summary": "LedgerFlow currently implements a double-entry ledger with idempotent transfers, transactional outbox, webhook delivery with retries, and a React dashboard. The system supports concurrency, reconciliation, and rate limiting. Work includes end-to-end concurrency, chaos, and load testing, with CI workflows and full service integration via docker-compose. Next steps likely involve addressing known limitations and production readiness.",
-      "recent": "The last 30 days added a detailed README, end-to-end concurrency, chaos and load tests, a CI workflow, and a React dashboard integrated with all services using docker-compose.",
+      "hash": "b9d009c547061738",
+      "summary": "The project implements a Stripe-style payments backend with a double-entry ledger, idempotent transfers, transactional outbox, webhook delivery with retries, and a React dashboard. It supports concurrency, reconciliation, rate limiting, and circuit breakers. Recent work added end-to-end concurrency, chaos, and load tests, a CI workflow, and a React dashboard wired with docker-compose.",
+      "recent": "The last 30 days added a README with architecture and benchmarks, e2e concurrency, chaos and load tests, a CI workflow, and a React dashboard integrated via docker-compose.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -184,8 +184,8 @@
           "pct": 1
         }
       ],
-      "hash": "8a62008352faf926",
-      "summary": "RaftKV implements a fault-tolerant, linearizable, sharded key-value store with a complete Raft protocol including leader election, log replication, snapshots, membership changes, and linearizable reads. Testing covers unit tests, fault injection, and negative controls. Current work focuses on maintaining robustness and performance, with measured throughput up to 39.6K writes/s and failover times as low as 185 ms. Next steps likely involve further optimization and testing.",
+      "hash": "0eb4a8de43524b15",
+      "summary": "The project implements a fault-tolerant, linearizable, sharded key-value store using a custom Raft protocol in Go. Features include leader election with PreVote, log replication, snapshots, membership changes, linearizable reads, exactly-once writes, group commit, sharding, and fault injection with a linearizability checker. Testing covers unit tests, fault injection, and negative control checks.",
       "recent": "",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"

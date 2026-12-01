@@ -26,7 +26,7 @@ const OWNER = process.env.SYNC_OWNER || CONFIG.owner;
 const SITE_REPO = CONFIG.siteRepo;
 const MODEL = process.env.SYNC_MODEL || CONFIG.model;
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
-const SCHEMA_VERSION = 3; // bump to re-summarise everything
+const SCHEMA_VERSION = 4; // bump to re-summarise everything
 
 const log = (...a) => console.log('[sync]', ...a);
 const warn = (...a) => console.warn('[sync] warning:', ...a);
@@ -191,6 +191,12 @@ const VOICE =
   'You write for the portfolio of Eashaan Manohar, a software and AI engineer. Voice: plain, specific, ' +
   'numbers over adjectives, no hype, no emoji, no exclamation marks. Never add a fact, number, name or ' +
   'claim that is not in the source text. Keep every number exactly as it appears in the source.';
+
+// Drops sentences that guess instead of reporting ("next steps likely involve ...").
+const GUESS = /(likely|probably|presumably|possibly|potentially|expected to|aims? to|will (?:likely|probably))/i;
+function noGuess(text) {
+  return clean(String(text).split(/(?<=[.!?])s+/).filter((x) => !GUESS.test(x)).join(' '));
+}
 
 // Every number in `out` must appear in `src`. Model output that fails this is discarded.
 const nums = (s) => (String(s).match(/\d+(?:[.,]\d+)*/g) || []).map((n) => n.replace(/,/g, ''));
@@ -415,7 +421,7 @@ async function buildNow(repos, titles) {
     const user =
       'Rewrite each entry below as one line for the "Now" feed on the portfolio: first person, past or present tense, ' +
       'at most 28 words, one sentence. Entries from GitHub describe a week of commits to one repository: say what changed ' +
-      'in plain words, and do not start with the repository name (it is shown next to the line). If an entry has a given ' +
+      'in plain words, and do not mention the repository name anywhere in the line (it is shown next to it). If an entry has a given ' +
       'tag, return that tag; otherwise choose the best tag: building (work in progress on a project), shipped (released or ' +
       'finished), academic (grades, CGPA, courses, exams, admissions), paper (a publication, acceptance or submission), ' +
       'award, work (jobs, internships, offers), talk, reading, community (teaching, mentoring, volunteering), note (anything else).\n\n' +
@@ -425,7 +431,7 @@ async function buildNow(repos, titles) {
     for (const e of todo) {
       const m = byId.get(e.id);
       if (m && m.text && grounded(m.text, e.input)) {
-        e.text = clean(m.text);
+        e.text = noGuess(clean(m.text)) || e.fallback || clean(m.text);
         e.tag = e.tag || (CONFIG.tags[m.tag] ? m.tag : 'note');
         e.by = 'model';
         e.via = lastVia;
@@ -542,7 +548,7 @@ async function buildProjects(repos) {
 
     if (llmOn() && text) {
       const instructions = panel
-        ? 'From the README and commit list below, write two fields. summary: two or three sentences, at most 60 words, on where the project stands now: what is built, what is being worked on, and what comes next. The page already describes what the project is, so do not describe it again. recent: one sentence, at most 35 words, on what the commits of the last 30 days changed; an empty string if there are none. Write in the third person about the project, not about the author.'
+        ? 'From the README and commit list below, write two fields. summary: two or three sentences, at most 55 words, on where the project stands now, using only what the README and commits state: what is built and what is being worked on. Mention what comes next only if the README or commits say it. Do not begin with the project name and do not restate what the project is; the page already describes it. Do not quote measured results or benchmark numbers; the page lists them next to this. recent: one sentence, at most 35 words, on what the commits of the last 30 days changed; an empty string if there are none. Write in the third person about the project, not about the author.'
         : 'This repository is being added to the portfolio as a new project. From the README and commit list below, fill every field. title: the project name as the README writes it. kind: what it is in at most six words, no ending period. description: two or three sentences, at most 70 words. category: the closest of ' +
           Object.entries(CONFIG.categories).map(([k, v]) => `${k} (${v})`).join(', ') +
           '. lens: sys for software engineering, ml for AI, ML and data, or "sys ml" for both. status: shipped if the README presents it as finished, else building. stack: up to six languages, frameworks or tools the README names. highlights: up to four measured results, each a short label and a value copied exactly from the README; an empty list if the README reports none. summary: two or three sentences on what state it is in now. recent: one sentence on what the commits of the last 30 days changed, or an empty string.';
@@ -552,7 +558,7 @@ async function buildProjects(repos) {
         const ok = fields.every((f) => grounded(res[f], source + (r.description || '')));
         const hl = (res.highlights || []).filter((h) => grounded(h.label + ' ' + h.value, source) && nums(h.value).length);
         if (ok) {
-          for (const f of fields) item[f] = clean(res[f]);
+          for (const f of fields) item[f] = noGuess(clean(res[f]));
           if (!panel) {
             item.category = topicCat || (CONFIG.categories[res.category] ? res.category : 'new');
             item.lens = ['sys', 'ml', 'sys ml'].includes(res.lens) ? res.lens : 'sys ml';

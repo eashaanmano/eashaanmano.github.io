@@ -1,0 +1,203 @@
+{
+  "generatedAt": "2026-12-01T11:29:24.685Z",
+  "profileUrl": "https://codeyes.in/u/martymcfly",
+  "syncedAt": "2026-12-01T08:26:37.987+00:00",
+  "totalSolved": 296,
+  "contests": 9,
+  "activeDays": 43,
+  "currentStreak": 13,
+  "maxStreak": 26,
+  "difficulty": {
+    "easy": 150,
+    "medium": 88,
+    "hard": 20
+  },
+  "platforms": [
+    {
+      "id": "lc",
+      "name": "LeetCode",
+      "handle": "complanboy",
+      "url": "https://leetcode.com/u/complanboy/",
+      "solved": 177,
+      "difficulty": {
+        "easy": 91,
+        "medium": 70,
+        "hard": 16
+      },
+      "rating": null,
+      "history": [
+        {
+          "t": 1792852200,
+          "rating": 1500,
+          "name": "Biweekly Contest 194",
+          "rank": null
+        }
+      ]
+    },
+    {
+      "id": "cf",
+      "name": "Codeforces",
+      "handle": "jacobperalta",
+      "url": "https://codeforces.com/profile/jacobperalta",
+      "solved": 87,
+      "difficulty": {
+        "easy": 58,
+        "medium": 17,
+        "hard": 4
+      },
+      "rating": {
+        "current": 1241,
+        "max": 1241,
+        "title": "Pupil",
+        "contests": 3
+      },
+      "history": [
+        {
+          "t": 1791393300,
+          "rating": 559,
+          "name": "Codeforces Round 1125 (Div. 3)",
+          "rank": 1330
+        },
+        {
+          "t": 1792848000,
+          "rating": 969,
+          "name": "Codeforces Round 1129 (Div. 2)",
+          "rank": 1208
+        },
+        {
+          "t": 1793465400,
+          "rating": 1241,
+          "name": "Codeforces Round 1131 (Div. 3)",
+          "rank": 1020
+        }
+      ]
+    },
+    {
+      "id": "cc",
+      "name": "CodeChef",
+      "handle": "marty_mcfly",
+      "url": "https://www.codechef.com/users/marty_mcfly",
+      "solved": 25,
+      "difficulty": null,
+      "rating": {
+        "current": 1000,
+        "max": 1000,
+        "title": "1★",
+        "contests": 3
+      },
+      "history": [
+        {
+          "t": 1791390606,
+          "rating": 1000,
+          "name": "Starters 259 (Rated)",
+          "rank": 1403
+        },
+        {
+          "t": 1793208606,
+          "rating": 1000,
+          "name": "Starters 262 (Rated for All)",
+          "rank": 554
+        },
+        {
+          "t": 1793809804,
+          "rating": 1000,
+          "name": "Starters 263 (Rated)",
+          "rank": 813
+        }
+      ]
+    },
+    {
+      "id": "ac",
+      "name": "AtCoder",
+      "handle": "jacobperalta",
+      "url": "https://atcoder.jp/users/jacobperalta",
+      "solved": 5,
+      "difficulty": null,
+      "rating": {
+        "current": 90,
+        "max": 90,
+        "title": null,
+        "contests": 3
+      },
+      "history": [
+        {
+          "t": 1789220400,
+          "rating": 3,
+          "name": "AtCoder Beginner Contest 475",
+          "rank": 10067
+        },
+        {
+          "t": 1791726000,
+          "rating": 12,
+          "name": "オムロンプログラミングコンテスト2026 （AtCoder Beginner Contest 479）",
+          "rank": 7341
+        },
+        {
+          "t": 1793454000,
+          "rating": 90,
+          "name": "AtCoder Beginner Contest 482",
+          "rank": 2712
+        }
+      ]
+    },
+    {
+      "id": "gfg",
+      "name": "GeeksforGeeks",
+      "handle": "lisanalgaib",
+      "url": "https://www.geeksforgeeks.org/user/lisanalgaib/",
+      "solved": 2,
+      "difficulty": {
+        "easy": 1,
+        "medium": 1,
+        "hard": 0
+      },
+      "rating": null,
+      "history": []
+    }
+  ],
+  "calendar": {
+    "2026-10-07": 21,
+    "2026-10-08": 5,
+    "2026-10-09": 6,
+    "2026-10-10": 3,
+    "2026-10-12": 1,
+    "2026-10-14": 1,
+    "2026-10-20": 16,
+    "2026-10-21": 13,
+    "2026-10-22": 2,
+    "2026-10-23": 2,
+    "2026-10-24": 18,
+    "2026-10-25": 7,
+    "2026-10-26": 11,
+    "2026-10-27": 8,
+    "2026-10-28": 14,
+    "2026-10-29": 10,
+    "2026-10-30": 22,
+    "2026-10-31": 31,
+    "2026-11-01": 23,
+    "2026-11-02": 27,
+    "2026-11-03": 5,
+    "2026-11-04": 17,
+    "2026-11-05": 13,
+    "2026-11-06": 3,
+    "2026-11-07": 9,
+    "2026-11-08": 10,
+    "2026-11-09": 13,
+    "2026-11-10": 6,
+    "2026-11-11": 7,
+    "2026-11-13": 1,
+    "2026-11-18": 7,
+    "2026-11-19": 4,
+    "2026-11-20": 1,
+    "2026-11-21": 2,
+    "2026-11-22": 5,
+    "2026-11-23": 4,
+    "2026-11-24": 5,
+    "2026-11-25": 7,
+    "2026-11-26": 2,
+    "2026-11-27": 7,
+    "2026-11-28": 6,
+    "2026-11-29": 9,
+    "2026-11-30": 6
+  }
+}

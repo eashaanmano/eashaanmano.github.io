@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T12:32:59.379Z",
+  "generatedAt": "2026-12-01T11:56:38.737Z",
   "title": "Design System: Eashaan Manohar",
   "extensions": {
     "colorMeta": {
@@ -17,81 +17,6 @@
           "#F27444",
           "#FFAC8D",
           "#FFE5D7"
-        ]
-      },
-      "ochre": {
-        "role": "secondary",
-        "displayName": "Kiln Ochre",
-        "canonical": "oklch(64.2% 0.132 66)",
-        "tonalRamp": [
-          "#150700",
-          "#3C1A00",
-          "#672E00",
-          "#8E4A00",
-          "#B16A00",
-          "#D48C3A",
-          "#EABA89",
-          "#FFEAD5"
-        ]
-      },
-      "midnight": {
-        "role": "secondary",
-        "displayName": "Projector Midnight",
-        "canonical": "oklch(39.5% 0.046 237)",
-        "tonalRamp": [
-          "#060C10",
-          "#172630",
-          "#2B4353",
-          "#456275",
-          "#648295",
-          "#85A3B7",
-          "#B3C7D5",
-          "#E7F0F6"
-        ]
-      },
-      "olive": {
-        "role": "secondary",
-        "displayName": "Field Olive",
-        "canonical": "oklch(46.4% 0.043 100)",
-        "tonalRamp": [
-          "#0C0B06",
-          "#272416",
-          "#444029",
-          "#635F42",
-          "#827E61",
-          "#A4A082",
-          "#C8C5B1",
-          "#F0EFE6"
-        ]
-      },
-      "accent": {
-        "role": "tertiary",
-        "displayName": "Ledger Rust",
-        "canonical": "oklch(49.8% 0.150 38)",
-        "tonalRamp": [
-          "#190401",
-          "#450E00",
-          "#761800",
-          "#A03409",
-          "#C55733",
-          "#EA7A56",
-          "#FBAF96",
-          "#FFE6DA"
-        ]
-      },
-      "data-warm": {
-        "role": "tertiary",
-        "displayName": "Data Warm",
-        "canonical": "oklch(57.1% 0.160 40)",
-        "tonalRamp": [
-          "#1A0400",
-          "#470B00",
-          "#791300",
-          "#A33100",
-          "#C95424",
-          "#EE784B",
-          "#FEAE90",
-          "#FFE5D8"
         ]
       },
       "ink": {
@@ -122,6 +47,51 @@
           "#A69E8B",
           "#C9C4B7",
           "#F1EEE9"
+        ]
+      },
+      "olive": {
+        "role": "secondary",
+        "displayName": "Field Olive",
+        "canonical": "oklch(46.4% 0.043 100)",
+        "tonalRamp": [
+          "#0C0B06",
+          "#272416",
+          "#444029",
+          "#635F42",
+          "#827E61",
+          "#A4A082",
+          "#C8C5B1",
+          "#F0EFE6"
+        ]
+      },
+      "midnight": {
+        "role": "secondary",
+        "displayName": "Projector Midnight",
+        "canonical": "oklch(39.5% 0.046 237)",
+        "tonalRamp": [
+          "#060C10",
+          "#172630",
+          "#2B4353",
+          "#456275",
+          "#648295",
+          "#85A3B7",
+          "#B3C7D5",
+          "#E7F0F6"
+        ]
+      },
+      "ochre": {
+        "role": "secondary",
+        "displayName": "Kiln Ochre",
+        "canonical": "oklch(64.2% 0.132 66)",
+        "tonalRamp": [
+          "#150700",
+          "#3C1A00",
+          "#672E00",
+          "#8E4A00",
+          "#B16A00",
+          "#D48C3A",
+          "#EABA89",
+          "#FFEAD5"
         ]
       },
       "ground": {
@@ -199,6 +169,96 @@
           "#F2EEE6"
         ]
       },
+      "accent": {
+        "role": "tertiary",
+        "displayName": "Ledger Rust",
+        "canonical": "oklch(49.8% 0.150 38)",
+        "tonalRamp": [
+          "#190401",
+          "#450E00",
+          "#761800",
+          "#A03409",
+          "#C55733",
+          "#EA7A56",
+          "#FBAF96",
+          "#FFE6DA"
+        ]
+      },
+      "data-warm": {
+        "role": "tertiary",
+        "displayName": "Data Warm",
+        "canonical": "oklch(57.1% 0.160 40)",
+        "tonalRamp": [
+          "#1A0400",
+          "#470B00",
+          "#791300",
+          "#A33100",
+          "#C95424",
+          "#EE784B",
+          "#FEAE90",
+          "#FFE5D8"
+        ]
+      },
+      "platform-leetcode": {
+        "role": "tertiary",
+        "displayName": "Platform: LeetCode",
+        "canonical": "oklch(62.2% 0.171 41)",
+        "tonalRamp": [
+          "#1B0300",
+          "#480800",
+          "#7C0900",
+          "#A72B00",
+          "#CD5018",
+          "#F27444",
+          "#FFAC8D",
+          "#FFE5D7"
+        ]
+      },
+      "platform-codeforces": {
+        "role": "tertiary",
+        "displayName": "Platform: Codeforces",
+        "canonical": "oklch(50.7% 0.103 246)",
+        "tonalRamp": [
+          "#030C15",
+          "#11283C",
+          "#244866",
+          "#376B95",
+          "#548FC1",
+          "#85B3DC",
+          "#B2D6F5",
+          "#E1F1FF"
+        ]
+      },
+      "platform-codechef": {
+        "role": "tertiary",
+        "displayName": "Platform: CodeChef",
+        "canonical": "oklch(65.2% 0.132 82)",
+        "tonalRamp": [
+          "#110A00",
+          "#342300",
+          "#5A4001",
+          "#845F02",
+          "#AF8012",
+          "#CEA862",
+          "#EACD99",
+          "#FFECCC"
+        ]
+      },
+      "platform-other": {
+        "role": "neutral",
+        "displayName": "Platform: Other (neutral)",
+        "canonical": "oklch(49.4% 0.025 76)",
+        "tonalRamp": [
+          "#0D0B08",
+          "#28231C",
+          "#473E33",
+          "#665C4E",
+          "#867C6D",
+          "#A79D8E",
+          "#CAC3B9",
+          "#F1EEE9"
+        ]
+      },
       "ground-dark": {
         "role": "neutral",
         "displayName": "Ground (dark theme)"
@@ -231,6 +291,18 @@
         "role": "tertiary",
         "displayName": "Data Warm (dark theme)"
       },
+      "platform-codeforces-dark": {
+        "role": "tertiary",
+        "displayName": "Platform: Codeforces (dark theme)"
+      },
+      "platform-codechef-dark": {
+        "role": "tertiary",
+        "displayName": "Platform: CodeChef (dark theme)"
+      },
+      "platform-other-dark": {
+        "role": "neutral",
+        "displayName": "Platform: Other (dark theme)"
+      },
       "end-black-dark": {
         "role": "neutral",
         "displayName": "End Credits Black (dark theme)"
@@ -239,7 +311,7 @@
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "The hero name only, bone on orange, cut letters; second line indented .42em and tilted -1.4deg."
+        "purpose": "The hero name, bone on orange, cut letters; second line indented .42em and tilted -1.4deg. Smaller on the contact card."
       },
       "act-title": {
         "displayName": "Act Title",
@@ -251,7 +323,11 @@
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Demo heads, community, facets, in-the-works entries."
+        "purpose": "Demo heads, the Now Showing head, community, facets, in-the-works entries, rail entries and prev/next steps."
+      },
+      "role": {
+        "displayName": "Role",
+        "purpose": "The role line under the hero name and on the contact card: two roles split by a bone slash, each kept on one line."
       },
       "figure": {
         "displayName": "Figure",
@@ -259,7 +335,7 @@
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Buttons, nav, segments, stacks, credit roles, status credits. Always uppercase."
+        "purpose": "Buttons, nav, segments, stacks, credit roles, status credits, rail heads and marks, figure captions. Always uppercase."
       },
       "body": {
         "displayName": "Body",
@@ -271,14 +347,23 @@
       },
       "data": {
         "displayName": "Data",
-        "purpose": "Machine output only: logs, ladders, tapes, timestamps, terminal."
+        "purpose": "Machine output only: logs, ladders, tapes, timestamps, chart axes, legend values, terminal."
+      },
+      "signature": {
+        "displayName": "Signature",
+        "purpose": "Mrs Saint Delafield, self-hosted (fonts/mrs-saint-delafield-400-latin.woff2, var --f-sign). The contact card signature only, drawn in with a stepped clip-path wipe."
       }
     },
     "textures": [
       {
         "name": "grain",
         "value": "SVG feTurbulence fractalNoise, baseFrequency .85, 2 octaves, 220px tile, opacity .24",
-        "purpose": "Silk-screen grain over every colour field (hero, header over the hero, act openers, tala band, contact)."
+        "purpose": "Silk-screen grain over every colour field (hero, header over the hero, act openers, tala band, contact, the contact card top, the Raft demo sheet)."
+      },
+      {
+        "name": "scrim",
+        "value": "rgba(20,18,16,.68)",
+        "purpose": "Flat ink backdrop behind the contact card dialog; not a shadow."
       }
     ],
     "shadows": [],
@@ -286,7 +371,12 @@
       {
         "name": "state-step",
         "value": ".12s steps(2)",
-        "purpose": "Hover, toggle, disclosure rotation, Raft node state."
+        "purpose": "Hover, toggle, disclosure rotation, Raft node state, rail entry state, name tag inversion."
+      },
+      {
+        "name": "name-lift",
+        "value": ".16s steps(2,end)",
+        "purpose": "Hovering the hero name lifts each cut letter a further .045em and exaggerates its tilt."
       },
       {
         "name": "cut-in",
@@ -294,9 +384,19 @@
         "purpose": "The one authored entrance: hero name letters cut in from -.3em, -7deg."
       },
       {
-        "name": "disc-in",
-        "value": ".36s steps(3,end), 60ms stagger",
-        "purpose": "Raft discs scale in from .4 with the hero entrance."
+        "name": "card-in",
+        "value": ".36s steps(3,end), .28s delay",
+        "purpose": "The Now Showing card drops in from -18px, -2.5deg with the hero entrance."
+      },
+      {
+        "name": "card-drop",
+        "value": ".3s steps(3,end)",
+        "purpose": "The contact card sheet drops from -16px, -1.5deg when opened."
+      },
+      {
+        "name": "sign-in",
+        "value": ".95s steps(10,end), .2s delay; clip-path inset(0 100% 0 0) to inset(0 -10% 0 0)",
+        "purpose": "The signature on the contact card is drawn in left to right."
       },
       {
         "name": "flash",
@@ -333,12 +433,32 @@
         "value": "820px"
       },
       {
+        "name": "rail-disclosure",
+        "value": "900px"
+      },
+      {
         "name": "hero-stack",
         "value": "980px"
       },
       {
         "name": "nav-hide",
         "value": "1060px"
+      },
+      {
+        "name": "stage (container)",
+        "value": "760px"
+      }
+    ],
+    "shapes": [
+      {
+        "name": "snipped-corner",
+        "value": "clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%)",
+        "purpose": "The Now Showing card: a 45deg scissor snip at the top right, never a radius."
+      },
+      {
+        "name": "square-marks",
+        "value": "border-radius: 0 on bars, cells, markers, swatches",
+        "purpose": "Chart marks stay square; overrides the dataviz default of rounded data ends."
       }
     ]
   },
@@ -383,6 +503,30 @@
       "css": ".ds-top{display:flex;align-items:center;gap:22px;height:64px;padding:0 20px;background:var(--ground,#EFE6D2);color:var(--fg,#141210);border-bottom:2px solid var(--fg,#141210)}.ds-mark{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.65rem;letter-spacing:.03em;line-height:1;text-decoration:none;color:inherit}.ds-nav{display:flex;gap:2px;margin-left:auto}.ds-nav a{position:relative;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.12rem;letter-spacing:.07em;text-decoration:none;padding:10px 9px 7px;line-height:1;color:inherit}.ds-nav a:hover{text-decoration:underline}.ds-nav a:focus-visible{outline:3px solid #D85A26;outline-offset:3px}.ds-jl{position:absolute;left:4px;bottom:-9px;height:8px;width:calc(100% - 8px);overflow:visible;pointer-events:none}.ds-jl path{fill:none;stroke:#D85A26;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}.ds-jl-nav{bottom:-3px}"
     },
     {
+      "name": "Hero Name and Role Line",
+      "kind": "button",
+      "refersTo": "name-tag",
+      "description": "The cut-letter name is the button that opens the contact card; a bone name tag is pasted beside it and the role line sits beneath.",
+      "html": "<div class=\"ds-hero\"><button class=\"ds-name\"><span>Eashaan</span><span class=\"ds-l2\"><span>Manohar</span><span class=\"ds-tag\">Contact card<svg viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M2 10 10 2M4 2h6v6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg></span></span></button><p class=\"ds-role\"><span>Multi-domain engineer</span><span class=\"ds-sep\">/</span><span>AI + systems architect</span></p></div>",
+      "css": ".ds-hero{background:#D85A26;color:#141210;padding:24px}.ds-name{display:block;border:0;background:none;padding:0;cursor:pointer;text-align:left;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;color:#EFE6D2;font-size:5.4rem;line-height:.84;letter-spacing:.008em}.ds-name>span{display:block}.ds-l2{display:flex!important;flex-wrap:wrap;align-items:flex-start;gap:.06em .16em;margin-left:.42em;transform:rotate(-1.4deg);transform-origin:left center}.ds-tag{display:inline-flex;align-items:center;gap:7px;margin-top:.3em;font-size:1.06rem;line-height:1;letter-spacing:.09em;background:#EFE6D2;color:#141210;padding:.48em .62em .36em;transform:rotate(4deg);white-space:nowrap;transition:background-color .12s steps(2,end),color .12s steps(2,end)}.ds-tag svg{width:11px;height:11px}.ds-name:hover .ds-tag,.ds-name:focus-visible .ds-tag{background:#141210;color:#EFE6D2}.ds-name:focus-visible{outline:3px solid #141210;outline-offset:8px}.ds-role{margin:18px 0 0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;font-size:1.9rem;letter-spacing:.06em;line-height:1.08}.ds-role>span:not(.ds-sep){white-space:nowrap}.ds-sep{color:#EFE6D2;margin:0 .42em}"
+    },
+    {
+      "name": "Now Showing Card",
+      "kind": "card",
+      "refersTo": "now-card",
+      "description": "A bone card with a snipped corner pasted on the hero field; the newest tag carries the jittery line.",
+      "html": "<div class=\"ds-field\"><aside class=\"ds-now\"><div class=\"ds-now-head\"><h2>Now showing</h2><span>Updated 30 Nov</span></div><ol><li><p class=\"ds-meta\"><span class=\"ds-nt\">Building<svg class=\"ds-jl\" viewBox=\"0 0 100 8\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 4.6 L8 3.1 L16 5.2 L24 3.8 L32 4.9 L40 2.9 L48 4.4 L56 5.6 L64 3.3 L72 4.7 L80 3.6 L88 5.1 L96 4.0\"/></svg></span><time>30 Nov</time></p><p class=\"ds-nx\"><a href=\"#\">TinyInfer</a> Add INT8 GEMM with per-channel weights.</p></li><li><p class=\"ds-meta\"><span class=\"ds-nt\">Building</span><time>28 Nov</time></p><p class=\"ds-nx\"><a href=\"#\">Proctor</a> Add the response scanner.</p></li></ol></aside></div>",
+      "css": ".ds-field{background:#D85A26;padding:24px}.ds-now{background:#EFE6D2;color:#141210;padding:22px 22px 16px;max-width:380px;clip-path:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,0 100%);font-family:\"Libre Franklin\",system-ui,sans-serif}.ds-now-head{display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;border-bottom:2px solid #141210;padding:0 18px 10px 0}.ds-now-head h2{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;font-size:2.4rem;line-height:.9;letter-spacing:.03em}.ds-now-head span{font-size:.82rem;font-weight:600;color:#544C42}.ds-now ol{list-style:none;margin:0;padding:0}.ds-now li{padding:11px 0 10px;border-bottom:1px solid rgba(20,18,16,.2)}.ds-meta{display:flex;align-items:baseline;gap:10px;margin:0 0 4px}.ds-nt{position:relative;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.09em;font-size:1.06rem;line-height:1;color:#A63A12}.ds-meta time{font-family:\"JetBrains Mono\",ui-monospace,monospace;font-size:.72rem;color:#544C42}.ds-nx{margin:0;font-size:.95rem;line-height:1.45}.ds-nx a{font-weight:700;color:inherit;text-decoration-color:#D85A26;margin-right:.3em}.ds-nx a:hover{color:#A63A12}.ds-jl{position:absolute;left:0;bottom:-7px;height:8px;width:100%;overflow:visible;pointer-events:none}.ds-jl path{fill:none;stroke:#D85A26;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}"
+    },
+    {
+      "name": "Contact Card",
+      "kind": "card",
+      "refersTo": "contact-card",
+      "description": "Dialog sheet: orange top with the name in bone caps, credits-aligned rows with copy buttons, actions, and a signature.",
+      "html": "<div class=\"ds-cc\"><div class=\"ds-cc-top\"><p class=\"ds-cc-name\">Eashaan Manohar</p><p class=\"ds-cc-role\"><span>Multi-domain engineer</span><span class=\"ds-sep\">/</span><span>AI + systems architect</span></p><p class=\"ds-cc-where\">M.Tech CSE, NIT Calicut</p><button class=\"ds-cc-x\" aria-label=\"Close\"><svg viewBox=\"0 0 16 16\"><path d=\"M2 2l12 12M14 2 2 14\" stroke=\"currentColor\" stroke-width=\"2.4\" fill=\"none\"/></svg></button></div><ul class=\"ds-cc-rows\"><li><span class=\"ds-cc-k\">Email</span><span class=\"ds-cc-v\"><a href=\"#\">connectwitheashaan@gmail.com</a><button class=\"ds-cc-copy\">Copy</button></span></li><li><span class=\"ds-cc-k\">GitHub</span><span class=\"ds-cc-v\"><a href=\"#\">github.com/eashaanmano</a></span></li></ul><div class=\"ds-cc-sign\"><span>Eashaan Manohar</span><i></i></div></div>",
+      "css": ".ds-cc{max-width:560px;background:#EFE6D2;color:#141210;border:2px solid #141210;font-family:\"Libre Franklin\",system-ui,sans-serif}.ds-cc-top{position:relative;background:#D85A26;padding:22px 70px 18px 24px}.ds-cc-name{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;color:#EFE6D2;font-size:4.2rem;line-height:.86;letter-spacing:.008em}.ds-cc-role{margin:12px 0 0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.06em;font-size:1.22rem;line-height:1.1}.ds-sep{color:#EFE6D2;margin:0 .4em}.ds-cc-where{margin:4px 0 0;font-size:.92rem;font-weight:600}.ds-cc-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:2px solid #141210;background:transparent;color:#141210;display:grid;place-items:center;cursor:pointer;padding:0}.ds-cc-x svg{width:16px;height:16px}.ds-cc-x:hover{background:#141210;color:#EFE6D2}.ds-cc-x:focus-visible,.ds-cc-copy:focus-visible{outline:3px solid #141210;outline-offset:3px}.ds-cc-rows{list-style:none;margin:0;padding:6px 24px 2px}.ds-cc-rows li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 18px;align-items:center;min-height:48px;padding:4px 0;border-bottom:1px solid rgba(20,18,16,.18)}.ds-cc-k{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.08em;font-size:1.06rem;line-height:1;text-align:right;color:#544C42}.ds-cc-v{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px;min-width:0;font-size:.95rem}.ds-cc-v a{font-weight:600;color:inherit;overflow-wrap:anywhere;text-decoration-color:#D85A26}.ds-cc-v a:hover{color:#A63A12}.ds-cc-copy{margin-left:auto;min-height:36px;border:2px solid #141210;background:transparent;color:#141210;padding:.42em .7em .3em;cursor:pointer;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.08em;font-size:.98rem;line-height:1}.ds-cc-copy:hover{background:#141210;color:#EFE6D2}.ds-cc-sign{display:flex;flex-direction:column;align-items:flex-end;padding:6px 24px 18px}.ds-cc-sign span{font-family:\"Mrs Saint Delafield\",\"Segoe Script\",cursive;font-size:3.4rem;line-height:1.15;padding:0 6px;animation:ds-sign .95s steps(10,end) .2s both}.ds-cc-sign i{display:block;width:min(260px,70%);height:1px;background:#141210;margin-top:-4px}@keyframes ds-sign{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -10% 0 0)}}@media (prefers-reduced-motion:reduce){.ds-cc-sign span{animation:none}}"
+    },
+    {
       "name": "Act Opener",
       "kind": "custom",
       "description": "Full-bleed flat field with grain, one cut-letter act word and a bleeding cut-paper silhouette.",
@@ -397,12 +541,27 @@
       "css": ".ds-proj{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 40px;padding:32px 0;border-bottom:2px solid var(--fg,#141210);color:var(--fg,#141210);font-family:\"Libre Franklin\",system-ui,sans-serif}.ds-proj h3{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;text-transform:uppercase;font-size:4.4rem;line-height:.84}.ds-kind{margin:10px 0 0;font-weight:600}.ds-kind span{margin-left:8px;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.08em;color:#A63A12}.ds-stack{display:flex;flex-wrap:wrap;margin:14px 0 0;padding:0;list-style:none;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;letter-spacing:.07em;color:#544C42}.ds-stack li+li::before{content:\"/\";margin:0 .6em;color:#6A6052}.ds-spec{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-self:start;border-top:2px solid var(--fg,#141210)}.ds-spec dt,.ds-spec dd{padding:11px 0 9px;border-bottom:1px solid #CDBFA2}.ds-spec dt{font-size:.95rem;color:#544C42;padding-right:14px;line-height:1.35}.ds-spec dd{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-size:2.1rem;line-height:1;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.ds-spec dd small{font-size:.55em;letter-spacing:.06em;margin-left:3px;text-transform:uppercase}"
     },
     {
+      "name": "Projects Rail",
+      "kind": "nav",
+      "refersTo": "rail-link-current",
+      "description": "Sticky rail of projects by category; rust category heads and status marks; the current entry is an ink slab.",
+      "html": "<nav class=\"ds-rail\"><div class=\"ds-rail-top\"><b>All projects</b><span>14</span></div><h3>Systems</h3><ol><li><a class=\"ds-xl\" href=\"#\" aria-current=\"true\"><b>RaftKV</b><i>Live demo</i><span>Distributed key-value store</span></a></li><li><a class=\"ds-xl\" href=\"#\"><b>OrderBook</b><i>Building</i><span>Matching engine and market data</span></a></li></ol><h3>AI and ML</h3><ol><li><a class=\"ds-xl\" href=\"#\"><b>TinyInfer</b><i>Building</i><span>CPU inference runtime</span></a></li></ol></nav>",
+      "css": ".ds-rail{width:236px;color:#141210;font-family:\"Libre Franklin\",system-ui,sans-serif}.ds-rail-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:2px solid #141210;padding-bottom:8px}.ds-rail-top b{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.08em;font-size:1.2rem;line-height:1}.ds-rail-top span{font-size:.82rem;color:#544C42}.ds-rail h3{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.08em;font-size:1rem;line-height:1.15;color:#A63A12;margin:20px 0 2px}.ds-rail ol{list-style:none;margin:0;padding:0}.ds-xl{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:0 8px;padding:9px 8px 8px;margin:0 -8px;border-bottom:1px solid #CDBFA2;text-decoration:none;color:#141210;transition:background-color .12s steps(2,end),color .12s steps(2,end)}.ds-xl b{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;font-size:1.4rem;letter-spacing:.03em;line-height:1}.ds-xl i{font-style:normal;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.08em;font-size:.86rem;line-height:1;color:#A63A12;white-space:nowrap}.ds-xl span{grid-column:1/-1;font-size:.82rem;line-height:1.35;color:#544C42;margin-top:3px}.ds-xl:hover{background:rgba(20,18,16,.07)}.ds-xl[aria-current=\"true\"]{background:#141210;color:#EFE6D2}.ds-xl[aria-current=\"true\"] span,.ds-xl[aria-current=\"true\"] i{color:#D9D0BD}.ds-xl:focus-visible{outline:3px solid #D85A26;outline-offset:-3px}"
+    },
+    {
       "name": "Demo Sheet",
       "kind": "card",
       "refersTo": "demo-sheet",
       "description": "The frame every live demo sits in: sheet surface, 2px ink border, square corners.",
       "html": "<section class=\"ds-demo\"><div class=\"ds-demo-head\"><h4>Idempotent ledger</h4><p>Retry a payment. The journal never posts twice.</p></div><button class=\"ds-demo-btn\">Pay 500</button> <button class=\"ds-demo-btn\">Retry</button><p class=\"ds-demo-foot\">Synthetic data, run in your browser.</p></section>",
       "css": ".ds-demo{background:var(--sheet,#F7F1E4);border:2px solid var(--fg,#141210);border-radius:0;padding:18px 22px 20px;color:var(--fg,#141210);font-family:\"Libre Franklin\",system-ui,sans-serif}.ds-demo-head{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;justify-content:space-between;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid #CDBFA2}.ds-demo-head h4{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;text-transform:uppercase;font-size:1.9rem;line-height:1;letter-spacing:.02em}.ds-demo-head p{margin:0;font-size:.92rem;color:#544C42}.ds-demo-btn{min-height:40px;padding:.5em .85em .38em;border:2px solid currentColor;border-radius:0;background:transparent;color:inherit;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.04rem;letter-spacing:.07em;line-height:1;cursor:pointer;transition:background-color .12s,color .12s}.ds-demo-btn:hover{background:#141210;color:#EFE6D2}.ds-demo-btn:focus-visible{outline:3px solid #D85A26;outline-offset:3px}.ds-demo-foot{margin:14px 0 0;font-size:.88rem;color:#544C42}"
+    },
+    {
+      "name": "Platform Segmented Bar",
+      "kind": "custom",
+      "description": "Competitive-programming share by platform: square segments in validated categorical slots, square swatch legend, ink tooltip.",
+      "html": "<figure class=\"ds-cp\"><figcaption>Problems by platform<span>All time</span></figcaption><div class=\"ds-sbar\"><i style=\"flex:52;background:#D85A26;color:#141210\">412</i><i style=\"flex:31;background:#2A6A9C;color:#EFE6D2\">246</i><i style=\"flex:12;background:#B8860B;color:#141210\">95</i><i style=\"flex:5;background:#6A6052;color:#EFE6D2\">38</i></div><ul class=\"ds-lg\"><li><i style=\"background:#D85A26\"></i>LeetCode<b>412</b><em>52%</em></li><li><i style=\"background:#2A6A9C\"></i>Codeforces<b>246</b><em>31%</em></li><li><i style=\"background:#B8860B\"></i>CodeChef<b>95</b><em>12%</em></li><li><i style=\"background:#6A6052\"></i>Other<b>38</b><em>5%</em></li></ul><div class=\"ds-tip\"><b>1,842</b>Codeforces, Mar 2026</div></figure>",
+      "css": ".ds-cp{margin:0;max-width:520px;color:#141210;font-family:\"Libre Franklin\",system-ui,sans-serif;position:relative}.ds-cp figcaption{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.08em;font-size:1.14rem;line-height:1.1;margin-bottom:12px}.ds-cp figcaption span{font-family:\"Libre Franklin\",system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:.82rem;color:#544C42;margin-left:8px}.ds-sbar{display:flex;gap:2px;height:60px}.ds-sbar i{display:flex;align-items:center;justify-content:center;font-style:normal;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-size:1.45rem;letter-spacing:.03em;line-height:1;min-width:3px;overflow:hidden}.ds-lg{list-style:none;margin:12px 0 0;padding:0}.ds-lg li{display:grid;grid-template-columns:14px minmax(0,1fr) auto 4.2ch;gap:0 12px;align-items:center;padding:7px 0 6px;border-bottom:1px solid #CDBFA2;font-size:.92rem;line-height:1.35}.ds-lg li>i{width:14px;height:14px}.ds-lg b{font-weight:400;font-family:\"JetBrains Mono\",ui-monospace,monospace;font-size:.8rem}.ds-lg em{font-style:normal;font-family:\"JetBrains Mono\",ui-monospace,monospace;font-size:.76rem;color:#544C42;text-align:right}.ds-tip{display:inline-block;margin-top:14px;background:#141210;color:#EFE6D2;padding:6px 9px 5px;font-size:.8rem;line-height:1.35;white-space:nowrap}.ds-tip b{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;font-weight:400;font-size:1.08rem;letter-spacing:.04em;margin-right:6px}"
     },
     {
       "name": "Screen Credits Row",
@@ -422,23 +581,28 @@
   ],
   "narrative": {
     "northStar": "Title Sequence",
-    "overview": "The page plays like a mid-century opening title sequence. Each act opens on one flat colour field, carries one idea, and cuts to the next; the cut-paper shapes on those fields are not decoration but the live demos themselves (the Raft cluster is five ink discs on orange, the tala is eight paper hands). Between the acts, reading happens on bone stock under ink rules, set like screen credits: right-aligned role, left-aligned names, a centred end-credits roll.\n\nDensity is cinematic at the openers and documentary inside them. Titles are enormous skinny caps set slightly off their baseline, as if each letter were cut and pasted; reading text is a sober grotesque at a comfortable measure; numbers that prove something are set in the title face, large and tabular, on measured spec sheets. Everything is square-edged and flat. Depth comes from colour fields, ink rules and a faint silk-screen grain, never from shadow. Motion is staccato: stepped timing, one authored entrance, nothing animated under reduced motion.\n\nThe world refuses the developer-portfolio default: rounded cards, pill chips and a dark neon hero.",
+    "overview": "The page plays like a mid-century opening title sequence. Each act opens on one flat colour field, carries one idea, and cuts to the next; the cut-paper shapes on those fields are not decoration but the live demos themselves (the Raft cluster is five ink discs on an orange sheet inside its project, the tala is eight paper hands). Between the acts, reading happens on bone stock under ink rules, set like screen credits: right-aligned role, left-aligned names, a centred end-credits roll.\n\nDensity is cinematic at the openers and documentary inside them. Titles are enormous skinny caps set slightly off their baseline, as if each letter were cut and pasted; reading text is a sober grotesque at a comfortable measure; numbers that prove something are set in the title face, large and tabular, on measured spec sheets. Everything is square-edged and flat. Depth comes from colour fields, ink rules and a faint silk-screen grain, never from shadow. Motion is staccato: stepped timing, one authored entrance, nothing animated under reduced motion.\n\nThe world refuses the developer-portfolio default: rounded cards, pill chips and a dark neon hero.",
     "keyCharacteristics": [
       "One flat colour field per act (orange, ochre, midnight, olive), with a cut-paper silhouette bleeding off the edge.",
-      "League Gothic skinny caps for every title, label and button; Libre Franklin for reading; JetBrains Mono for data only.",
-      "Square corners everywhere; 2px ink rules carry structure, 1px hairlines divide inside.",
+      "League Gothic skinny caps for every title, label and button; Libre Franklin for reading; JetBrains Mono for data only; one handwritten signature on the contact card.",
+      "Square corners everywhere; 2px ink rules carry structure, 1px hairlines divide inside. The one cut corner is a snip, not a radius.",
       "A jittery hand-drawn line marks whatever is live.",
       "Stepped motion; no easing curves on state change."
     ],
     "rules": [
       {
         "name": "The Field Keeps Its Ink Rule",
-        "body": "Orange fields (hero, contact, header over the hero) pin ink type, ink buttons and ink focus rings in both themes. The dark theme changes the ground, never the fields.",
+        "body": "Orange fields (hero, contact, header over the hero, the Raft demo sheet, the contact card) pin ink type, ink buttons and ink focus rings in both themes. The dark theme changes the ground, never the fields, and never the bone cards pasted on them.",
         "section": "colors"
       },
       {
         "name": "The One Field Per Act Rule",
         "body": "Each act opener is a single flat field with a single silhouette. Fields never gradient, never split, never stack two colours.",
+        "section": "colors"
+      },
+      {
+        "name": "The Platform Keeps Its Colour Rule",
+        "body": "A competitive-programming platform owns one slot everywhere it appears (segment, legend swatch, table) and is never re-coloured by rank or position. The heatmap is sequential, not categorical: four steps of orange mixed into the ground (none, 32%, 58%, full) topped by Ledger Rust.",
         "section": "colors"
       },
       {
@@ -448,7 +612,7 @@
       },
       {
         "name": "The Mono Is Data Rule",
-        "body": "JetBrains Mono appears only where a value is machine output: logs, prices, timestamps, terminal. Never for headings, labels or decoration.",
+        "body": "JetBrains Mono appears only where a value is machine output: logs, prices, timestamps, chart axes, terminal. Never for headings, labels or decoration.",
         "section": "typography"
       },
       {
@@ -457,33 +621,45 @@
         "section": "typography"
       },
       {
+        "name": "The One Signature Rule",
+        "body": "The script face appears once, as the signature on the contact card. It is never a heading, a label or a pull quote.",
+        "section": "typography"
+      },
+      {
         "name": "The Credits Alignment Rule",
-        "body": "Lists of roles and names (toolkit, awards, education) are set as screen credits: role right-aligned in the left column, names left-aligned in the right, meeting at a shared gutter.",
+        "body": "Lists of roles and names (toolkit, awards, education, the contact card's rows) are set as screen credits: role right-aligned in the left column, names left-aligned in the right, meeting at a shared gutter.",
         "section": "layout"
       },
       {
         "name": "The Paper Has No Shadow Rule",
         "body": "Cut paper lies flat on the field. Separation is a rule, a field change or a tonal step; never a drop shadow, glow or blur.",
         "section": "elevation"
+      },
+      {
+        "name": "The Square Mark Rule",
+        "body": "Chart marks keep the world's square corners: bar segments, heatmap cells and the rating chart's markers are unrounded. This overrides the dataviz default of rounded data ends.",
+        "section": "shapes"
       }
     ],
     "dos": [
       "**Do** open every major act on one flat field (orange #D85A26, ochre #C27A1F, midnight #2E4A5C or olive #5E5A3E) with grain and a single cut-paper silhouette.",
       "**Do** set every title, label, button and status credit in League Gothic uppercase, and run act titles through the cut-letter treatment (±0.035em, ±1.3deg, seeded).",
-      "**Do** keep ink type, ink buttons and ink focus rings on the orange fields in both themes.",
+      "**Do** keep ink type, ink buttons and ink focus rings on the orange fields, orange demo sheets and the contact card in both themes.",
       "**Do** carry structure with 2px ink rules and divide inside with 1px hairlines (#CDBFA2 light, #3B342C dark).",
-      "**Do** set proving numbers in the figure style on a spec sheet, with the source or hardware caveat beneath.",
+      "**Do** set proving numbers in the figure style on a spec sheet, with the source or hardware caveat beneath; where nothing is measured yet, say so in one plain sentence.",
       "**Do** mark the live thing with the jittery line, and only the live thing.",
-      "**Do** time state changes with `steps()`: 0.12s steps(2) for hover and toggles, steps(3) to steps(5) for flashes and bars.",
+      "**Do** time state changes with `steps()`: 0.12s steps(2) for hover and toggles, steps(3) to steps(5) for flashes and bars, steps(10) for the signature wipe.",
+      "**Do** colour competitive-programming platforms only from their validated slots, and keep chart marks square.",
       "**Do** show existing photographs and thumbnails grayscale at rest, colour on hover."
     ],
     "donts": [
-      "**Don't** round a corner. Circles are allowed only where the content is a disc.",
+      "**Don't** round a corner. Circles are allowed only where the content is a disc; a cut corner is a 45deg snip, never a radius.",
       "**Don't** use pill chips, rounded cards or a dark neon hero.",
       "**Don't** add drop shadows, glows or blurs to lift a surface.",
       "**Don't** use JetBrains Mono for anything that is not data.",
+      "**Don't** use the signature face anywhere but the contact card's signature.",
       "**Don't** gradient or split a field, or put two silhouettes on one act.",
-      "**Don't** add a second authored entrance; the hero title and cluster cut in once (steps(3), 34ms per letter), and nothing animates under reduced motion.",
+      "**Don't** add a second authored entrance; the hero name letters and the Now Showing card cut in once (steps(3), 34ms per letter, the card after 0.28s), and nothing animates under reduced motion.",
       "**Don't** set Orange #D85A26 as text on bone; use Ledger Rust #A63A12 for text-weight accents."
     ]
   }

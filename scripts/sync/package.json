@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-sync",
+  "private": true,
+  "type": "module",
+  "description": "Builds data/now.json, data/projects.json and data/cp.json for eashaan.runs-on.dev",
+  "engines": { "node": ">=22" },
+  "scripts": { "sync": "node sync.mjs" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0"
+  }
+}

@@ -17,9 +17,9 @@ THESIS: The page plays like a mid-century opening title sequence: one flat colou
 
 OWN-WORLD: Burnt-orange field (#D85A26), ink (#141210), bone stock (#EFE6D2), with olive (#5E5A3E), midnight (#2E4A5C) and ochre (#C27A1F) as act fields. Flat fields, square edges, no shadows, a faint silk-screen grain. League Gothic skinny caps set slightly off baseline for titles, Libre Franklin for reading, JetBrains Mono only for data. Buttons are ink-outlined boxes; primary is an ink slab with bone caps.
 
-STORY: In one screen the visitor reads who he is, crashes a live Raft leader, and can open the resume. Scrolling cuts through acts: Work, Projects (each a title card with a measured spec sheet and its live demo), Research, Toolkit as credits, Off the keyboard, End credits for awards and education, and a closing contact card. They leave believing the numbers, and they email him.
+STORY: In one screen the visitor reads who he is and what he is doing this week, and can open the resume or his contact card. Scrolling cuts through acts: Work, Projects (an explorer: a rail of fourteen projects in four categories, one title card open at a time with its measured spec sheet, its live demo and a summary column synced from the repo), Research, Toolkit as credits, Off the keyboard, End credits for awards and education, and a closing contact card. They leave believing the numbers, and they email him.
 
-FIRST VIEWPORT: Full-bleed orange field. Left two-thirds: EASHAAN / MANOHAR in giant bone skinny caps, the second line indented and tilted; under it one ink line of thesis, the role switch (Everything / SDE roles / AI, ML and data roles) and two actions, Resume (ink slab) and Copy email (outline). Right third: the live five-node Raft cluster as black cut-paper discs on the orange, a jittering bone line circling the leader, a one-line status credit and a Crash the leader button. Slim header on the field: name, section links, Jump to (Ctrl K), theme.
+FIRST VIEWPORT: Full-bleed orange field. Left two-thirds: EASHAAN / MANOHAR in giant bone skinny caps, the second line indented and tilted, the whole name a button that opens the contact card (a bone "Contact card" tag cut beside it); under it the role line (Multi-domain engineer / AI + systems architect) in ink caps, one ink line of thesis, the role switch (Everything / SDE roles / AI, ML and data roles) and two actions, Resume (ink slab) and Copy email (outline). Right third: Now showing, a bone card with a snipped corner listing the four newest entries of the synced feed (tag, date, line), the jittery line under the newest tag. The Raft cluster moved into the RaftKV project as an orange field sheet (user request, Dec 2026). Slim header on the field: name, section links, Jump to (Ctrl K), theme.
 
 FORM: Challenger world "Title Sequence" (catalog posters-covers-sleeves-saul-bass-title), chosen by the user over the assigned Market Monitor and the Datasheet pick; seed:67c5ae9b1ae1c4be. Signature interaction: a jittery hand-drawn line marks whatever is live (leader node, active section link, chosen role). Motion grammar: staccato paper-cut jumps (stepped timing), one orchestrated title entrance on load, nothing animated under reduced motion.
 
@@ -30,6 +30,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 The Adi talam player as eight cut-paper hands: each beat swaps the silhouette (clap, finger counts, wave) as the tala plays.
 
 ## Unresolved
+
+- The sync job's model path runs only once the owner adds model secrets (Azure OpenAI, Groq or Claude); until then entries use the source text.
 
 - The new CV carries a headshot; the site does not use it yet (offered to the user, not added unasked).
 - Resolved: the user supplied a new CV (Nov 2026) that the site and resume link now follow. ServeSim's repo is not public yet, so its card has no source link.

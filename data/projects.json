@@ -1,0 +1,188 @@
+{
+  "generatedAt": "2026-12-01T12:12:54.848Z",
+  "categories": {
+    "systems": "Backend and distributed systems",
+    "perf": "Performance engineering",
+    "llm": "LLM infrastructure and agents",
+    "ml": "Applied ML and research"
+  },
+  "items": [
+    {
+      "repo": "proctor",
+      "panel": "proctor",
+      "url": "https://github.com/eashaanmano/proctor",
+      "homepage": null,
+      "pushedAt": "2026-11-30T18:03:09Z",
+      "commits30": 3,
+      "lastCommit": {
+        "subject": "Add the policy engine, the default policy and the policy reference",
+        "date": "2026-11-30T18:03:02Z"
+      },
+      "languages": [
+        {
+          "name": "TypeScript",
+          "pct": 99
+        },
+        {
+          "name": "JavaScript",
+          "pct": 1
+        }
+      ],
+      "hash": "d0a997aaa18e7b6e",
+      "summary": "Proctor sits between an AI agent and the MCP tool servers it uses. It decides every tool call against a policy you can read, holds risky calls for a person, scans what comes back for secrets and injected instructions, and records all of it in a tamper-evident ledger.",
+      "recent": "3 commits in the last 30 days; the latest: “Add the policy engine, the default policy and the policy reference”.",
+      "by": "source"
+    },
+    {
+      "repo": "TinyInfer",
+      "panel": "tinyinfer",
+      "url": "https://github.com/eashaanmano/TinyInfer",
+      "homepage": null,
+      "pushedAt": "2026-11-30T17:58:32Z",
+      "commits30": 4,
+      "lastCommit": {
+        "subject": "Add INT8 GEMM: per-channel weights, dynamic per-row activations, VNNI paths",
+        "date": "2026-11-30T17:58:28Z"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "pct": 99
+        },
+        {
+          "name": "C",
+          "pct": 1
+        }
+      ],
+      "hash": "c9dd12ba59a906af",
+      "summary": "A C++20 CPU inference engine for PyTorch models (work in progress).",
+      "recent": "4 commits in the last 30 days; the latest: “Add INT8 GEMM: per-channel weights, dynamic per-row activations, VNNI paths”.",
+      "by": "source"
+    },
+    {
+      "repo": "orderbook",
+      "panel": "orderbook",
+      "url": "https://github.com/eashaanmano/orderbook",
+      "homepage": null,
+      "pushedAt": "2026-11-26T18:56:35Z",
+      "commits30": 11,
+      "lastCommit": {
+        "subject": "Write README: architecture, design choices, results, caveats",
+        "date": "2026-11-26T18:56:27Z"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "pct": 88
+        },
+        {
+          "name": "Python",
+          "pct": 8
+        },
+        {
+          "name": "CMake",
+          "pct": 3
+        },
+        {
+          "name": "Shell",
+          "pct": 1
+        }
+      ],
+      "hash": "f57d0c2d4ab05046",
+      "summary": "A price-time-priority matching engine with limit, market, IOC and FOK orders, plus cancel and modify. It has a zero-allocation hot path and is checked against a slow reference engine by differential fuzzing.",
+      "recent": "11 commits in the last 30 days; the latest: “Write README: architecture, design choices, results, caveats”.",
+      "by": "source"
+    },
+    {
+      "repo": "HireFlo",
+      "panel": "hireflo",
+      "url": "https://github.com/eashaanmano/HireFlo",
+      "homepage": null,
+      "pushedAt": "2026-11-26T17:57:45Z",
+      "commits30": 19,
+      "lastCommit": {
+        "subject": "Job notification form page, cell review page and inbox entry",
+        "date": "2026-11-25T16:53:29Z"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 59
+        },
+        {
+          "name": "TypeScript",
+          "pct": 36
+        },
+        {
+          "name": "CSS",
+          "pct": 4
+        }
+      ],
+      "hash": "7c8be6ef2bb8fe6b",
+      "summary": "Placement cells already run on spreadsheets, e-mail and recruiters' own portals. HireFlo doesn't replace any of that.",
+      "recent": "19 commits in the last 30 days; the latest: “Job notification form page, cell review page and inbox entry”.",
+      "by": "source"
+    },
+    {
+      "repo": "ledgerflow",
+      "panel": "ledgerflow",
+      "url": "https://github.com/eashaanmano/ledgerflow",
+      "homepage": null,
+      "pushedAt": "2026-11-04T16:15:37Z",
+      "commits30": 3,
+      "lastCommit": {
+        "subject": "Add README with architecture, design decisions and benchmark results",
+        "date": "2026-11-04T16:15:21Z"
+      },
+      "languages": [
+        {
+          "name": "JavaScript",
+          "pct": 40
+        },
+        {
+          "name": "Java",
+          "pct": 34
+        },
+        {
+          "name": "TypeScript",
+          "pct": 19
+        },
+        {
+          "name": "CSS",
+          "pct": 4
+        }
+      ],
+      "hash": "8c3184ca5c9b91a2",
+      "summary": "A small Stripe-style payments backend. Clients move money between accounts through a double-entry ledger, and every change is pushed to their servers as signed, retried webhooks.",
+      "recent": "3 commits in the last 30 days; the latest: “Add README with architecture, design decisions and benchmark results”.",
+      "by": "source"
+    },
+    {
+      "repo": "raftkv",
+      "panel": "raftkv",
+      "url": "https://github.com/eashaanmano/raftkv",
+      "homepage": null,
+      "pushedAt": "2026-10-26T10:11:09Z",
+      "commits30": 0,
+      "lastCommit": null,
+      "languages": [
+        {
+          "name": "Go",
+          "pct": 98
+        },
+        {
+          "name": "Shell",
+          "pct": 1
+        },
+        {
+          "name": "Makefile",
+          "pct": 1
+        }
+      ],
+      "hash": "8a62008352faf926",
+      "summary": "A fault-tolerant, linearizable, sharded key-value store built on a from-scratch implementation of Raft in Go, with a Jepsen-style fault injector and a linearizability checker.",
+      "recent": "",
+      "by": "source"
+    }
+  ]
+}

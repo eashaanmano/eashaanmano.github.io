@@ -1,0 +1,78 @@
+name: Sync site data
+
+# Rebuilds data/now.json, data/projects.json and data/cp.json, commits them if they changed,
+# and asks GitHub Pages to republish. See scripts/sync/sync.mjs for what each file holds.
+on:
+  schedule:
+    - cron: '23 */6 * * *' # every six hours
+  workflow_dispatch:
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled, deleted]
+  push:
+    branches: [main]
+    paths:
+      - content/now.md
+      - scripts/sync/**
+
+permissions:
+  contents: write
+  pages: write
+  issues: read
+
+concurrency:
+  group: sync-site-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    # Only your own issues feed the site; anyone else's are ignored.
+    if: github.event_name != 'issues' || github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/sync/package-lock.json
+
+      - run: npm ci --prefix scripts/sync --no-audit --no-fund
+
+      - name: Build the data files
+        run: node scripts/sync/sync.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SYNC_OWNER: ${{ github.repository_owner }}
+          # A model is optional; set any of these and the job uses them in this order: Azure, Groq, Claude.
+          AZURE_OPENAI_ENDPOINT: ${{ secrets.AZURE_OPENAI_ENDPOINT }}
+          AZURE_OPENAI_API_KEY: ${{ secrets.AZURE_OPENAI_API_KEY }}
+          AZURE_OPENAI_DEPLOYMENT: ${{ secrets.AZURE_OPENAI_DEPLOYMENT }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SYNC_MODEL: ${{ vars.SYNC_MODEL }}
+          SYNC_PROVIDER: ${{ vars.SYNC_PROVIDER }}
+
+      - name: Commit changes
+        id: commit
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync site data"
+          git pull --rebase origin main
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Republish the site
+        if: steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        run: gh api --method POST "repos/${{ github.repository }}/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}

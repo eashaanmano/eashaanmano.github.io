@@ -4,3 +4,6 @@
 # Design working files (the decision round and downloaded reference boards)
 .impeccable/decision/
 .impeccable/reference/
+
+# Sync job dependencies
+scripts/sync/node_modules/

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:13:01.260Z",
+  "generatedAt": "2026-12-01T12:33:49.784Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -22,8 +22,9 @@
       "url": "https://github.com/eashaanmano/TinyInfer/commits",
       "count": 1,
       "hash": "a3ef52eaf8f49fc8",
-      "text": "Add INT8 GEMM: per-channel weights, dynamic per-row activations, VNNI paths.",
-      "by": "source"
+      "text": "I added INT8 GEMM support with per-channel weights, dynamic per-row activations, and VNNI paths to TinyInfer.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:proctor:2026-11-30",
@@ -34,8 +35,9 @@
       "url": "https://github.com/eashaanmano/proctor/commits",
       "count": 1,
       "hash": "89c0a0f4aa755c60",
-      "text": "Add the policy engine, the default policy and the policy reference.",
-      "by": "source"
+      "text": "I added the policy engine, default policy, and policy reference to Proctor this week.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:TinyInfer:2026-11-23",
@@ -46,8 +48,9 @@
       "url": "https://github.com/eashaanmano/TinyInfer/commits",
       "count": 3,
       "hash": "d9d10ece60987d7e",
-      "text": "Add BLIS-style packed GEMM with AVX-512/AVX2/NEON micro-kernels and OpenMP, and 2 more commits.",
-      "by": "source"
+      "text": "I added BLIS-style packed GEMM with AVX-512/AVX2/NEON micro-kernels, OpenMP, scalar GEMM kernels, and project scaffolding to TinyInfer.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:proctor:2026-11-23",
@@ -58,8 +61,9 @@
       "url": "https://github.com/eashaanmano/proctor/commits",
       "count": 2,
       "hash": "ac4704b496b6d6cf",
-      "text": "Add the response scanner for secrets, personal data and prompt injection, and 1 more commit.",
-      "by": "source"
+      "text": "I implemented a response scanner for secrets and prompt injection and set up the monorepo and hash-chained ledger in Proctor.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:orderbook:2026-11-23",
@@ -70,8 +74,9 @@
       "url": "https://github.com/eashaanmano/orderbook/commits",
       "count": 3,
       "hash": "d20793dc44caf761",
-      "text": "Write README: architecture, design choices, results, caveats, and 2 more commits.",
-      "by": "source"
+      "text": "I wrote the README, added the Avellaneda-Stoikov market maker and backtester, and Binance depth and trade recorder to OrderBook.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:HireFlo:2026-11-23",
@@ -82,8 +87,9 @@
       "url": "https://github.com/eashaanmano/HireFlo/commits",
       "count": 11,
       "hash": "c002db4c512dce3e",
-      "text": "Job notification form page, cell review page and inbox entry, and 10 more commits.",
-      "by": "source"
+      "text": "I added job notification and cell review pages, alerts, Google sign-in for NITC accounts, and documented login rules in HireFlo.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:orderbook:2026-11-16",
@@ -94,8 +100,9 @@
       "url": "https://github.com/eashaanmano/orderbook/commits",
       "count": 3,
       "hash": "c6cb7c3c21440487",
-      "text": "Add threaded gateway -> engine -> publisher pipeline, and 2 more commits.",
-      "by": "source"
+      "text": "I added a threaded gateway-engine-publisher pipeline, replay tooling, and Google Benchmark suite to OrderBook.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:HireFlo:2026-11-16",
@@ -106,8 +113,9 @@
       "url": "https://github.com/eashaanmano/HireFlo/commits",
       "count": 7,
       "hash": "61a9fe94b2e41063",
-      "text": "Finetune details in README, and 6 more commits.",
-      "by": "source"
+      "text": "I refined the README, added a demo data refresh workflow, hosted the demo on Render and Neon, and integrated LangSmith tracing in HireFlo.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:HireFlo:2026-11-09",
@@ -118,8 +126,9 @@
       "url": "https://github.com/eashaanmano/HireFlo/commits",
       "count": 1,
       "hash": "b10807204aa01622",
-      "text": "HireFlo (DriveOps): placement drive operations platform with CP-SAT scheduling, live re-planning and grounded AI assistant.",
-      "by": "source"
+      "text": "I built HireFlo, a placement drive operations platform with CP-SAT scheduling, live re-planning, and grounded AI assistant.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:orderbook:2026-11-09",
@@ -130,8 +139,9 @@
       "url": "https://github.com/eashaanmano/orderbook/commits",
       "count": 4,
       "hash": "ac35db1e9e3df63e",
-      "text": "Add binary formats, L2-to-orders converter and unit tests, and 3 more commits.",
-      "by": "source"
+      "text": "I added binary formats, converters, ring buffer, latency histogram, helpers, reference engine, fuzzer, and implemented matching engine in OrderBook.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:orderbook:2026-11-02",
@@ -142,8 +152,9 @@
       "url": "https://github.com/eashaanmano/orderbook/commits",
       "count": 1,
       "hash": "8f2b0b149642db23",
-      "text": "Add allocation-free building blocks: object pool, flat hash map, level bitmap.",
-      "by": "source"
+      "text": "I added allocation-free building blocks including object pool, flat hash map, and level bitmap to OrderBook.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:ledgerflow:2026-11-02",
@@ -154,8 +165,9 @@
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
       "count": 3,
       "hash": "32c44e57dae19af0",
-      "text": "Add README with architecture, design decisions and benchmark results, and 2 more commits.",
-      "by": "source"
+      "text": "I added README, concurrency and load tests, CI workflow, React dashboard, and wired services with docker-compose in LedgerFlow.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:ledgerflow:2026-10-26",
@@ -166,8 +178,9 @@
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
       "count": 5,
       "hash": "c28a280e7acd623f",
-      "text": "Add upstream proxy, request-id tracing and SSE event hub, and 4 more commits.",
-      "by": "source"
+      "text": "I added upstream proxy, tracing, SSE event hub, API key auth, Lua token bucket, circuit breaker, demo webhook, stream ingest, and HMAC signing in LedgerFlow.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:raftkv:2026-10-26",
@@ -178,8 +191,9 @@
       "url": "https://github.com/eashaanmano/raftkv/commits",
       "count": 2,
       "hash": "887b39e0d2d907b2",
-      "text": "README with design and results, and 1 more commit.",
-      "by": "source"
+      "text": "I added README with design and results, Docker compose cluster, and nemesis script in RaftKV.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:ledgerflow:2026-10-19",
@@ -190,8 +204,9 @@
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
       "count": 5,
       "hash": "d9737c007dbc4703",
-      "text": "Add concurrency, idempotency and outbox integration tests, and 4 more commits.",
-      "by": "source"
+      "text": "I added integration tests, outbox relay, reconciliation job, REST API, and implemented transfers with ordered locking and idempotency in LedgerFlow.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:raftkv:2026-10-19",
@@ -202,8 +217,9 @@
       "url": "https://github.com/eashaanmano/raftkv/commits",
       "count": 5,
       "hash": "b2e30059f4c3a890",
-      "text": "Closed-loop load generator with leader-failover measurement, and 4 more commits.",
-      "by": "source"
+      "text": "I added closed-loop load generator, grpc transport, fault injector, linearizability checker, and end-to-end tests in RaftKV.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:orderbook:2026-10-19",
@@ -214,8 +230,9 @@
       "url": "https://github.com/eashaanmano/orderbook/commits",
       "count": 1,
       "hash": "d6a2f5ddbc1ddb58",
-      "text": "Scaffold project: CMake build and core order/trade types.",
-      "by": "source"
+      "text": "I scaffolded the OrderBook project with CMake build and core order and trade types.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:ledgerflow:2026-10-12",
@@ -226,8 +243,9 @@
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
       "count": 2,
       "hash": "6fbc94879c0f1106",
-      "text": "Add JDBC repositories for accounts, transfers, idempotency keys and outbox, and 1 more commit.",
-      "by": "source"
+      "text": "I added JDBC repositories, double-entry schema, domain model, and Spring Boot skeleton in LedgerFlow.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:raftkv:2026-10-12",
@@ -238,8 +256,29 @@
       "url": "https://github.com/eashaanmano/raftkv/commits",
       "count": 1,
       "hash": "cf29414e187e781d",
-      "text": "Replicated state machine, group commit, exactly-once writes, Clerk.",
-      "by": "source"
+      "text": "I implemented replicated state machine, group commit, exactly-once writes, and Clerk in RaftKV.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "id": "note:a5154b307ecb622c",
+      "date": "2026-10-15",
+      "tag": "academic",
+      "source": "note",
+      "hash": "01a4b88f62e52c1f",
+      "text": "I studied algorithms and complexity, machine learning, and computer architecture in Semester 1 at NIT Calicut.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "id": "note:4ff7753a154cfa78",
+      "date": "2026-10-12",
+      "tag": "reading",
+      "source": "note",
+      "hash": "3d26f6bf96faebe1",
+      "text": "I reread the replication chapter in Designing Data-Intensive Applications after implementing Raft, gaining new insights.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     }
   ]
 }

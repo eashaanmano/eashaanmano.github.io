@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:35:58.316Z",
+  "generatedAt": "2026-12-02T14:24:55.428Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -231,32 +231,6 @@
       "count": 1,
       "hash": "187c51019364e391",
       "text": "I scaffolded the project with CMake build and core order and trade types.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:ledgerflow:2026-10-12",
-      "date": "2026-10-18",
-      "tag": "building",
-      "source": "github",
-      "title": "LedgerFlow",
-      "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 2,
-      "hash": "d51f2cab21af92f8",
-      "text": "I added JDBC repositories, double-entry schema, domain model, and Spring Boot skeleton.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:raftkv:2026-10-12",
-      "date": "2026-10-18",
-      "tag": "building",
-      "source": "github",
-      "title": "RaftKV",
-      "url": "https://github.com/eashaanmano/raftkv/commits",
-      "count": 1,
-      "hash": "ee0a59014805f6e9",
-      "text": "I implemented a replicated state machine with group commit, exactly-once writes, and a Clerk client.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:35:48.053Z",
+  "generatedAt": "2026-12-02T14:24:51.081Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -133,7 +133,7 @@
       "url": "https://github.com/eashaanmano/ledgerflow",
       "homepage": null,
       "pushedAt": "2026-11-04T16:15:37Z",
-      "commits30": 3,
+      "commits30": 2,
       "lastCommit": {
         "subject": "Add README with architecture, design decisions and benchmark results",
         "date": "2026-11-04T16:15:21Z"
@@ -156,9 +156,9 @@
           "pct": 4
         }
       ],
-      "hash": "b9d009c547061738",
-      "summary": "The project implements a Stripe-style payments backend with a double-entry ledger, idempotent transfers, transactional outbox, webhook delivery with retries, and a React dashboard. It supports concurrency, reconciliation, rate limiting, and circuit breakers. Recent work added end-to-end concurrency, chaos, and load tests, a CI workflow, and a React dashboard wired with docker-compose.",
-      "recent": "The last 30 days added a README with architecture and benchmarks, e2e concurrency, chaos and load tests, a CI workflow, and a React dashboard integrated via docker-compose.",
+      "hash": "a8401192f336a35d",
+      "summary": "The project implements a Stripe-style payments backend with a double-entry ledger, idempotent transfers, transactional outbox, webhook delivery with retries, and a dashboard for accounts and transfers. It supports concurrency, reconciliation, rate limiting, and SSE feeds. Current work includes comprehensive testing with concurrency, chaos, and load tests integrated into CI.",
+      "recent": "The last 30 days added the README with architecture and benchmarks, plus end-to-end concurrency, chaos, and load tests, and a CI workflow.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

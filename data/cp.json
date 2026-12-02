@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T11:29:24.685Z",
+  "generatedAt": "2026-12-02T14:24:59.513Z",
   "profileUrl": "https://codeyes.in/u/martymcfly",
-  "syncedAt": "2026-12-01T08:26:37.987+00:00",
-  "totalSolved": 296,
+  "syncedAt": "2026-12-02T13:46:43.841+00:00",
+  "totalSolved": 300,
   "contests": 9,
-  "activeDays": 43,
-  "currentStreak": 13,
+  "activeDays": 45,
+  "currentStreak": 15,
   "maxStreak": 26,
   "difficulty": {
     "easy": 150,
-    "medium": 88,
+    "medium": 92,
     "hard": 20
   },
   "platforms": [
@@ -18,10 +18,10 @@
       "name": "LeetCode",
       "handle": "complanboy",
       "url": "https://leetcode.com/u/complanboy/",
-      "solved": 177,
+      "solved": 180,
       "difficulty": {
-        "easy": 91,
-        "medium": 70,
+        "easy": 90,
+        "medium": 74,
         "hard": 16
       },
       "rating": null,
@@ -39,9 +39,9 @@
       "name": "Codeforces",
       "handle": "jacobperalta",
       "url": "https://codeforces.com/profile/jacobperalta",
-      "solved": 87,
+      "solved": 88,
       "difficulty": {
-        "easy": 58,
+        "easy": 59,
         "medium": 17,
         "hard": 4
       },
@@ -80,27 +80,27 @@
       "solved": 25,
       "difficulty": null,
       "rating": {
-        "current": 1000,
-        "max": 1000,
-        "title": "1★",
+        "current": 1566,
+        "max": 1566,
+        "title": "2★",
         "contests": 3
       },
       "history": [
         {
           "t": 1791390606,
-          "rating": 1000,
+          "rating": 1373,
           "name": "Starters 259 (Rated)",
           "rank": 1403
         },
         {
           "t": 1793208606,
-          "rating": 1000,
+          "rating": 1545,
           "name": "Starters 262 (Rated for All)",
           "rank": 554
         },
         {
           "t": 1793809804,
-          "rating": 1000,
+          "rating": 1566,
           "name": "Starters 263 (Rated)",
           "rank": 813
         }
@@ -198,6 +198,8 @@
     "2026-11-27": 7,
     "2026-11-28": 6,
     "2026-11-29": 9,
-    "2026-11-30": 6
+    "2026-11-30": 6,
+    "2026-12-01": 1,
+    "2026-12-02": 3
   }
 }

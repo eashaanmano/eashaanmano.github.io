@@ -4,7 +4,7 @@ name: Sync site data
 # and asks GitHub Pages to republish. See scripts/sync/sync.mjs for what each file holds.
 on:
   schedule:
-    - cron: '23 */6 * * *' # every six hours
+    - cron: '41 */6 * * *' # every six hours, off the busy top of the hour
   workflow_dispatch:
   issues:
     types: [opened, edited, closed, reopened, labeled, unlabeled, deleted]

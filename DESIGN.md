@@ -102,7 +102,7 @@ spacing:
   gutter: "20px"
   head: "64px"
   wrap: "1240px"
-  rail: "236px"
+  rail: "276px"
   section-top: "clamp(48px, 6vw, 88px)"
   section-bottom: "clamp(64px, 8vw, 112px)"
   act-top: "clamp(64px, 9vw, 128px)"
@@ -154,6 +154,11 @@ components:
     textColor: "{colors.ink}"
     rounded: "{rounded.none}"
     padding: "clamp(18px, 2vw, 26px) clamp(18px, 2vw, 26px) 16px"
+  brief:
+    backgroundColor: "{colors.bone}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.none}"
+    padding: "clamp(12px, 1.3vw, 18px) clamp(16px, 2vw, 28px) clamp(10px, 1.1vw, 14px)"
   contact-card:
     backgroundColor: "{colors.bone}"
     textColor: "{colors.ink}"
@@ -164,13 +169,13 @@ components:
     textColor: "{colors.ink}"
     padding: "22px 70px 18px 24px"
   rail-link:
-    backgroundColor: "transparent"
+    backgroundColor: "{colors.sheet}"
     textColor: "{colors.ink}"
     rounded: "{rounded.none}"
-    padding: "9px 8px 8px"
+    padding: "8px 10px 6px 30px"
   rail-link-current:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.ground}"
+    backgroundColor: "{colors.orange}"
+    textColor: "{colors.ink}"
   demo-sheet:
     backgroundColor: "{colors.sheet}"
     textColor: "{colors.ink}"
@@ -280,9 +285,9 @@ A screen-printed poster palette: one burnt-orange signal on bone stock and ink, 
 
 A single 1240px column with a minimum 20px gutter (safe-area aware) inside full-bleed bands. The page alternates full-bleed act fields with bone sections; each act field is at least clamp(280px, 36vw, 440px) tall, its title bottom-aligned, its silhouette anchored bottom-right and bleeding past the edge. Sections pad clamp(48px, 6vw, 88px) above and clamp(64px, 8vw, 112px) below.
 
-Inside sections the grid is asymmetric two-column: the hero at 1.28fr / 1fr (copy, then the Now Showing card), project title cards at 1.3fr / 1fr (story, then spec sheet), work at 200px / 1fr (date, then role), credits at 0.8fr / 1.4fr (right-aligned role, then names). Every two-column grid collapses to one column between 720 and 980px; credit roles flip from right- to left-aligned when they stack. The header is a sticky 64px bar; section nav hides below 1060px.
+Inside sections the grid is asymmetric two-column: the hero at 1.28fr / 1fr (copy, then the Now Showing card; one column with the brief under a masthead in a recruiter edition), project title cards at 1.3fr / 1fr (story, then spec sheet), work at 200px / 1fr (date, then role), credits at 0.8fr / 1.4fr (right-aligned role, then names). Every two-column grid collapses to one column between 720 and 980px; credit roles flip from right- to left-aligned when they stack. The header is a sticky 64px bar; section nav hides below 1060px.
 
-Projects live in an explorer: a 236px sticky rail of every project grouped by category, beside a stage that shows one project at a time. The stage is an inline-size container named `stage`, so project layouts and demo grids respond to the stage's width, not the viewport's. A project is laid out by areas: story (info) and spec stacked on the left beside a 240 to 300px brief column, the demo across the full width beneath, then a prev/next step bar under a 2px rule. Below a 760px stage the areas stack (info, spec, demo, brief, step). Below 900px the rail becomes a sticky disclosure bar pinned under the header. The Raft demo splits into cluster and controls at a stage of 760px and up.
+Projects live in an explorer: a 276px sticky rail, drawn as a file of title strips grouped by category, beside a stage that shows one project at a time. The stage is an inline-size container named `stage`, so project layouts and demo grids respond to the stage's width, not the viewport's. A project is laid out by areas: story (info) and spec stacked on the left beside a 240 to 300px brief column, the demo across the full width beneath, then a prev/next step bar under a 2px rule. Below a 760px stage the areas stack (info, spec, demo, brief, step). Below 900px the rail becomes a sticky disclosure bar pinned under the header. The Raft demo splits into cluster and controls at a stage of 760px and up.
 
 The competitive-programming block opens on a 2px rule with a four-up KPI row between hairlines (two-up under 640px), then a two-column figure grid (1fr / 1.1fr) that stacks under 820px; the heatmap spans the full row.
 
@@ -326,6 +331,19 @@ The hero name is itself the button that opens the contact card. Hovering lifts e
 ### Now Showing Card
 A bone card pasted on the hero field beside the name, fed by the sync job. A 2.4rem title head over a 2px ink rule, then entries split by faint ink hairlines: a rust label-caps tag and a data-type date, then a short line with the project name bold and linked (orange underline). The newest entry's tag carries the jittery line in orange. Older entries hide in a disclosure. Its top-right corner is snipped (see Shapes). It stays bone with ink type in both themes.
 
+### The Brief (recruiter editions)
+Picking SDE roles or AI, ML and data roles on the role switch folds the title card into a masthead and lays a one-page front page on the field, so a recruiter reads the whole case without scrolling (it fits 1440 by 900; laptops shorter than about 890px scroll a little). Everything restores the full title card.
+- **Masthead:** the name drops to one line (3 to 4.1rem) with its tag; the role line sits under it; Resume and Copy email go top right, and the role switch (label inline) sits under them. Thesis, facts and the Now Showing card hide.
+- **Sheet:** the Now Showing card's stock grown to full width: bone, ink type in both themes, the same snipped top-right corner (28px), no border. Rules do the structuring, as in a newspaper: a 3px ink rule under the plate, a 1px rule above the lead, 2px rules around the facts strip and under every column head, 1px hairlines (ink at 40%) between columns.
+- **Plate:** "The brief" in label caps at 1.85rem, then the edition, the date of the newest Now Showing entry and "One-minute read", split by rust slashes.
+- **Lead:** the edition's headline in Title caps (1.9 to 2.45rem) beside the edition summary in 500 weight at 0.93rem; then the hero facts as a one-line strip.
+- **Columns:** four at 1.22 / 1.06 / 1 / 0.96fr: Experience (employer in caps with the date right, role in semibold, square ink bullets, results bold), Selected projects (name in caps linking to the project in the explorer, an orange square for a live demo or an outlined one for Building, the kind, then the first spec row with its value in data type, or label then bold value when the value is words), Skills (toolkit groups filtered to shipped tools for the edition) and Contests (from data/cp.json), Recognition (year column, then the award) and the newest Now Showing entry. Body runs 0.82 to 0.86rem. Two columns below 1180px, one below 760px.
+- **Foot:** contact links on the left; All 14 projects, Copy a link to this brief, Print or save as PDF and Read the full page on the right, as underlined text buttons.
+- **Data:** the projects, spec values, toolkit and facts are read from the page, and the Now and contest lines refresh when the synced files load, so the brief never disagrees with the full page.
+- **Motion:** on first load it takes the Now Showing card's place in the entrance; switching between editions drops the sheet in once (card-in, 0.3s steps(3)); nothing moves under reduced motion.
+- **Print:** in an edition, printing gives one A4 page: the name and role line, then the sheet in two columns on white, with the switch, buttons, live-demo marks and the rest of the page left out, and profile addresses printed after their links.
+- **Live line and announcements:** the jittery line follows the newest Now Showing tag into the brief, and a polite status line announces the edition when it changes.
+
 ### Contact Card
 A modal dialog, at most 560px wide, opened from the hero name. The sheet is bone with a 2px ink border. Its top is an orange field with grain: the name in bone Display caps, the role line, a one-line place in semibold Franklin, and a 44px ink close box in the corner. Below, contact rows are set as credits (104px right-aligned key in Ink Two label caps, value left; 48px minimum rows over faint ink hairlines; keys go left-aligned and stack under 520px), each with an outline copy button pushed to the right. Then the actions (primary Resume, outline Save contact), then the signature, right-aligned over a 1px ink line. On open the sheet drops in from -16px and -1.5deg (0.3s steps(3)), and the signature draws in left to right through a clip-path wipe in ten steps (0.95s steps(10), after 0.2s). Like the fields, it pins ink type in both themes.
 
@@ -335,8 +353,9 @@ The frame every live demo sits in: a sheet surface, 2px ink border, square corne
 **Field variant.** The Raft demo is an orange field sheet with grain and no border, sitting in the RaftKV project. Its head sits over a 2px ink rule, its status strip runs between two 2px ink rules in label caps, and it pins ink type and ink-on-bone buttons. At a stage of 760px and up it splits into two columns: the cluster on the left, status, controls and logs on the right.
 
 ### Projects Explorer
-- **Rail:** sticky under the header with its own scroll. A count line over a 2px rule, then category heads in rust label caps, then entries: a 1.4rem title-face name, a small rust status mark on the right ("Live demo", "Building" or "New"), and a one-line summary in Ink Two, each over a hairline. Hover tints the entry with 7% foreground; the current entry is an ink slab with ground-coloured text. Entries outside the chosen lens drop to 42% and return on hover or when current.
-- **Phone rail:** a 56px ink-outlined disclosure bar showing the current project and an "All projects" toggle with a triangle that flips 180deg; the list opens beneath it in the same outline.
+- **Rail, a file of title strips:** sticky under the header with its own scroll. A count line and a key (an orange square for a live demo, an outlined square for work in progress) over a 2px rule. Down the left runs an 18px midnight pocket with grain; every project is a paper strip tucked into it: sheet stock, a 2px ink border, a 1.32rem title-face name and its square mark, strips overlapping by their border so they read as a stack. Their right ends are staggered (0 to 16px, a fixed sequence) like slips in a folder. Category heads are ink divider tabs with ground-coloured caps. Hover slides a strip 9px out of the file; the current strip is pulled 28px out, on orange stock with ink type, shows its one-line kind, and carries the jittery line in ink. Strips outside the chosen lens drop their type to Ink Three. The slide is 0.2s steps(3).
+- **Page turn:** picking a strip swings the new project open from its left edge like a book page, perspective 1800px, from rotateY(-84deg) and 14px left to flat, 0.44s steps(4). The first project on load does not turn, and nothing turns under reduced motion.
+- **Phone rail:** a 56px ink-outlined disclosure bar showing the current project and an "All projects" toggle with a triangle that flips 180deg; the same file of strips opens beneath it in the same outline, with the status marks written out as words.
 - **Step bar:** previous and next projects under a 2px rule, each a small Ink Two caption over a 1.65rem title-face name that turns rust on hover; next is right-aligned.
 - **Brief:** the right-hand column under a 2px rule: a label-caps head, a summary, small label-caps subheads in Ink Two, and a fact list (label left, semibold value right, hairlines between).
 - **No spec yet:** projects without measured numbers show one plain Ink Two sentence under a 2px rule where the spec sheet would be. It never shows placeholder figures.
@@ -389,5 +408,5 @@ The toast is an ink box with a 2px bone border and label caps, centred at the bo
 - **Don't** use JetBrains Mono for anything that is not data.
 - **Don't** use the signature face anywhere but the contact card's signature.
 - **Don't** gradient or split a field, or put two silhouettes on one act.
-- **Don't** add a second authored entrance; the hero name letters and the Now Showing card cut in once (steps(3), 34ms per letter, the card after 0.28s), and nothing animates under reduced motion.
+- **Don't** add a second authored entrance; the hero name letters and the Now Showing card (or the brief, in a recruiter edition) cut in once (steps(3), 34ms per letter, the card after 0.28s), and nothing animates under reduced motion.
 - **Don't** set Orange #D85A26 as text on bone; use Ledger Rust #A63A12 for text-weight accents.

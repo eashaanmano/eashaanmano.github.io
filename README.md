@@ -15,7 +15,7 @@ A single hand-written HTML file: no framework, no build step, no trackers, fonts
 - **Adi talam** — a Carnatic tala player drawn as eight cut-paper hands
 - **Ctrl/⌘ + K** to jump anywhere, and a terminal for the toolkit (try `help`, `grep kafka` or `view ai`)
 
-Recruiter shortcuts: [SDE view](https://eashaan.runs-on.dev/#swe) · [AI/ML view](https://eashaan.runs-on.dev/#ai)
+**Recruiter briefs.** Choosing *SDE roles* or *AI, ML and data roles* at the top turns the first screen into a one-page brief (experience, selected projects, skills, contests, recognition, the latest update and contacts), and printing it gives one A4 page. Direct links: [SDE brief](https://eashaan.runs-on.dev/#swe) · [AI/ML brief](https://eashaan.runs-on.dev/#ai)
 
 Project numbers come from each repo's README, with the hardware they were measured on.
 

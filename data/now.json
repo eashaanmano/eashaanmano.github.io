@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:24:55.428Z",
+  "generatedAt": "2026-12-03T19:59:26.704Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -14,28 +14,41 @@
   },
   "items": [
     {
+      "id": "gh:ServeSim:2026-11-30",
+      "date": "2026-12-03",
+      "tag": "building",
+      "source": "github",
+      "title": "ServeSim",
+      "url": "https://github.com/eashaanmano/ServeSim/commits",
+      "count": 3,
+      "hash": "11f16df4bc7556fb",
+      "text": "I developed synthetic workloads with Poisson, bursty, and on-off arrivals, implemented request lifecycle tracking, and set up the project scaffold including pyproject and README.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
       "id": "gh:TinyInfer:2026-11-30",
-      "date": "2026-11-30",
+      "date": "2026-12-03",
       "tag": "building",
       "source": "github",
       "title": "TinyInfer",
       "url": "https://github.com/eashaanmano/TinyInfer/commits",
-      "count": 1,
-      "hash": "83bb5522a117fd16",
-      "text": "I added INT8 GEMM support with per-channel weights, dynamic per-row activations, and VNNI paths to the CPU inference engine.",
+      "count": 2,
+      "hash": "044124143e5b9b19",
+      "text": "I added operators like im2col, pooling, softmax, layernorm, GELU, causal attention, and implemented INT8 GEMM with per-channel weights, dynamic per-row activations, and VNNI paths.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:proctor:2026-11-30",
-      "date": "2026-11-30",
+      "date": "2026-12-03",
       "tag": "building",
       "source": "github",
       "title": "Proctor",
       "url": "https://github.com/eashaanmano/proctor/commits",
-      "count": 1,
-      "hash": "cdb989e8ad679fb3",
-      "text": "I added the policy engine, default policy, and policy reference to the AI agent firewall and flight recorder project.",
+      "count": 3,
+      "hash": "770ace643614bf86",
+      "text": "I added the gateway call pipeline, upstream connections, ledger store, demo MCP servers for database, GitHub, file workspace, Slack, and implemented the policy engine with default and reference policies.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

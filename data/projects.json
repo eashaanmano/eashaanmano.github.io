@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:24:51.081Z",
+  "generatedAt": "2026-12-03T19:59:19.773Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,25 +12,21 @@
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
       "homepage": null,
-      "pushedAt": "2026-11-30T18:03:09Z",
-      "commits30": 3,
+      "pushedAt": "2026-12-03T17:19:44Z",
+      "commits30": 5,
       "lastCommit": {
-        "subject": "Add the policy engine, the default policy and the policy reference",
-        "date": "2026-11-30T18:03:02Z"
+        "subject": "Add the gateway's call pipeline, upstream connections and ledger store",
+        "date": "2026-12-03T17:19:40Z"
       },
       "languages": [
         {
           "name": "TypeScript",
-          "pct": 99
-        },
-        {
-          "name": "JavaScript",
-          "pct": 1
+          "pct": 100
         }
       ],
-      "hash": "c6bf311b9d8c4a46",
-      "summary": "The project currently includes a policy engine that evaluates tool calls against YAML-defined rules, a response scanner that masks credentials and flags personal data, and a hash-chained ledger that records all activity with tamper-evident entries. Development has focused on these three core components, with no additional features mentioned as upcoming.",
-      "recent": "In the last 30 days, the project added the policy engine with a default policy and reference, implemented the response scanner for secrets and prompt injection, and established the monorepo along with the hash-chained ledger.",
+      "hash": "3061e9bdc5c3ea9b",
+      "summary": "The project currently includes a policy engine that evaluates tool calls, a response scanner that masks credentials and flags personal data, a hash-chained ledger for tamper-evident recording, four demo MCP servers with synthetic data, and a gateway that processes calls through these components. Agents cannot yet connect to the gateway over the network.",
+      "recent": "The last 30 days added the gateway's call pipeline, upstream connections, ledger store, demo MCP servers, policy engine with default policy, response scanner, monorepo setup, and hash-chained ledger.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -39,25 +35,21 @@
       "panel": "tinyinfer",
       "url": "https://github.com/eashaanmano/TinyInfer",
       "homepage": null,
-      "pushedAt": "2026-11-30T17:58:32Z",
-      "commits30": 4,
+      "pushedAt": "2026-12-02T19:27:41Z",
+      "commits30": 5,
       "lastCommit": {
-        "subject": "Add INT8 GEMM: per-channel weights, dynamic per-row activations, VNNI paths",
-        "date": "2026-11-30T17:58:28Z"
+        "subject": "Add operators: im2col, pooling, softmax, layernorm, GELU, causal attention",
+        "date": "2026-12-02T19:27:35Z"
       },
       "languages": [
         {
           "name": "C++",
-          "pct": 99
-        },
-        {
-          "name": "C",
-          "pct": 1
+          "pct": 100
         }
       ],
-      "hash": "4ba1a19e700c67fe",
-      "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes GEMM implementations with AVX-512, AVX2, and NEON micro-kernels, as well as runtime configuration and timing utilities. Development is ongoing with a focus on performance optimization and kernel variety.",
-      "recent": "Recent commits added INT8 GEMM with per-channel weights and dynamic activations, BLIS-style packed GEMM with AVX-512/AVX2/NEON micro-kernels, naive and cache-tiled scalar GEMM kernels, and project scaffolding including aligned tensors and runtime utilities.",
+      "hash": "11bc43ddd76de8cd",
+      "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes operators like im2col, pooling, softmax, and attention mechanisms, along with optimized GEMM implementations using AVX-512, AVX2, and NEON. Work continues on runtime configuration and utility scaffolding.",
+      "recent": "In the last 30 days, the project added multiple operators, INT8 GEMM with advanced features, BLIS-style packed GEMM kernels, and foundational scaffolding for tensors and runtime utilities.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -133,7 +125,7 @@
       "url": "https://github.com/eashaanmano/ledgerflow",
       "homepage": null,
       "pushedAt": "2026-11-04T16:15:37Z",
-      "commits30": 2,
+      "commits30": 1,
       "lastCommit": {
         "subject": "Add README with architecture, design decisions and benchmark results",
         "date": "2026-11-04T16:15:21Z"
@@ -156,9 +148,9 @@
           "pct": 4
         }
       ],
-      "hash": "a8401192f336a35d",
-      "summary": "The project implements a Stripe-style payments backend with a double-entry ledger, idempotent transfers, transactional outbox, webhook delivery with retries, and a dashboard for accounts and transfers. It supports concurrency, reconciliation, rate limiting, and SSE feeds. Current work includes comprehensive testing with concurrency, chaos, and load tests integrated into CI.",
-      "recent": "The last 30 days added the README with architecture and benchmarks, plus end-to-end concurrency, chaos, and load tests, and a CI workflow.",
+      "hash": "1981ebc39f30e151",
+      "summary": "The project implements a Stripe-style payments backend with a double-entry ledger, idempotent transfers, transactional outbox, webhook delivery with retries and dead-letter queue, and a dashboard for accounts and transfers. It supports concurrency, reconciliation, rate limiting, and circuit breakers. The README and tests document design decisions, bugs fixed, and known limitations.",
+      "recent": "The last 30 days added a README detailing architecture, design decisions, and benchmark results.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

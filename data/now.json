@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:29:25.870Z",
+  "generatedAt": "2026-12-05T01:23:29.547Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -15,14 +15,27 @@
   "items": [
     {
       "id": "gh:ServeSim:2026-11-30",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 3,
-      "hash": "11f16df4bc7556fb",
-      "text": "I developed synthetic workloads with Poisson, bursty, and on-off arrivals, implemented request lifecycle tracking, and set up the project scaffold including pyproject and README.",
+      "count": 5,
+      "hash": "07692fcd9e357fa3",
+      "text": "I developed NNLS linear step-latency and analytic roofline models, added StepPlan, synthetic workloads, request lifecycle features, and project scaffold including pyproject and README.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "id": "gh:proctor:2026-11-30",
+      "date": "2026-12-04",
+      "tag": "building",
+      "source": "github",
+      "title": "Proctor",
+      "url": "https://github.com/eashaanmano/proctor/commits",
+      "count": 4,
+      "hash": "40bbc84757589226",
+      "text": "I implemented HTTP gateway with sign-in, API, CLI, and stdio bridge, added call pipeline, upstream connections, ledger store, demo MCP servers, and policy engine with default policy.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -36,19 +49,6 @@
       "count": 2,
       "hash": "044124143e5b9b19",
       "text": "I added operators like im2col, pooling, softmax, layernorm, GELU, causal attention, and implemented INT8 GEMM with per-channel weights, dynamic per-row activations, and VNNI paths.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:proctor:2026-11-30",
-      "date": "2026-12-03",
-      "tag": "building",
-      "source": "github",
-      "title": "Proctor",
-      "url": "https://github.com/eashaanmano/proctor/commits",
-      "count": 3,
-      "hash": "770ace643614bf86",
-      "text": "I added the gateway call pipeline, upstream connections, ledger store, demo MCP servers for database, GitHub, file workspace, Slack, and implemented the policy engine with default and reference policies.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

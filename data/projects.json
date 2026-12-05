@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:59:19.773Z",
+  "generatedAt": "2026-12-05T01:23:24.289Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,11 +12,11 @@
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
       "homepage": null,
-      "pushedAt": "2026-12-03T17:19:44Z",
-      "commits30": 5,
+      "pushedAt": "2026-12-04T15:06:46Z",
+      "commits30": 6,
       "lastCommit": {
-        "subject": "Add the gateway's call pipeline, upstream connections and ledger store",
-        "date": "2026-12-03T17:19:40Z"
+        "subject": "Serve the gateway over HTTP with sign-in, an API, the CLI and the stdio bridge",
+        "date": "2026-12-04T15:06:41Z"
       },
       "languages": [
         {
@@ -24,9 +24,9 @@
           "pct": 100
         }
       ],
-      "hash": "3061e9bdc5c3ea9b",
-      "summary": "The project currently includes a policy engine that evaluates tool calls, a response scanner that masks credentials and flags personal data, a hash-chained ledger for tamper-evident recording, four demo MCP servers with synthetic data, and a gateway that processes calls through these components. Agents cannot yet connect to the gateway over the network.",
-      "recent": "The last 30 days added the gateway's call pipeline, upstream connections, ledger store, demo MCP servers, policy engine with default policy, response scanner, monorepo setup, and hash-chained ledger.",
+      "hash": "82b0c297ebe5f573",
+      "summary": "The gateway runs with API, CLI, and stdio bridge, allowing agents to connect and reviewers to interact. Core components include a policy engine, response scanner, hash-chained ledger, and demo MCP servers. The dashboard, bench, and one-command demo are not yet built.",
+      "recent": "The last 30 days added the gateway's HTTP server with sign-in, call pipeline, upstream connections, ledger store, demo MCP servers, policy engine, response scanner, and monorepo setup.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -125,11 +125,8 @@
       "url": "https://github.com/eashaanmano/ledgerflow",
       "homepage": null,
       "pushedAt": "2026-11-04T16:15:37Z",
-      "commits30": 1,
-      "lastCommit": {
-        "subject": "Add README with architecture, design decisions and benchmark results",
-        "date": "2026-11-04T16:15:21Z"
-      },
+      "commits30": 0,
+      "lastCommit": null,
       "languages": [
         {
           "name": "JavaScript",
@@ -148,9 +145,9 @@
           "pct": 4
         }
       ],
-      "hash": "1981ebc39f30e151",
-      "summary": "The project implements a Stripe-style payments backend with a double-entry ledger, idempotent transfers, transactional outbox, webhook delivery with retries and dead-letter queue, and a dashboard for accounts and transfers. It supports concurrency, reconciliation, rate limiting, and circuit breakers. The README and tests document design decisions, bugs fixed, and known limitations.",
-      "recent": "The last 30 days added a README detailing architecture, design decisions, and benchmark results.",
+      "hash": "4b0bb42f94ea30cb",
+      "summary": "The project implements a Stripe-style payments backend with a double-entry ledger, idempotent transfers, transactional outbox, webhook delivery with retries, and a dashboard for accounts and transfers. It supports concurrency, reconciliation, and rate limiting. Known limitations include a hot system account, full journal reconciliation, and no idempotency key expiration. The README details API routes and design decisions.",
+      "recent": "",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

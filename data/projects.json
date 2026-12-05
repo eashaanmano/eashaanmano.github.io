@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:23:24.289Z",
+  "generatedAt": "2026-12-05T15:56:32.495Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,11 +12,11 @@
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
       "homepage": null,
-      "pushedAt": "2026-12-04T15:06:46Z",
-      "commits30": 6,
+      "pushedAt": "2026-12-05T13:39:51Z",
+      "commits30": 7,
       "lastCommit": {
-        "subject": "Serve the gateway over HTTP with sign-in, an API, the CLI and the stdio bridge",
-        "date": "2026-12-04T15:06:41Z"
+        "subject": "Add Proctor Bench to measure attacks stopped and false alarms",
+        "date": "2026-12-05T13:39:46Z"
       },
       "languages": [
         {
@@ -24,9 +24,9 @@
           "pct": 100
         }
       ],
-      "hash": "82b0c297ebe5f573",
-      "summary": "The gateway runs with API, CLI, and stdio bridge, allowing agents to connect and reviewers to interact. Core components include a policy engine, response scanner, hash-chained ledger, and demo MCP servers. The dashboard, bench, and one-command demo are not yet built.",
-      "recent": "The last 30 days added the gateway's HTTP server with sign-in, call pipeline, upstream connections, ledger store, demo MCP servers, policy engine, response scanner, and monorepo setup.",
+      "hash": "4c23cb29eddb4a35",
+      "summary": "The gateway runs with agents able to connect and reviewers using its API and CLI. It includes a policy engine, response scanner, hash-chained ledger, demo MCP servers, and Proctor Bench for measuring attack prevention and false alarms. The dashboard and one-command demo are not yet built.",
+      "recent": "In the last 30 days, commits added Proctor Bench, the gateway's HTTP server with sign-in, API, CLI, stdio bridge, call pipeline, upstream connections, ledger store, demo servers, policy engine, response scanner, and monorepo setup.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

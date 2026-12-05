@@ -158,6 +158,7 @@ html{scrollbar-color:var(--fg-2) var(--ground)}
 .name-btn:hover .name-tag,.name-btn:focus-visible .name-tag{background:var(--ink);color:var(--bone)}
 .role-line{font-family:var(--f-title);text-transform:uppercase;font-size:clamp(1.5rem,2.4vw,2.05rem);letter-spacing:.06em;line-height:1.08;margin:0 0 12px}
 .role-line>span:not(.sep){white-space:nowrap}
+@media (max-width:560px){.role-line{font-size:min(1.5rem,5.5vw)}}
 .role-line .sep{color:var(--bone);margin:0 .42em}
 .thesis{font-size:clamp(1.18rem,1.6vw,1.42rem);line-height:1.4;font-weight:500;max-width:44ch;letter-spacing:-.005em}
 .lens{margin-top:22px;max-width:600px}
@@ -964,6 +965,7 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
 .cc-role{font-family:var(--f-title);text-transform:uppercase;letter-spacing:.06em;font-size:1.22rem;line-height:1.1;margin-top:12px}
 .cc-role .sep{color:var(--bone);margin:0 .4em}
 .cc-role>span:not(.sep){white-space:nowrap}
+@media (max-width:520px){.cc-role{font-size:1.06rem}}
 .cc-where{font-size:.92rem;font-weight:600;margin-top:4px}
 .cc-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:2px solid var(--ink);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
 .cc-x svg{width:16px;height:16px}
@@ -1036,7 +1038,7 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
   <div class="wrap">
     <div class="hero-copy">
       <h1 class="name" id="hero-name"><button type="button" class="name-btn" id="name-btn" aria-haspopup="dialog" aria-controls="callcard" aria-label="Eashaan Manohar, contact card"><span class="l1" data-cut aria-hidden="true">Eashaan</span><span class="l2" aria-hidden="true"><span data-cut aria-hidden="true">Manohar</span><span class="name-tag">Contact card<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></span></button></h1>
-      <p class="role-line"><span>Multi-domain engineer</span><span class="sep" aria-hidden="true">/</span><span class="sr">, </span><span>AI + systems architect</span></p>
+      <p class="role-line"><span>Full-stack platform and product engineer</span><span class="sep" aria-hidden="true">/</span><wbr><span class="sr">, </span><span>AI + systems architect</span></p>
       <p class="thesis">I design and build scalable and AI-powered software systems across domains, infrastructure and agentic pipelines, from research prototypes to enterprise-grade production.</p>
 
       <div class="lens" role="group" aria-labelledby="lens-q">
@@ -2012,7 +2014,7 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
   <div class="cc-sheet">
     <div class="cc-top">
       <p class="cc-name" id="cc-name" data-cut>Eashaan Manohar</p>
-      <p class="cc-role"><span>Multi-domain engineer</span><span class="sep" aria-hidden="true">/</span><span class="sr">, </span><span>AI + systems architect</span></p>
+      <p class="cc-role"><span>Full-stack platform and product engineer</span><span class="sep" aria-hidden="true">/</span><wbr><span class="sr">, </span><span>AI + systems architect</span></p>
       <p class="cc-where">M.Tech CSE, NIT Calicut</p>
       <button type="button" class="cc-x" id="cc-x" aria-label="Close the contact card"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2 2 14" stroke="currentColor" stroke-width="2.4" fill="none"/></svg></button>
     </div>

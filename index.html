@@ -437,7 +437,7 @@ body[data-lens="sys"] .job li:not([data-t~="sys"]),body[data-lens="ml"] .job li:
 .xp-group h3{display:inline-block;position:relative;z-index:4;font-family:var(--f-title);text-transform:uppercase;font-weight:400;letter-spacing:.08em;font-size:.95rem;line-height:1;background:var(--fg);color:var(--ground);padding:5px 9px 3px;margin:18px 0 0 18px}
 .xp-group:first-child h3{margin-top:12px}
 .xp-group ol{list-style:none;margin:0;padding:0}
-.xp-link{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:0 8px;padding:8px 10px 6px 30px;margin:0 var(--slack,0px) -2px 0;background:var(--sheet);border:2px solid var(--fg);text-decoration:none;color:var(--fg);transform:translateX(var(--out,0px));transition:transform .2s steps(3,end),background-color .12s steps(2,end),color .12s steps(2,end)}
+.xp-link{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:0 8px;padding:8px 10px 6px 30px;margin:0 var(--slack,0px) -2px 0;background:var(--sheet);border:2px solid var(--fg);text-decoration:none;color:var(--fg);transform:translateX(var(--out,0px));transition:transform .38s cubic-bezier(.22,1,.36,1),background-color .22s ease,color .22s ease,border-color .22s ease}
 .xp-link b{font-family:var(--f-title);text-transform:uppercase;font-weight:400;font-size:1.32rem;letter-spacing:.03em;line-height:1}
 .xp-link i{font-style:normal;font-family:var(--f-title);text-transform:uppercase;letter-spacing:.08em;font-size:.86rem;line-height:1;color:var(--accent);white-space:nowrap}
 .xp-link span{grid-column:1/-1;font-size:.82rem;line-height:1.35;color:var(--fg-2);margin-top:3px}
@@ -1003,8 +1003,12 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
 /* ---------- the one authored entrance: the title cuts in ---------- */
 @keyframes cut-in{from{transform:translateY(-.3em) rotate(-7deg)}to{transform:translateY(var(--ty,0)) rotate(var(--rot,0deg))}}
 @keyframes card-in{from{transform:translateY(-18px) rotate(-2.5deg)}to{transform:none}}
-@keyframes page-turn{from{transform:perspective(1800px) translateX(-14px) rotateY(-84deg)}to{transform:none}}
-.proj.turn{transform-origin:left center;animation:page-turn .44s steps(4,end) both}
+/* switching projects: the one smooth move in the world. The new card slides in from the side you travelled
+   toward and settles part by part, while the stage eases to its new height. */
+@keyframes proj-in{from{opacity:0;transform:translateX(var(--dx,20px))}to{opacity:1;transform:none}}
+.proj.enter>*{animation:proj-in .44s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(var(--k,0) * 45ms)}
+.proj.enter>.proj-spec,.proj.enter>.proj-brief{--k:1}.proj.enter>.demo{--k:2}.proj.enter>.xp-step{--k:3}
+.xp-stage.resizing{overflow-x:visible;overflow-y:clip;transition:height .44s cubic-bezier(.22,1,.36,1)}
 .hero.enter .name .l{animation:cut-in .42s steps(3,end) both;animation-delay:calc(var(--i) * 34ms)}
 .hero.enter .now-card{animation:card-in .36s steps(3,end) .28s both}
 .hero.enter .brief{animation:card-in .36s steps(3,end) .28s both}
@@ -2840,7 +2844,7 @@ function iconColor(hex){const r=parseInt(hex.slice(0,2),16)/255,g=parseInt(hex.s
   function setOpen(v){rail.classList.toggle('open',v);toggle.setAttribute('aria-expanded',String(v));}
   toggle.addEventListener('click',()=>setOpen(!rail.classList.contains('open')));
 
-  function pick(id,how){if(!show(id,{scroll:true,focus:how==='key',turn:true}))return;try{history.replaceState(null,'','#'+id)}catch(_){}if(rail.classList.contains('open'))setOpen(false);}
+  function pick(id,how){if(!show(id,{scroll:true,focus:how==='key',anim:true}))return;try{history.replaceState(null,'','#'+id)}catch(_){}if(rail.classList.contains('open'))setOpen(false);}
 
   function build(){
     arts=$$('#proj-list > .proj').sort((a,b)=>(ORDER.indexOf(a.dataset.cat)-ORDER.indexOf(b.dataset.cat))||((+a.dataset.o||0)-(+b.dataset.o||0)));
@@ -2879,10 +2883,19 @@ function iconColor(hex){const r=parseInt(hex.slice(0,2),16)/255,g=parseInt(hex.s
 
   function show(id,o){
     o=o||{};const a=arts.find(x=>x.id===id);if(!a)return false;
-    const prev=current;current=a;arts.forEach(x=>{x.hidden=x!==a;});
+    const prev=current,move=o.anim&&!RM&&prev&&prev!==a,h0=move?stage.offsetHeight:0;
+    current=a;arts.forEach(x=>{x.hidden=x!==a;});
     links.forEach((ln,k)=>{if(k===id)ln.setAttribute('aria-current','true');else ln.removeAttribute('aria-current');});
     if(cur)cur.textContent=nameOf(a);
-    if(o.turn&&!RM&&prev&&prev!==a){a.classList.remove('turn');void a.offsetWidth;a.classList.add('turn');clearTimeout(a._turn);a._turn=setTimeout(()=>a.classList.remove('turn'),600);}
+    if(move){
+      a.style.setProperty('--dx',(arts.indexOf(a)>arts.indexOf(prev)?22:-22)+'px');
+      prev.classList.remove('enter');a.classList.remove('enter');void a.offsetWidth;a.classList.add('enter');
+      clearTimeout(a._enter);a._enter=setTimeout(()=>a.classList.remove('enter'),700);
+      /* ease the stage from the old card's height to the new one's so the page below glides instead of jumping */
+      stage.classList.remove('resizing');stage.style.height='';const h1=stage.offsetHeight;
+      if(Math.abs(h1-h0)>2){stage.style.height=h0+'px';void stage.offsetHeight;stage.classList.add('resizing');stage.style.height=h1+'px';
+        clearTimeout(stage._rs);stage._rs=setTimeout(()=>{stage.classList.remove('resizing');stage.style.height='';},480);}
+    }
     const ln=links.get(id);
     if(ln&&rail.scrollHeight>rail.clientHeight+4){const t=ln.offsetTop,b=t+ln.offsetHeight;if(t<rail.scrollTop||b>rail.scrollTop+rail.clientHeight)rail.scrollTop=t-rail.clientHeight/3;}
     if(o.scroll){const top=xp.getBoundingClientRect().top;if(top<head()||top>innerHeight*.45)scrollTo({top:scrollY+top-head()-16,behavior:RM?'auto':'smooth'});}
@@ -2893,7 +2906,7 @@ function iconColor(hex){const r=parseInt(hex.slice(0,2),16)/255,g=parseInt(hex.s
 
   /* any in-page link that points into a project opens that project */
   function target(hash){const id=decodeURIComponent((hash||'').replace(/^#/,''));if(!id)return null;const t=document.getElementById(id);const a=t&&t.closest('#proj-list > .proj');return a?{a,t}:null;}
-  function follow(hash,smooth){const r=target(hash);if(!r)return false;show(r.a.id,{turn:smooth});
+  function follow(hash,smooth){const r=target(hash);if(!r)return false;show(r.a.id,{anim:smooth});
     requestAnimationFrame(()=>{const node=r.t===r.a?xp:r.t;scrollTo({top:scrollY+node.getBoundingClientRect().top-head()-16,behavior:smooth&&!RM?'smooth':'auto'});});return true;}
   document.addEventListener('click',e=>{const ln=e.target.closest&&e.target.closest('a[href^="#"]');if(!ln||ln.closest('#xp-rail')||ln.closest('.xp-step'))return;
     if(target(ln.getAttribute('href'))){e.preventDefault();follow(ln.getAttribute('href'),true);try{history.replaceState(null,'',ln.getAttribute('href'))}catch(_){}}});

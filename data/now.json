@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:56:38.072Z",
+  "generatedAt": "2026-12-06T08:12:02.375Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -15,27 +15,27 @@
   "items": [
     {
       "id": "gh:ServeSim:2026-11-30",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 6,
-      "hash": "d3cbd09dca1169d4",
-      "text": "I developed a paged KV cache with ref-counted prefix blocks and LRU reuse, implemented NNLS linear step-latency and roofline models, added step features, synthetic workloads, request lifecycle, and project scaffold.",
+      "count": 7,
+      "hash": "cb77ca8382e173ec",
+      "text": "I implemented continuous and static batching, a paged KV cache, latency and roofline models, synthetic workloads, request lifecycle features, and set up the project scaffold for the simulator.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:proctor:2026-11-30",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "tag": "building",
       "source": "github",
       "title": "Proctor",
       "url": "https://github.com/eashaanmano/proctor/commits",
-      "count": 5,
-      "hash": "8c2471dc97d1fec5",
-      "text": "I added Proctor Bench to measure attacks stopped and false alarms, served the gateway over HTTP with sign-in and API, and implemented the call pipeline, upstream connections, ledger store, demo MCP servers, and policy engine.",
+      "count": 6,
+      "hash": "96d7e2e4748475ae",
+      "text": "I added a dashboard with sign-in, live feed, approvals, call detail, and ledger, implemented Proctor Bench, served the gateway over HTTP, and developed demo MCP servers and a policy engine.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:34:25.101Z",
+  "generatedAt": "2026-12-06T08:11:57.157Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,21 +12,25 @@
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
       "homepage": null,
-      "pushedAt": "2026-12-05T13:39:51Z",
-      "commits30": 7,
+      "pushedAt": "2026-12-06T06:11:17Z",
+      "commits30": 8,
       "lastCommit": {
-        "subject": "Add Proctor Bench to measure attacks stopped and false alarms",
-        "date": "2026-12-05T13:39:46Z"
+        "subject": "Add the dashboard with sign-in, the live feed, approvals, call detail and the ledger",
+        "date": "2026-12-06T06:11:13Z"
       },
       "languages": [
         {
           "name": "TypeScript",
-          "pct": 100
+          "pct": 87
+        },
+        {
+          "name": "CSS",
+          "pct": 13
         }
       ],
-      "hash": "4c23cb29eddb4a35",
-      "summary": "The gateway runs with agents able to connect and reviewers using its API and CLI. It includes a policy engine, response scanner, hash-chained ledger, demo MCP servers, and Proctor Bench for measuring attack prevention and false alarms. The dashboard and one-command demo are not yet built.",
-      "recent": "In the last 30 days, commits added Proctor Bench, the gateway's HTTP server with sign-in, API, CLI, stdio bridge, call pipeline, upstream connections, ledger store, demo servers, policy engine, response scanner, and monorepo setup.",
+      "hash": "bb7864e00b53ce8a",
+      "summary": "The project currently implements a gateway that mediates AI agent tool calls using a policy engine, response scanner, and tamper-evident ledger. It includes demo servers, a dashboard for live monitoring and approvals, and Proctor Bench for testing attack detection and false alarms. Remaining work includes session replay, policy and report screens, and a one-command demo.",
+      "recent": "In the last 30 days, commits added the dashboard with sign-in and live features, Proctor Bench for attack measurement, the HTTP gateway with API and CLI, demo MCP servers, the policy engine and default policy, the response scanner, and the ledger setup.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

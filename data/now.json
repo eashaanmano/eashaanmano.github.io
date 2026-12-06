@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:12:02.375Z",
+  "generatedAt": "2026-12-06T20:55:58.001Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -215,9 +215,9 @@
       "source": "github",
       "title": "LedgerFlow",
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 4,
-      "hash": "c694dbaabbde755f",
-      "text": "I added concurrency, idempotency, and outbox integration tests, stored idempotent responses verbatim, added outbox relay to Redis Streams, and exposed accounts, transfers, and deposits REST API.",
+      "count": 3,
+      "hash": "b212fb74a8184645",
+      "text": "I added concurrency, idempotency, and outbox integration tests, stored idempotent responses verbatim, and implemented an outbox relay to Redis Streams with a reconciliation job.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -228,9 +228,9 @@
       "source": "github",
       "title": "RaftKV",
       "url": "https://github.com/eashaanmano/raftkv/commits",
-      "count": 3,
-      "hash": "e38747b4fb226074",
-      "text": "I developed a closed-loop load generator with leader-failover measurement, implemented gRPC transport, server, CLI, and added a fault injector for partitions, crashes, clock skew, and membership churn.",
+      "count": 2,
+      "hash": "b3a2136141a48f92",
+      "text": "I developed a closed-loop load generator with leader-failover measurement and added gRPC transport, server, and CLI components.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

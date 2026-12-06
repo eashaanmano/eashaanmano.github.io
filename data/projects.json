@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:56:32.495Z",
+  "generatedAt": "2026-12-06T00:34:25.101Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -59,7 +59,7 @@
       "url": "https://github.com/eashaanmano/orderbook",
       "homepage": null,
       "pushedAt": "2026-11-26T18:56:35Z",
-      "commits30": 11,
+      "commits30": 10,
       "lastCommit": {
         "subject": "Write README: architecture, design choices, results, caveats",
         "date": "2026-11-26T18:56:27Z"
@@ -82,9 +82,9 @@
           "pct": 1
         }
       ],
-      "hash": "740511b58d5708f6",
-      "summary": "The project has a low-latency limit order book and matching engine implemented in C++20 with price-time priority matching and support for limit, market, IOC, FOK orders, cancel, and modify. It includes a zero-allocation hot path, differential fuzzing for correctness, replay of Binance market data, and an Avellaneda–Stoikov market maker strategy. The README details design choices, correctness validation, replay caveats, and benchmark results.",
-      "recent": "The last 30 days of commits added the README, Avellaneda-Stoikov market maker and backtester, Binance depth and trade recorder, threaded pipeline, replay tooling, benchmark suite, binary formats, unit tests, SPSC ring buffer, latency histogram, reference engine, differential fuzzer, matching engine, and allocation-free building blocks.",
+      "hash": "3f81ee8dc178f477",
+      "summary": "The project has a low-latency limit order book and matching engine implemented in C++20 with price-time priority matching and multiple order types. It includes a zero-allocation hot path, differential fuzzing for correctness, replay of Binance market data, and an Avellaneda–Stoikov market-making strategy with backtesting. The README details design choices, correctness validation, and benchmark results.",
+      "recent": "In the last 30 days, commits added the README, Avellaneda-Stoikov market maker and backtester, Binance data recorder, threaded pipeline, replay tooling, benchmarking suite, binary formats, unit tests, SPSC ring buffer, latency histogram, reference engine, and implemented the matching engine.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

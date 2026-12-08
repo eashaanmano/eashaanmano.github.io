@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:11:57.157Z",
+  "generatedAt": "2026-12-08T02:35:14.557Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,25 +12,25 @@
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
       "homepage": null,
-      "pushedAt": "2026-12-06T06:11:17Z",
-      "commits30": 8,
+      "pushedAt": "2026-12-07T13:23:01Z",
+      "commits30": 9,
       "lastCommit": {
-        "subject": "Add the dashboard with sign-in, the live feed, approvals, call detail and the ledger",
-        "date": "2026-12-06T06:11:13Z"
+        "subject": "Add session replay, the policy view and evidence reports to the dashboard",
+        "date": "2026-12-07T13:22:57Z"
       },
       "languages": [
         {
           "name": "TypeScript",
-          "pct": 87
+          "pct": 88
         },
         {
           "name": "CSS",
-          "pct": 13
+          "pct": 12
         }
       ],
-      "hash": "bb7864e00b53ce8a",
-      "summary": "The project currently implements a gateway that mediates AI agent tool calls using a policy engine, response scanner, and tamper-evident ledger. It includes demo servers, a dashboard for live monitoring and approvals, and Proctor Bench for testing attack detection and false alarms. Remaining work includes session replay, policy and report screens, and a one-command demo.",
-      "recent": "In the last 30 days, commits added the dashboard with sign-in and live features, Proctor Bench for attack measurement, the HTTP gateway with API and CLI, demo MCP servers, the policy engine and default policy, the response scanner, and the ledger setup.",
+      "hash": "840dab500fa3cfdc",
+      "summary": "The gateway, dashboard, and Proctor Bench are complete, providing a policy engine, response scanner, tamper-evident ledger, and demo MCP servers. The system enforces policies on AI agent tool calls, holds risky calls for approval, masks secrets, and records activity. The one-command demo is not yet built.",
+      "recent": "The last 30 days added session replay, policy view, evidence reports, dashboard sign-in, live feed, approvals, call detail, ledger, Proctor Bench, HTTP gateway, CLI, stdio bridge, demo servers, policy engine, response scanner, and ledger setup.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

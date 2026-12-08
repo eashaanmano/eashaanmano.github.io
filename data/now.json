@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:55:58.001Z",
+  "generatedAt": "2026-12-08T02:35:20.855Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -13,6 +13,32 @@
     "note": "Note"
   },
   "items": [
+    {
+      "id": "gh:ServeSim:2026-12-07",
+      "date": "2026-12-07",
+      "tag": "building",
+      "source": "github",
+      "title": "ServeSim",
+      "url": "https://github.com/eashaanmano/ServeSim/commits",
+      "count": 2,
+      "hash": "ec6be77fb8b40e68",
+      "text": "I implemented TTFT, TPOT, ITL percentiles, goodput under SLO, KV utilization, fragmentation metrics, and a discrete-event loop with exact token emission and oversized-request drop.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "id": "gh:proctor:2026-12-07",
+      "date": "2026-12-07",
+      "tag": "building",
+      "source": "github",
+      "title": "Proctor",
+      "url": "https://github.com/eashaanmano/proctor/commits",
+      "count": 1,
+      "hash": "746565f5b0c2918e",
+      "text": "I added session replay, the policy view, and evidence reports to the dashboard to improve monitoring of AI agent activities.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
     {
       "id": "gh:ServeSim:2026-11-30",
       "date": "2026-12-06",
@@ -215,9 +241,9 @@
       "source": "github",
       "title": "LedgerFlow",
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 3,
-      "hash": "b212fb74a8184645",
-      "text": "I added concurrency, idempotency, and outbox integration tests, stored idempotent responses verbatim, and implemented an outbox relay to Redis Streams with a reconciliation job.",
+      "count": 2,
+      "hash": "9660dc1692889b4e",
+      "text": "I added concurrency, idempotency, and outbox integration tests and stored idempotent responses verbatim for byte-identical replays.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -228,9 +254,9 @@
       "source": "github",
       "title": "RaftKV",
       "url": "https://github.com/eashaanmano/raftkv/commits",
-      "count": 2,
-      "hash": "b3a2136141a48f92",
-      "text": "I developed a closed-loop load generator with leader-failover measurement and added gRPC transport, server, and CLI components.",
+      "count": 1,
+      "hash": "60370e08642c5145",
+      "text": "I developed a closed-loop load generator with leader-failover measurement to test system resilience under load.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

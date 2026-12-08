@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:35:14.557Z",
+  "generatedAt": "2026-12-08T19:04:58.122Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,11 +12,11 @@
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
       "homepage": null,
-      "pushedAt": "2026-12-07T13:23:01Z",
-      "commits30": 9,
+      "pushedAt": "2026-12-08T14:57:33Z",
+      "commits30": 10,
       "lastCommit": {
-        "subject": "Add session replay, the policy view and evidence reports to the dashboard",
-        "date": "2026-12-07T13:22:57Z"
+        "subject": "Add the one-command demo, the full README, security notes, Docker files and design records",
+        "date": "2026-12-08T14:57:27Z"
       },
       "languages": [
         {
@@ -28,9 +28,9 @@
           "pct": 12
         }
       ],
-      "hash": "840dab500fa3cfdc",
-      "summary": "The gateway, dashboard, and Proctor Bench are complete, providing a policy engine, response scanner, tamper-evident ledger, and demo MCP servers. The system enforces policies on AI agent tool calls, holds risky calls for approval, masks secrets, and records activity. The one-command demo is not yet built.",
-      "recent": "The last 30 days added session replay, policy view, evidence reports, dashboard sign-in, live feed, approvals, call detail, ledger, Proctor Bench, HTTP gateway, CLI, stdio bridge, demo servers, policy engine, response scanner, and ledger setup.",
+      "hash": "2f0e7ee4d7a9c136",
+      "summary": "The project currently implements a firewall and flight recorder for AI agents, enforcing YAML-based policies on tool calls with human approval for risky actions. It includes response scanning, a hash-chained ledger for call integrity, an optional LLM judge, and a dashboard for live monitoring, approvals, session replay, policy management, and evidence reporting. Development uses TypeScript, React, and SQLite.",
+      "recent": "In the last 30 days, the commits added the demo, full README, security notes, Docker files, dashboard features including session replay and evidence reports, the Proctor Bench, gateway HTTP serving with sign-in and API, demo MCP servers, policy engine, response scanner, and the hash-chained ledger.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -63,7 +63,7 @@
       "url": "https://github.com/eashaanmano/orderbook",
       "homepage": null,
       "pushedAt": "2026-11-26T18:56:35Z",
-      "commits30": 10,
+      "commits30": 9,
       "lastCommit": {
         "subject": "Write README: architecture, design choices, results, caveats",
         "date": "2026-11-26T18:56:27Z"
@@ -86,9 +86,9 @@
           "pct": 1
         }
       ],
-      "hash": "3f81ee8dc178f477",
-      "summary": "The project has a low-latency limit order book and matching engine implemented in C++20 with price-time priority matching and multiple order types. It includes a zero-allocation hot path, differential fuzzing for correctness, replay of Binance market data, and an Avellaneda–Stoikov market-making strategy with backtesting. The README details design choices, correctness validation, and benchmark results.",
-      "recent": "In the last 30 days, commits added the README, Avellaneda-Stoikov market maker and backtester, Binance data recorder, threaded pipeline, replay tooling, benchmarking suite, binary formats, unit tests, SPSC ring buffer, latency histogram, reference engine, and implemented the matching engine.",
+      "hash": "b6aaa9cdebe2a363",
+      "summary": "The project has a low-latency limit order book and matching engine built in C++20 with price-time priority and multiple order types. It includes a zero-allocation hot path, differential fuzzing for correctness, real Binance data replay, and an Avellaneda–Stoikov market maker strategy. The README details design choices, correctness validation, and benchmark results.",
+      "recent": "In the last 30 days, commits added the README, market maker and backtester, Binance data recorder, threaded pipeline, replay tooling, benchmark suite, binary formats, SPSC ring buffer, latency histogram, reference engine, and differential fuzzer.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

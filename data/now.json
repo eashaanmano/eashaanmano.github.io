@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:35:20.855Z",
+  "generatedAt": "2026-12-08T19:05:04.970Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -15,27 +15,27 @@
   "items": [
     {
       "id": "gh:ServeSim:2026-12-07",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 2,
-      "hash": "ec6be77fb8b40e68",
-      "text": "I implemented TTFT, TPOT, ITL percentiles, goodput under SLO, KV utilization, fragmentation metrics, and a discrete-event loop with exact token emission and oversized-request drop.",
+      "count": 3,
+      "hash": "4e5270711ae1fa87",
+      "text": "I implemented chunked prefill with per-step token budget, added TTFT/TPOT/ITL percentiles, goodput under SLO, KV utilization and fragmentation metrics, and a discrete-event loop with exact token emission and oversized-request drop.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:proctor:2026-12-07",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "tag": "building",
       "source": "github",
       "title": "Proctor",
       "url": "https://github.com/eashaanmano/proctor/commits",
-      "count": 1,
-      "hash": "746565f5b0c2918e",
-      "text": "I added session replay, the policy view, and evidence reports to the dashboard to improve monitoring of AI agent activities.",
+      "count": 2,
+      "hash": "40bc9321c17a2379",
+      "text": "I added a one-command demo, full README, security notes, Docker files, design records, session replay, policy view, and evidence reports to the dashboard.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -257,19 +257,6 @@
       "count": 1,
       "hash": "60370e08642c5145",
       "text": "I developed a closed-loop load generator with leader-failover measurement to test system resilience under load.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:orderbook:2026-10-19",
-      "date": "2026-10-24",
-      "tag": "building",
-      "source": "github",
-      "title": "OrderBook",
-      "url": "https://github.com/eashaanmano/orderbook/commits",
-      "count": 1,
-      "hash": "187c51019364e391",
-      "text": "I scaffolded the project with CMake build and core order and trade types.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

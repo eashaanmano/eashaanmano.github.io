@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:05:04.970Z",
+  "generatedAt": "2026-12-09T11:59:48.153Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -15,27 +15,27 @@
   "items": [
     {
       "id": "gh:ServeSim:2026-12-07",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 3,
-      "hash": "4e5270711ae1fa87",
-      "text": "I implemented chunked prefill with per-step token budget, added TTFT/TPOT/ITL percentiles, goodput under SLO, KV utilization and fragmentation metrics, and a discrete-event loop with exact token emission and oversized-request drop.",
+      "count": 4,
+      "hash": "c8423eeefd6e10cf",
+      "text": "I implemented SJF scheduling with aging, prefix-aware ordering, composable policies, chunked prefill with token budget, and metrics like TTFT percentiles and KV utilization in the discrete-event simulation loop.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:proctor:2026-12-07",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "building",
       "source": "github",
       "title": "Proctor",
       "url": "https://github.com/eashaanmano/proctor/commits",
-      "count": 2,
-      "hash": "40bc9321c17a2379",
-      "text": "I added a one-command demo, full README, security notes, Docker files, design records, session replay, policy view, and evidence reports to the dashboard.",
+      "count": 3,
+      "hash": "569a44606fc9c328",
+      "text": "I explained why a held call ended without decision, added a one-command demo, full README, security notes, Docker files, design records, and enhanced the dashboard with session replay and reports.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -231,32 +231,6 @@
       "count": 2,
       "hash": "e1e036dafd5a33ce",
       "text": "I added a README with design and results, Docker compose cluster, and a nemesis script.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:ledgerflow:2026-10-19",
-      "date": "2026-10-25",
-      "tag": "building",
-      "source": "github",
-      "title": "LedgerFlow",
-      "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 2,
-      "hash": "9660dc1692889b4e",
-      "text": "I added concurrency, idempotency, and outbox integration tests and stored idempotent responses verbatim for byte-identical replays.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:raftkv:2026-10-19",
-      "date": "2026-10-25",
-      "tag": "building",
-      "source": "github",
-      "title": "RaftKV",
-      "url": "https://github.com/eashaanmano/raftkv/commits",
-      "count": 1,
-      "hash": "60370e08642c5145",
-      "text": "I developed a closed-loop load generator with leader-failover measurement to test system resilience under load.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

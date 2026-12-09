@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:04:58.122Z",
+  "generatedAt": "2026-12-09T11:59:42.088Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,11 +12,11 @@
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
       "homepage": null,
-      "pushedAt": "2026-12-08T14:57:33Z",
-      "commits30": 10,
+      "pushedAt": "2026-12-09T03:31:48Z",
+      "commits30": 11,
       "lastCommit": {
-        "subject": "Add the one-command demo, the full README, security notes, Docker files and design records",
-        "date": "2026-12-08T14:57:27Z"
+        "subject": "Say why a held call ended when no one decided",
+        "date": "2026-12-09T03:31:42Z"
       },
       "languages": [
         {
@@ -28,9 +28,9 @@
           "pct": 12
         }
       ],
-      "hash": "2f0e7ee4d7a9c136",
-      "summary": "The project currently implements a firewall and flight recorder for AI agents, enforcing YAML-based policies on tool calls with human approval for risky actions. It includes response scanning, a hash-chained ledger for call integrity, an optional LLM judge, and a dashboard for live monitoring, approvals, session replay, policy management, and evidence reporting. Development uses TypeScript, React, and SQLite.",
-      "recent": "In the last 30 days, the commits added the demo, full README, security notes, Docker files, dashboard features including session replay and evidence reports, the Proctor Bench, gateway HTTP serving with sign-in and API, demo MCP servers, policy engine, response scanner, and the hash-chained ledger.",
+      "hash": "c433d4e440bc5dea",
+      "summary": "The project implements a gateway that enforces YAML-written policies on AI agent tool calls, categorizing them as allowed, held for approval, or denied. It scans outputs for secrets and injections, records all actions in a hash-chained ledger, and provides a dashboard for live monitoring, approvals, session replay, and evidence reports. Development includes a demo, CLI, HTTP API, and integration with MCP and Anthropic SDK.",
+      "recent": "In the last 30 days, commits added the dashboard with sign-in, live feed, approvals, session replay, policy view, evidence reports, the demo command, security notes, Docker files, and detailed README content.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

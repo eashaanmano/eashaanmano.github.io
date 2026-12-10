@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:59:48.153Z",
+  "generatedAt": "2026-12-10T23:33:28.561Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -215,22 +215,9 @@
       "source": "github",
       "title": "LedgerFlow",
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 5,
-      "hash": "054f72e56356466d",
-      "text": "I added an upstream proxy, request-id tracing, SSE event hub, API key/JWT auth, Lua token bucket, circuit breaker, demo webhook, stream ingest, and delivery log.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:raftkv:2026-10-26",
-      "date": "2026-10-26",
-      "tag": "building",
-      "source": "github",
-      "title": "RaftKV",
-      "url": "https://github.com/eashaanmano/raftkv/commits",
-      "count": 2,
-      "hash": "e1e036dafd5a33ce",
-      "text": "I added a README with design and results, Docker compose cluster, and a nemesis script.",
+      "count": 4,
+      "hash": "f5bf68c7fb42cb26",
+      "text": "I added upstream proxy, request-id tracing, SSE event hub, API key/JWT auth, Lua token bucket, circuit breaker, demo webhook receiver, stream ingest, leased dispatcher, delivery log, and DLQ replay.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

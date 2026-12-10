@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T03:40:23.596Z",
+  "generatedAt": "2026-12-10T23:33:31.440Z",
   "profileUrl": "https://codeyes.in/u/martymcfly",
-  "syncedAt": "2026-12-10T01:05:46.819+00:00",
+  "syncedAt": "2026-12-10T23:06:08.387+00:00",
   "totalSolved": 320,
   "contests": 9,
   "activeDays": 52,
@@ -30,6 +30,12 @@
           "t": 1792852200,
           "rating": 1500,
           "name": "Biweekly Contest 194",
+          "rank": null
+        },
+        {
+          "t": 1796481000,
+          "rating": 1500,
+          "name": "Biweekly Contest 197",
           "rank": null
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:33:28.561Z",
+  "generatedAt": "2026-12-11T15:48:15.789Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -15,14 +15,14 @@
   "items": [
     {
       "id": "gh:ServeSim:2026-12-07",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 4,
-      "hash": "c8423eeefd6e10cf",
-      "text": "I implemented SJF scheduling with aging, prefix-aware ordering, composable policies, chunked prefill with token budget, and metrics like TTFT percentiles and KV utilization in the discrete-event simulation loop.",
+      "count": 5,
+      "hash": "cbd693dc6ee2d5d5",
+      "text": "I implemented a real NumPy transformer with per-request KV cache, added SJF scheduling with aging and prefix-aware ordering, introduced chunked prefill with token budgets, and improved metrics and event loop accuracy.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

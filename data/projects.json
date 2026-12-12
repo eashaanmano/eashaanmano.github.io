@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:40:16.343Z",
+  "generatedAt": "2026-12-12T09:56:30.796Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -63,7 +63,7 @@
       "url": "https://github.com/eashaanmano/orderbook",
       "homepage": null,
       "pushedAt": "2026-11-26T18:56:35Z",
-      "commits30": 8,
+      "commits30": 7,
       "lastCommit": {
         "subject": "Write README: architecture, design choices, results, caveats",
         "date": "2026-11-26T18:56:27Z"
@@ -86,9 +86,9 @@
           "pct": 1
         }
       ],
-      "hash": "db610f13ff2743db",
-      "summary": "The project implements a low-latency limit order book and matching engine in C++20 with price-time priority and multiple order types. It includes a zero-allocation hot path, differential fuzzing for correctness, and a replay system for Binance market data. An Avellaneda–Stoikov market maker strategy and backtester are integrated. The README details design choices, correctness validation, and performance benchmarks.",
-      "recent": "In the last 30 days, commits added the market maker and backtester, Binance data recorder, threaded pipeline, replay tooling, benchmark suite, binary formats, L2-to-orders converter, and system helpers.",
+      "hash": "735a0eca3ae583f1",
+      "summary": "The project has a low-latency limit order book and matching engine in C++20 with price-time priority matching, supporting limit, market, IOC, FOK orders, cancel, and modify. It includes a zero-allocation hot path, differential fuzzing for correctness, replay of Binance market data, and an Avellaneda–Stoikov market maker strategy with backtesting. The README details design choices, correctness validation, market data replay caveats, and benchmark results.",
+      "recent": "Recent commits added the Avellaneda-Stoikov market maker and backtester, Binance depth and trade recorder, threaded pipeline, replay tooling, Google Benchmark suite, binary formats, L2-to-orders converter, and unit tests.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

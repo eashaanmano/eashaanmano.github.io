@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:48:15.789Z",
+  "generatedAt": "2026-12-12T09:56:35.469Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -15,14 +15,14 @@
   "items": [
     {
       "id": "gh:ServeSim:2026-12-07",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 5,
-      "hash": "cbd693dc6ee2d5d5",
-      "text": "I implemented a real NumPy transformer with per-request KV cache, added SJF scheduling with aging and prefix-aware ordering, introduced chunked prefill with token budgets, and improved metrics and event loop accuracy.",
+      "count": 9,
+      "hash": "2adc210623d6e05b",
+      "text": "I calibrated the cost model on AMD Ryzen 7 170, improved plotting helpers, implemented discrete-event loop, and enhanced scheduling policies with token budget and cache optimizations.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -215,9 +215,9 @@
       "source": "github",
       "title": "LedgerFlow",
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 4,
-      "hash": "f5bf68c7fb42cb26",
-      "text": "I added upstream proxy, request-id tracing, SSE event hub, API key/JWT auth, Lua token bucket, circuit breaker, demo webhook receiver, stream ingest, leased dispatcher, delivery log, and DLQ replay.",
+      "count": 3,
+      "hash": "35cc6b947d29b8b4",
+      "text": "I added upstream proxy, request-id tracing, SSE event hub, API key/JWT authentication, Lua token bucket, circuit breaker, and a demo webhook receiver with failure modes.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

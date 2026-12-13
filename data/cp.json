@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-12T09:56:38.668Z",
+  "generatedAt": "2026-12-13T04:54:53.907Z",
   "profileUrl": "https://codeyes.in/u/martymcfly",
-  "syncedAt": "2026-12-12T06:10:06.25+00:00",
-  "totalSolved": 328,
-  "contests": 9,
+  "syncedAt": "2026-12-12T22:05:49.143+00:00",
+  "totalSolved": 336,
+  "contests": 10,
   "activeDays": 54,
   "currentStreak": 25,
   "maxStreak": 26,
   "difficulty": {
-    "easy": 166,
-    "medium": 103,
+    "easy": 172,
+    "medium": 105,
     "hard": 28
   },
   "platforms": [
@@ -18,10 +18,10 @@
       "name": "LeetCode",
       "handle": "complanboy",
       "url": "https://leetcode.com/u/complanboy/",
-      "solved": 200,
+      "solved": 205,
       "difficulty": {
-        "easy": 95,
-        "medium": 83,
+        "easy": 98,
+        "medium": 85,
         "hard": 22
       },
       "rating": null,
@@ -45,9 +45,9 @@
       "name": "Codeforces",
       "handle": "jacobperalta",
       "url": "https://codeforces.com/profile/jacobperalta",
-      "solved": 96,
+      "solved": 99,
       "difficulty": {
-        "easy": 70,
+        "easy": 73,
         "medium": 19,
         "hard": 6
       },
@@ -120,10 +120,10 @@
       "solved": 5,
       "difficulty": null,
       "rating": {
-        "current": 90,
-        "max": 90,
+        "current": 260,
+        "max": 260,
         "title": null,
-        "contests": 3
+        "contests": 4
       },
       "history": [
         {
@@ -143,6 +143,12 @@
           "rating": 90,
           "name": "AtCoder Beginner Contest 482",
           "rank": 2712
+        },
+        {
+          "t": 1797082800,
+          "rating": 260,
+          "name": "AtCoder Beginner Contest 488",
+          "rank": 2585
         }
       ]
     },
@@ -215,6 +221,6 @@
     "2026-12-08": 4,
     "2026-12-09": 2,
     "2026-12-11": 2,
-    "2026-12-12": 6
+    "2026-12-12": 18
   }
 }

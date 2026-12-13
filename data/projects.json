@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:56:30.796Z",
+  "generatedAt": "2026-12-13T22:17:16.541Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -7,6 +7,33 @@
     "ml": "Applied ML and research"
   },
   "items": [
+    {
+      "repo": "TinyInfer",
+      "panel": "tinyinfer",
+      "url": "https://github.com/eashaanmano/TinyInfer",
+      "homepage": null,
+      "pushedAt": "2026-12-13T17:07:59Z",
+      "commits30": 6,
+      "lastCommit": {
+        "subject": "Add .tinf model format, CNN runner and GPT runner with KV cache",
+        "date": "2026-12-13T17:07:54Z"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "pct": 99
+        },
+        {
+          "name": "C",
+          "pct": 1
+        }
+      ],
+      "hash": "c036f0e96c1e6012",
+      "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes a .tinf model format, CNN and GPT runners with KV cache, and various operators like im2col, pooling, softmax, and attention. Work includes optimized GEMM implementations and runtime utilities.",
+      "recent": "In the last 30 days, the project added the .tinf model format, CNN and GPT runners, multiple operators, INT8 GEMM with VNNI paths, BLIS-style packed GEMM with micro-kernels, and runtime scaffolding utilities.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
     {
       "repo": "proctor",
       "panel": "proctor",
@@ -31,29 +58,6 @@
       "hash": "c433d4e440bc5dea",
       "summary": "The project implements a gateway that enforces YAML-written policies on AI agent tool calls, categorizing them as allowed, held for approval, or denied. It scans outputs for secrets and injections, records all actions in a hash-chained ledger, and provides a dashboard for live monitoring, approvals, session replay, and evidence reports. Development includes a demo, CLI, HTTP API, and integration with MCP and Anthropic SDK.",
       "recent": "In the last 30 days, commits added the dashboard with sign-in, live feed, approvals, session replay, policy view, evidence reports, the demo command, security notes, Docker files, and detailed README content.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "repo": "TinyInfer",
-      "panel": "tinyinfer",
-      "url": "https://github.com/eashaanmano/TinyInfer",
-      "homepage": null,
-      "pushedAt": "2026-12-02T19:27:41Z",
-      "commits30": 5,
-      "lastCommit": {
-        "subject": "Add operators: im2col, pooling, softmax, layernorm, GELU, causal attention",
-        "date": "2026-12-02T19:27:35Z"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "pct": 100
-        }
-      ],
-      "hash": "11bc43ddd76de8cd",
-      "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes operators like im2col, pooling, softmax, and attention mechanisms, along with optimized GEMM implementations using AVX-512, AVX2, and NEON. Work continues on runtime configuration and utility scaffolding.",
-      "recent": "In the last 30 days, the project added multiple operators, INT8 GEMM with advanced features, BLIS-style packed GEMM kernels, and foundational scaffolding for tensors and runtime utilities.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

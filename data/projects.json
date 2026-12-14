@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:17:16.541Z",
+  "generatedAt": "2026-12-14T14:35:56.655Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -31,6 +31,51 @@
       "hash": "c036f0e96c1e6012",
       "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes a .tinf model format, CNN and GPT runners with KV cache, and various operators like im2col, pooling, softmax, and attention. Work includes optimized GEMM implementations and runtime utilities.",
       "recent": "In the last 30 days, the project added the .tinf model format, CNN and GPT runners, multiple operators, INT8 GEMM with VNNI paths, BLIS-style packed GEMM with micro-kernels, and runtime scaffolding utilities.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "repo": "ServeSim",
+      "panel": "servesim",
+      "url": "https://github.com/eashaanmano/ServeSim",
+      "homepage": null,
+      "pushedAt": "2026-12-13T06:05:21Z",
+      "commits30": 18,
+      "lastCommit": {
+        "subject": "Simulator vs real-model validation",
+        "date": "2026-12-13T06:05:14Z"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 100
+        }
+      ],
+      "hash": "3a7c93348086c2c9",
+      "summary": "A discrete-event simulator for LLM inference-server scheduling.",
+      "recent": "18 commits in the last 30 days; the latest: “Simulator vs real-model validation”.",
+      "by": "source"
+    },
+    {
+      "repo": "Mutiny",
+      "panel": "mutiny",
+      "url": "https://github.com/eashaanmano/Mutiny",
+      "homepage": null,
+      "pushedAt": "2026-12-13T05:56:38Z",
+      "commits30": 4,
+      "lastCommit": {
+        "subject": "Add AST code index with signatures, docstrings and complexity",
+        "date": "2026-12-13T05:56:31Z"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 100
+        }
+      ],
+      "hash": "ed211ee1b17731ae",
+      "summary": "The project implements adversarial multi-agent mutation testing involving a Red team planting bugs, a Blue team writing tests from documentation, and a deterministic sandbox acting as referee. Current work includes building core components such as code indexing, data models, and demo targets. The project is ongoing with foundational elements being established.",
+      "recent": "In the last 30 days, the project added an AST code index with signatures, docstrings, and complexity, introduced pydantic data models and settings, added a minikit demo target with incomplete tests, and initialized repository configuration and build specifications.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -67,7 +112,7 @@
       "url": "https://github.com/eashaanmano/orderbook",
       "homepage": null,
       "pushedAt": "2026-11-26T18:56:35Z",
-      "commits30": 7,
+      "commits30": 6,
       "lastCommit": {
         "subject": "Write README: architecture, design choices, results, caveats",
         "date": "2026-11-26T18:56:27Z"
@@ -90,9 +135,9 @@
           "pct": 1
         }
       ],
-      "hash": "735a0eca3ae583f1",
-      "summary": "The project has a low-latency limit order book and matching engine in C++20 with price-time priority matching, supporting limit, market, IOC, FOK orders, cancel, and modify. It includes a zero-allocation hot path, differential fuzzing for correctness, replay of Binance market data, and an Avellaneda–Stoikov market maker strategy with backtesting. The README details design choices, correctness validation, market data replay caveats, and benchmark results.",
-      "recent": "Recent commits added the Avellaneda-Stoikov market maker and backtester, Binance depth and trade recorder, threaded pipeline, replay tooling, Google Benchmark suite, binary formats, L2-to-orders converter, and unit tests.",
+      "hash": "16b74274fa8f0d3b",
+      "summary": "The project implements a low-latency limit order book and matching engine in C++20 with price-time priority and multiple order types. It includes a zero-allocation hot path, differential fuzzing for correctness, and a synthetic market data replay system. An Avellaneda–Stoikov market-making strategy with backtesting is integrated, and a threaded pipeline supports replay and publishing.",
+      "recent": "Recent commits added the README with architecture and results, the Avellaneda-Stoikov market maker and backtester, Binance depth and trade recorder, a threaded pipeline, replay tooling, and a Google Benchmark suite.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

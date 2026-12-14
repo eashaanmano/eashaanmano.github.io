@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:17:22.773Z",
+  "generatedAt": "2026-12-14T14:36:02.234Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -10,6 +10,7 @@
     "talk": "Talk",
     "reading": "Reading",
     "community": "Community",
+    "cert": "Certification",
     "note": "Note"
   },
   "items": [
@@ -35,8 +36,9 @@
       "url": "https://github.com/eashaanmano/ServeSim/commits",
       "count": 11,
       "hash": "f09528109fb3bd80",
-      "text": "Simulator vs real-model validation, and 10 more commits.",
-      "by": "source"
+      "text": "I validated the simulator against the real model, calibrated cost models on AMD Ryzen 7 170, improved plotting, and enhanced scheduling policies and token budget management.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "id": "gh:TinyInfer:2026-12-07",
@@ -240,9 +242,9 @@
       "source": "github",
       "title": "LedgerFlow",
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 2,
-      "hash": "33d23390348fbfa7",
-      "text": "I added an upstream proxy, request-id tracing, SSE event hub, API key/JWT authentication, Lua token bucket, and circuit breaker to the project.",
+      "count": 1,
+      "hash": "d654c300da41889a",
+      "text": "I added an upstream proxy, request-id tracing, and an SSE event hub to improve request handling and event streaming.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

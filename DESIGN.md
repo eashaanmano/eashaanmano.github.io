@@ -231,7 +231,7 @@ A screen-printed poster palette: one burnt-orange signal on bone stock and ink, 
 - **Field Olive** (#5E5A3E): the Research act field. Carries bone type.
 
 ### Tertiary
-- **Ledger Rust** (#A63A12, dark #EE8150): the accent for links' underline, state tags, the Now Showing tags, the projects rail's category heads and status marks, the second line of a pull quote, the top step of the heatmap, and the "down" or "rejected" state in demos. This is the orange family's text-safe voice on bone.
+- **Ledger Rust** (#A63A12, dark #EE8150): the accent for links' underline, state tags, the Now Showing tags, the projects rail's category heads and status marks, the top step of the heatmap, and the "down" or "rejected" state in demos. This is the orange family's text-safe voice on bone.
 - **Data Warm** (#C24E1C, dark #E8743F): the warm data series (asks, forecasts, presentations) against midnight's cool series.
 - **Platform slots** (LeetCode #D85A26, Codeforces #2A6A9C, CodeChef #B8860B, Other #6A6052; dark: Codeforces #3F7FB2, CodeChef #C27A1F, Other #A89C86): categorical colours for the competitive-programming block only, validated with the dataviz palette validator in both themes. "Other" folds into the neutral Ink Three. Each slot has a paired label colour (ink on LeetCode and CodeChef; bone on Codeforces and Other in light, ink in dark) so a figure printed inside a segment stays legible.
 
@@ -261,7 +261,7 @@ A screen-printed poster palette: one burnt-orange signal on bone stock and ink, 
 
 ### Hierarchy
 - **Display** (400, clamp(5.2rem, 11vw, 9.6rem), 0.84): the name on the hero, in bone on orange. The second line is indented 0.42em and tilted -1.4deg. On the contact card it runs at clamp(3rem, 11vw, 4.5rem), 0.86.
-- **Act Title** (400, clamp(4.6rem, 13vw, 11rem), 0.82): the one word on each act field.
+- **Act Title** (400, clamp(4.6rem, 13vw, 11rem), 0.82): the one word on each act field, and the "Focus areas" head on the plain field under the hero.
 - **Headline** (400, clamp(3.4rem, 6.6vw, 5.6rem), 0.84): project title cards; role titles in Work run at clamp(3rem, 5vw, 4.2rem); quiet section heads at clamp(4rem, 10vw, 8.4rem); the competitive-programming head at clamp(2.3rem, 4vw, 3.1rem).
 - **Title** (400, 1.9 to 2.6rem, 0.9 to 1): demo heads, the Now Showing head (2.4rem), community and facet entries, in-the-works entries; rail entries at 1.4rem and prev/next steps at 1.65rem.
 - **Role** (400, clamp(1.5rem, 2.4vw, 2.05rem), 1.08, 0.06em, uppercase): the role line under the hero name, two roles split by a bone slash; each role never breaks internally. Repeated at 1.22rem on the contact card.
@@ -285,7 +285,7 @@ A screen-printed poster palette: one burnt-orange signal on bone stock and ink, 
 
 A single 1240px column with a minimum 20px gutter (safe-area aware) inside full-bleed bands. The page alternates full-bleed act fields with bone sections; each act field is at least clamp(280px, 36vw, 440px) tall, its title bottom-aligned, its silhouette anchored bottom-right and bleeding past the edge. Sections pad clamp(48px, 6vw, 88px) above and clamp(64px, 8vw, 112px) below.
 
-Inside sections the grid is asymmetric two-column: the hero at 1.28fr / 1fr (copy, then the Now Showing card; one column with the brief under a masthead in a recruiter edition), project title cards at 1.3fr / 1fr (story, then spec sheet), work at 200px / 1fr (date, then role), credits at 0.8fr / 1.4fr (right-aligned role, then names). Every two-column grid collapses to one column between 720 and 980px; credit roles flip from right- to left-aligned when they stack. The header is a sticky 64px bar; section nav hides below 1060px.
+Inside sections the grid is asymmetric two-column: the hero at 1.28fr / 1fr (copy, then the Now Showing card; one column with the brief under a masthead in a recruiter edition), the about band at 0.72fr / 1.28fr (the "Focus areas" heading set as an Act Title with cut letters but on the plain field, then four areas in a ruled two-by-two, a title and one plain sentence each, no project call-outs), project title cards at 1.3fr / 1fr (story, then spec sheet), work at 200px / 1fr (date, then role; employment only, so the hackathon sits in the awards and teaching in Beyond code), credits at 0.8fr / 1.4fr (right-aligned role, then names). Every two-column grid collapses to one column between 720 and 980px; credit roles flip from right- to left-aligned when they stack. The header is a sticky 64px bar; section nav hides below 1060px.
 
 Projects live in an explorer: a 276px sticky rail, drawn as a file of title strips grouped by category, beside a stage that shows one project at a time. The stage is an inline-size container named `stage`, so project layouts and demo grids respond to the stage's width, not the viewport's. A project is laid out by areas: story (info) and spec stacked on the left beside a 240 to 300px brief column, the demo across the full width beneath, then a prev/next step bar under a 2px rule. Below a 760px stage the areas stack (info, spec, demo, brief, step). Below 900px the rail becomes a sticky disclosure bar pinned under the header. The Raft demo splits into cluster and controls at a stage of 760px and up.
 

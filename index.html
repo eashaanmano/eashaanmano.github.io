@@ -373,14 +373,20 @@ body[data-lens="sys"] .brief [data-ed]:not([data-ed~="sys"]),body[data-lens="ml"
   body:not([data-lens="all"]) .brief *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 
-/* ---------- about ---------- */
+/* ---------- about: focus areas ---------- */
 .about{padding:clamp(64px,8vw,112px) 0 clamp(56px,7vw,96px)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(28px,5vw,80px);align-items:start}
 @media (max-width:900px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
-.about blockquote{margin:0;font-family:var(--f-title);text-transform:uppercase;font-size:clamp(3.2rem,6.4vw,5.8rem);line-height:.88;letter-spacing:.008em}
-.about blockquote .q2{display:block;margin-left:.6em;color:var(--accent)}
-.about-text{display:grid;gap:16px;font-size:1.08rem;line-height:1.65;max-width:62ch}
-.about-text p:first-child{font-size:1.22rem;line-height:1.5;font-weight:500}
+.about-h{font-family:var(--f-title);text-transform:uppercase;font-size:clamp(4.6rem,13vw,11rem);line-height:.82;letter-spacing:.006em}
+.about-sub{margin-top:18px;font-size:clamp(1.05rem,1.4vw,1.22rem);font-weight:500;max-width:38ch;line-height:1.45;text-wrap:balance}
+.focus{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,3.4vw,48px)}
+@media (max-width:560px){.focus{grid-template-columns:minmax(0,1fr)}}
+.focus li{padding:16px 0 22px;border-top:2px solid var(--fg)}
+.focus h3{font-family:var(--f-title);text-transform:uppercase;font-size:2rem;line-height:.95;letter-spacing:.01em;margin-bottom:10px;text-wrap:balance}
+.focus .nw{white-space:nowrap}
+.focus p{font-size:1rem;line-height:1.55;text-wrap:pretty}
+body[data-lens="sys"] .focus li[data-t~="sys"] h3,body[data-lens="ml"] .focus li[data-t~="ml"] h3{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:.16em}
+body[data-lens="sys"] .focus li:not([data-t~="sys"]),body[data-lens="ml"] .focus li:not([data-t~="ml"]){color:var(--fg-2)}
 
 /* ---------- act openers: one flat field per act ---------- */
 .act{position:relative;overflow:hidden;color:var(--on-field);background:var(--field,var(--orange)) var(--grain)}
@@ -1122,13 +1128,9 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
             <p class="bf-role">Analyst Intern, Asset Servicing Engineering</p>
             <ul>
               <li data-ed="sys">Java microservices with asynchronous processing for access reporting: <b>80 hours a month</b> saved.</li>
+              <li data-ed="sys">A MERN portal that put monitoring for <b>7 lines of business</b> in one place, with one-click test runs.</li>
               <li data-ed="ml">CTOC Sentinel, an LLM incident chatbot built on past tickets: recurring incidents down <b>68%</b>.</li>
             </ul>
-          </div>
-          <div class="bf-job" data-ed="sys">
-            <h4>Cognizant <span>Jan to May 2023</span></h4>
-            <p class="bf-role">CAFÉ sponsored project, team lead of 4</p>
-            <ul><li>A logging framework for Python services that went into production. Best Overall Project.</li></ul>
           </div>
           <div class="bf-job" data-ed="ml">
             <h4>Research <span>2023 to now</span></h4>
@@ -1171,14 +1173,27 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
 <section class="about" id="about" aria-labelledby="about-h">
   <div class="wrap">
     <div>
-      <h2 class="sr" id="about-h">About</h2>
-      <blockquote><span>The parts that have to be correct</span> <span class="q2">before they get to be clever.</span></blockquote>
+      <h2 class="about-h" id="about-h" data-cut>Focus areas</h2>
+      <p class="about-sub">Building and shipping software across domains and at every scale, from research to production.</p>
     </div>
-    <div class="about-text">
-      <p>I sit somewhere between research and production. I've written papers on medical imaging and NLP, and I've shipped LLM tooling inside a bank where a wrong answer has a real cost. Both taught me the same thing: a result only counts once it survives contact with the real world.</p>
-      <p>That's why I keep gravitating to the unglamorous layers: consensus, ledgers, schedulers, inference runtimes. I learn by building the thing from scratch, measuring it honestly, and then trying to break it.</p>
-      <p>I also like explaining things. Leading a section for Stanford's Code in Place and helping grow student tech communities taught me that if I can't explain a system simply, I don't understand it yet.</p>
-    </div>
+    <ul class="focus">
+      <li data-t="sys">
+        <h3>Platform and product</h3>
+        <p>End-to-end platforms and products, from data models and APIs to the interfaces people rely on, built with a forward-deployed mindset: close to users, quick to iterate and accountable for outcomes in production.</p>
+      </li>
+      <li data-t="ml">
+        <h3>Applied AI and agents</h3>
+        <p>Production AI systems: multi-agent orchestration, retrieval and grounding, evaluation and guardrails, built to stay accurate, observable and safe under real workloads.</p>
+      </li>
+      <li data-t="sys">
+        <h3>Distributed and <span class="nw">low-latency</span> systems</h3>
+        <p>Fault-tolerant, high-throughput infrastructure: consensus and replication, transactional consistency, event-driven pipelines and latency-critical engines, all profiled, benchmarked and tested under failure.</p>
+      </li>
+      <li data-t="ml">
+        <h3>Research</h3>
+        <p>Foundational AI, applied AI, AGI theory, model optimisation and inference, LLMs, NLP, mechanistic interpretability, AI alignment and human-centric AI.</p>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -1215,26 +1230,6 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
               <li data-t="ml"><b>CTOC Sentinel.</b> An incident-reporting chatbot (LangChain, GPT-3.5 Turbo) that surfaces root-cause fixes from past tickets. Recurring incidents dropped <strong>68%</strong>.</li>
               <li data-t="sys"><b>Unified AutoMon Portal.</b> A MERN-stack portal that brought automation coverage, touchpoint reduction and monitoring compliance for <strong>7 lines of business</strong> into one place, with one-click test runs through ServiceNow and Ansible.</li>
               <li data-t="sys"><b>Automated user access reporting.</b> Java microservices with asynchronous processing for client reporting. Saves UK and US engineering teams <strong>80 hours a month</strong>, with 89% file-monitoring coverage.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job">
-          <div class="when">Jan 2023 to May 2023</div>
-          <div>
-            <h3>Cognizant</h3>
-            <p class="role">CAFÉ sponsored project, team lead of 4</p>
-            <ul>
-              <li data-t="sys">Designed a pluggable logging framework for errors and exceptions in Python services, with file-system and database sinks, as a reusable microservice component. Cognizant adopted it into production. Won <strong>Best Overall Project</strong> and <strong>Best Software Engineer</strong>.</li>
-            </ul>
-          </div>
-        </li>
-        <li class="job">
-          <div class="when">Apr 2021 to Jun 2021</div>
-          <div>
-            <h3>Stanford Code in Place</h3>
-            <p class="role">Section Leader, CS106A</p>
-            <ul>
-              <li>One of 1,100 section leaders chosen worldwide to teach Stanford's intro programming course during the pandemic. Ran weekly sections and one-on-one help, from loops to classes.</li>
             </ul>
           </div>
         </li>
@@ -1916,7 +1911,7 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
       <li><span class="aw">Innovative Research Award</span><span class="by"><span class="y">2024</span>Attention-driven suicidal text detection framework</span></li>
       <li><span class="aw">Spotlight: Upcoming Researcher</span><span class="by"><span class="y">2024</span>Techathon 2024, CSE department, for research, hackathons and club leadership</span></li>
       <li><span class="aw">Best Paper Award, AI/ML track</span><span class="by"><span class="y">2023</span>ICCCNet 2023, Manchester Metropolitan University</span></li>
-      <li><span class="aw">Best Overall Project and Best Software Engineer</span><span class="by"><span class="y">2023</span>Cognizant CAFÉ Hackathon. The framework went into production</span></li>
+      <li><span class="aw">Best Overall Project and Best Software Engineer</span><span class="by"><span class="y">2023</span>Cognizant CAFÉ Hackathon. Led a team of 4 on a pluggable logging framework for Python services, which Cognizant adopted into production</span></li>
       <li><span class="aw">Best Project Presentation</span><span class="by"><span class="y">2023</span>Innovative Project Lab, for the SMART placement predictor</span></li>
       <li><span class="aw">Best Coder</span><span class="by"><span class="y">2023</span>IEEE Chennai Chapter annual coding contest</span></li>
       <li><span class="aw">Best Performing Student, 2nd and 4th year</span><span class="by"><span class="y">2022, 2024</span>Highest CGPA in the department</span></li>

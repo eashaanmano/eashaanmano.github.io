@@ -16,12 +16,15 @@ export const CONFIG = {
     tinyinfer: 'TinyInfer',
     proctor: 'proctor',
     hireflo: 'HireFlo',
+    servesim: 'ServeSim',
+    mutiny: 'Mutiny',
   },
 
   // How repo names are written on the page (lowercase repo name -> display name).
   displayNames: {
     raftkv: 'RaftKV', ledgerflow: 'LedgerFlow', orderbook: 'OrderBook',
     tinyinfer: 'TinyInfer', proctor: 'Proctor', hireflo: 'HireFlo',
+    servesim: 'ServeSim', mutiny: 'Mutiny',
   },
 
   // Pushes to these repos never become Now entries.
@@ -46,6 +49,7 @@ export const CONFIG = {
     talk: 'Talk',
     reading: 'Reading',
     community: 'Community',
+    cert: 'Certification', // also adds the certificate to the Certifications list (data/certs.json)
     note: 'Note',
   },
   // Other words you might type after # and the tag they mean.
@@ -60,6 +64,7 @@ export const CONFIG = {
     speaking: 'talk', workshop: 'talk',
     book: 'reading', read: 'reading',
     volunteer: 'community', mentoring: 'community', teaching: 'community',
+    certificate: 'cert', certification: 'cert', certified: 'cert', certs: 'cert',
   },
 
   activityDays: 45, // how far back pushes count for the Now feed

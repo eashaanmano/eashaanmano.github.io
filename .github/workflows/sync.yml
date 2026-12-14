@@ -1,6 +1,6 @@
 name: Sync site data
 
-# Rebuilds data/now.json, data/projects.json and data/cp.json, commits them if they changed,
+# Rebuilds data/now.json, data/projects.json, data/certs.json and data/cp.json, commits them if they changed,
 # and asks GitHub Pages to republish. See scripts/sync/sync.mjs for what each file holds.
 on:
   schedule:

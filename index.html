@@ -929,6 +929,8 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
 .roll .aw{font-family:var(--f-title);text-transform:uppercase;letter-spacing:.06em;font-size:1.42rem;line-height:1.08;text-align:right}
 .roll .by{font-size:.98rem;line-height:1.45;color:#D6CBB4}
 .roll .by .y{font-family:var(--f-data);font-size:.78rem;color:var(--orange);margin-right:8px}
+.roll .aw a{color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:.14em}
+.roll .aw a:hover{color:var(--orange)}
 @media (max-width:640px){.roll li{grid-template-columns:minmax(0,1fr);text-align:left}.roll .aw{text-align:left}}
 .edu{display:grid;gap:0;margin-top:8px}
 .edu>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 36px;padding:20px 0;border-top:1px solid #3B342C}
@@ -1473,6 +1475,7 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
             <p class="kind">LLM serving scheduler simulator</p>
             <p class="desc">A discrete-event simulator of an LLM serving engine, with continuous batching, a paged KV cache and prefix sharing, driven by a cost model calibrated on Llama 3.2. It compares scheduling policies on what users and operators feel: time to first token, memory and goodput.</p>
             <ul class="stack"><li>Python</li><li>NumPy</li><li>llama.cpp</li><li>Discrete-event simulation</li></ul>
+            <div class="proj-links"><a href="https://github.com/eashaanmano/ServeSim" target="_blank" rel="noopener">Source on GitHub</a></div>
           </div>
           <div class="proj-spec">
             <dl class="spec">
@@ -1482,11 +1485,13 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
               <dt>Memory with a paged KV cache</dt><dd>−25%</dd>
               <dt>Goodput with a paged KV cache</dt><dd>+10%</dd>
             </dl>
+            <p class="spec-note">From my CV; the repository&#39;s README is still being written.</p>
           </div>
-          <aside class="proj-brief" aria-label="ServeSim at a glance">
+          <aside class="proj-brief" data-panel="servesim" aria-label="ServeSim at a glance">
             <h4>At a glance</h4>
-            <dl class="pb-facts"><div><dt>Status</dt><dd>Built and measured</dd></div><div><dt>Code</dt><dd>Not public yet</dd></div></dl>
-            <p class="pb-src">The repository isn&#39;t public yet, so these numbers come from my CV.</p>
+            <h5>Last 30 days</h5><p class="pb-recent">18 commits in the last 30 days; the latest: “Simulator vs real-model validation”.</p>
+            <dl class="pb-facts"><div><dt>Languages</dt><dd>Python 100%</dd></div><div><dt>Commits, last 30 days</dt><dd>18</dd></div><div><dt>Last push</dt><dd>13 Dec 2026</dd></div></dl>
+            <p class="pb-src">From the README and commit history. <a href="https://github.com/eashaanmano/ServeSim" target="_blank" rel="noopener">Repository</a></p>
           </aside>
         </article>
 
@@ -1555,12 +1560,14 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
             <p class="kind">Adversarial multi-agent mutation testing <span class="state">Building</span></p>
             <p class="desc">Two LLM agent teams work on a real Python library: Red plants realistic bugs, Blue writes tests to catch them, and a deterministic Docker and pytest sandbox is the referee, so no LLM judges a result. The question: do adversarial agents write stronger tests than the original suite, a single agent or non-LLM generation, and at what cost? First real-library runs come next.</p>
             <ul class="stack"><li>Python</li><li>LangGraph</li><li>LangChain</li><li>LangSmith</li><li>Docker</li><li>pytest</li></ul>
+            <div class="proj-links"><a href="https://github.com/eashaanmano/Mutiny" target="_blank" rel="noopener">Source on GitHub</a></div>
           </div>
           <div class="proj-spec"><p class="spec-none">In progress, so there are no numbers yet. They go in once they are measured.</p></div>
-          <aside class="proj-brief" aria-label="Mutiny at a glance">
+          <aside class="proj-brief" data-panel="mutiny" aria-label="Mutiny at a glance">
             <h4>At a glance</h4>
-            <dl class="pb-facts"><div><dt>Status</dt><dd>Building</dd></div><div><dt>Built so far</dt><dd>The test harness</dd></div><div><dt>Next</dt><dd>First real-library runs</dd></div></dl>
-            <p class="pb-src">Goes up on GitHub as it&#39;s built.</p>
+            <h5>Last 30 days</h5><p class="pb-recent">4 commits in the last 30 days; the latest: “Add AST code index with signatures, docstrings and complexity”.</p>
+            <dl class="pb-facts"><div><dt>Languages</dt><dd>Python 100%</dd></div><div><dt>Commits, last 30 days</dt><dd>4</dd></div><div><dt>Last push</dt><dd>13 Dec 2026</dd></div></dl>
+            <p class="pb-src">From the README and commit history. <a href="https://github.com/eashaanmano/Mutiny" target="_blank" rel="noopener">Repository</a></p>
           </aside>
         </article>
 
@@ -1920,7 +1927,7 @@ body[data-lens="sys"] .cr-names span:not([data-t~="sys"]),body[data-lens="ml"] .
     </ul>
 
     <h3>Certifications</h3>
-    <ul class="roll">
+    <ul class="roll" id="cert-list">
       <li><span class="aw">AWS Solutions Architect</span><span class="by"><span class="y">2026</span>Amazon Web Services</span></li>
       <li><span class="aw">Neural Networks and Deep Learning</span><span class="by"><span class="y">2024</span>DeepLearning.AI</span></li>
       <li><span class="aw">Generative AI with Large Language Models</span><span class="by"><span class="y">2024</span>DeepLearning.AI</span></li>
@@ -2962,6 +2969,32 @@ function iconColor(hex){const r=parseInt(hex.slice(0,2),16)/255,g=parseInt(hex.s
       else{newProject(it,i);added++;}
     });
     if(added){const keep=current&&current.id;build();show(keep||arts[0].id);}
+  }).catch(()=>{});
+})();
+
+/* ---------- certifications posted as #cert issues: data/certs.json ---------- */
+(function(){
+  "use strict";
+  const list=document.getElementById('cert-list');if(!list)return;
+  const norm=s=>String(s||'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,' ').trim();
+  const safe=u=>/^https:\/\/[^\s"'<>]{4,500}$/.test(u||'')?u:null;
+  const yearOf=li=>{const y=li.querySelector('.y');return y?parseInt(y.textContent,10)||0:0;};
+  function link(aw,u){const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';a.textContent=aw.textContent;aw.replaceChildren(a);}
+  fetch('data/certs.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>{
+    if(!d||!Array.isArray(d.items))return;
+    const have=new Map([...list.children].map(li=>[norm(li.querySelector('.aw').textContent),li]));
+    /* oldest first, so each one lands above the earlier ones from its year */
+    d.items.slice().reverse().forEach(c=>{
+      if(!c||!c.name)return;
+      const u=safe(c.url)||safe(c.file),y=parseInt(c.year,10)||0,old=have.get(norm(c.name));
+      if(old){const aw=old.querySelector('.aw');if(u&&!aw.querySelector('a'))link(aw,u);return;}
+      const li=document.createElement('li'),aw=document.createElement('span'),by=document.createElement('span');
+      aw.className='aw';aw.textContent=String(c.name);if(u)link(aw,u);
+      by.className='by';if(y){const s=document.createElement('span');s.className='y';s.textContent=String(y);by.appendChild(s);}
+      by.append(String(c.issuer||''));li.append(aw,by);
+      const next=[...list.children].find(x=>{const v=yearOf(x);return v&&v<=y;});
+      list.insertBefore(li,next||null);have.set(norm(c.name),li);
+    });
   }).catch(()=>{});
 })();
 

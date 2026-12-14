@@ -1,0 +1,42 @@
+name: Add a certification
+description: Puts a certificate in the Certifications list on the site and posts it to Now showing.
+title: "#cert "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The site picks this up within a few minutes of submitting. To take it down later, close the issue as **not planned** or label it `hide`.
+  - type: input
+    id: name
+    attributes:
+      label: Certificate name
+      description: As it is printed on the certificate.
+      placeholder: Deep Learning Specialization
+    validations:
+      required: true
+  - type: input
+    id: issuer
+    attributes:
+      label: Issued by
+      description: Who awarded it, and the platform if it is different.
+      placeholder: DeepLearning.AI on Coursera
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "2026"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Credential link
+      description: Optional. The public verification link, such as Coursera's "Share certificate" link (coursera.org/verify/…). The certificate name links here.
+      placeholder: https://coursera.org/verify/ABC123XYZ
+  - type: textarea
+    id: file
+    attributes:
+      label: Certificate file
+      description: Optional. Drag the PDF or image from your computer into this box; GitHub uploads it and writes the link here. Used when there is no credential link.

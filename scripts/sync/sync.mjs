@@ -1,10 +1,12 @@
-// Builds data/now.json, data/projects.json and data/cp.json for the site.
+// Builds data/now.json, data/projects.json, data/certs.json and data/cp.json for the site.
 //
 // Sources
 //   Now feed   issues you open on the site repo (start the title with #tag, or label them),
 //              lines in content/now.md, and your own pushes and releases on GitHub.
 //   Projects   README and recent commits of the hand-written projects (summary column only),
 //              plus any repo with the `portfolio` topic (added as a new project).
+//   Certs      issues tagged #cert (the "Add a certification" issue form), added to the
+//              Certifications list; each one is also posted to the Now feed.
 //   CP stats   the public codeyes.in profile.
 //
 // With ANTHROPIC_API_KEY set, Claude rewrites entries and summarises READMEs. Without it,
@@ -17,6 +19,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import { CONFIG } from './config.mjs';
+import { parseCert } from './certs.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(here, '..', '..');
@@ -310,17 +313,41 @@ async function noteEntries() {
   return out;
 }
 
-async function issueEntries() {
+// Your own issues on the site repo, minus pull requests and anything hidden. Fetched once per run.
+let issueCache = null;
+async function ownIssues() {
+  if (issueCache) return issueCache;
   const issues = (await gh(`repos/${OWNER}/${SITE_REPO}/issues?state=all&creator=${OWNER}&per_page=100&sort=created&direction=desc`)) || [];
+  issueCache = issues
+    .filter((is) => !is.pull_request && is.user?.login === OWNER && is.state_reason !== 'not_planned')
+    .map((is) => {
+      const labels = (is.labels || []).map((l) => (typeof l === 'string' ? l : l.name).toLowerCase());
+      const { tag: titleTag, text: title, tagged } = splitTags(is.title || '');
+      const labelTag = labels.map(resolveTag).find((t) => t);
+      return { is, labels, title, titleTag, labelTag, tag: titleTag || labelTag, tagged };
+    })
+    .filter((x) => !x.labels.includes('hide'));
+  return issueCache;
+}
+const certOf = (x) => (x.tag === 'cert' ? parseCert(x.title, x.is.body, day(x.is.created_at)) : null);
+
+async function issueEntries() {
   const out = [];
-  for (const is of issues) {
-    if (is.pull_request || is.user?.login !== OWNER) continue;
-    const labels = (is.labels || []).map((l) => (typeof l === 'string' ? l : l.name).toLowerCase());
-    if (labels.includes('hide') || is.state_reason === 'not_planned') continue;
-    const { tag: titleTag, text: title, tagged } = splitTags(is.title || '');
-    const labelTag = labels.map(resolveTag).find((t) => t);
+  for (const x of await ownIssues()) {
+    const { is, labels, title, titleTag, labelTag, tagged } = x;
     const isNow = tagged || labels.includes('now') || labels.some((l) => resolveTag(l) !== undefined);
     if (!isNow) continue;
+    if (x.tag === 'cert') {
+      const c = certOf(x);
+      if (!c) continue;
+      const from = c.issuer ? ` from ${c.issuer}` : '';
+      out.push({
+        id: 'issue:' + is.number, date: day(is.created_at), tag: 'cert', tagged: true, source: 'issue',
+        input: `Earned a certificate: ${c.name}${from}${c.year ? ` (${c.year})` : ''}.`,
+        fallback: `Earned the ${c.name}${/certific/i.test(c.name) ? '' : ' certificate'}${from}.`,
+      });
+      continue;
+    }
     const body = clean((is.body || '').replace(/<!--[\s\S]*?-->/g, ''));
     out.push({
       id: 'issue:' + is.number,
@@ -424,7 +451,8 @@ async function buildNow(repos, titles) {
       'in plain words, and do not mention the repository name anywhere in the line (it is shown next to it). If an entry has a given ' +
       'tag, return that tag; otherwise choose the best tag: building (work in progress on a project), shipped (released or ' +
       'finished), academic (grades, CGPA, courses, exams, admissions), paper (a publication, acceptance or submission), ' +
-      'award, work (jobs, internships, offers), talk, reading, community (teaching, mentoring, volunteering), note (anything else).\n\n' +
+      'award, work (jobs, internships, offers), talk, reading, community (teaching, mentoring, volunteering), cert (a certification ' +
+      'or course certificate earned), note (anything else).\n\n' +
       JSON.stringify(todo.map((e) => ({ id: e.id, given_tag: e.tagged ? e.tag || null : null, source: e.source, text: e.input }))) ;
     const res = await ask(VOICE, user, NOW_SCHEMA);
     const byId = new Map((res?.items || []).map((i) => [i.id, i]));
@@ -579,6 +607,19 @@ async function buildProjects(repos) {
   return { categories: CONFIG.categories, items };
 }
 
+/* ---------------- certifications ---------------- */
+
+// Newest year first; within a year, the most recently posted first.
+async function buildCerts() {
+  const items = [];
+  for (const x of await ownIssues()) {
+    const c = certOf(x);
+    if (c) items.push({ id: 'issue:' + x.is.number, date: day(x.is.created_at), ...c });
+  }
+  items.sort((a, b) => (b.year || 0) - (a.year || 0) || (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return { items };
+}
+
 /* ---------------- competitive programming ---------------- */
 
 const PLATFORMS = { lc: 'LeetCode', cf: 'Codeforces', cc: 'CodeChef', ac: 'AtCoder', gfg: 'GeeksforGeeks', hr: 'HackerRank', spoj: 'SPOJ' };
@@ -641,6 +682,7 @@ async function main() {
     await writeIfChanged('projects.json', p);
   });
   await step('now', async () => writeIfChanged('now.json', await buildNow(repos, titles)));
+  await step('certs', async () => writeIfChanged('certs.json', await buildCerts()));
   await step('cp', async () => writeIfChanged('cp.json', await buildCP()));
   if (failed) process.exitCode = 1;
 }

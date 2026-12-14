@@ -21,17 +21,20 @@ Project numbers come from each repo's README, with the hardware they were measur
 
 ## Keeping it current
 
-A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) runs every six hours, whenever I open or edit an issue, and whenever `content/now.md` changes. It writes three files the page reads on load:
+A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) runs every six hours, whenever I open or edit an issue, and whenever `content/now.md` changes. It writes four files the page reads on load:
 
 | File | What it holds | Where it comes from |
 |---|---|---|
 | `data/now.json` | The **Now showing** feed | Issues I open here, `content/now.md`, and my own pushes and releases |
 | `data/projects.json` | The summary column of each project, and any new project | READMEs and recent commits; repos with the `portfolio` topic are added as new projects |
+| `data/certs.json` | Certifications added after launch | Issues I open with the *Add a certification* form |
 | `data/cp.json` | The competitive-programming figures | My public [codeyes.in](https://codeyes.in/u/martymcfly) profile |
 
-**Posting an update.** Open an issue on this repo and start the title with a tag, for example `#academic Secured a 9.2 CGPA in semester 1` or `#paper Accepted at …`. Tags: `#building #shipped #academic #paper #award #work #talk #reading #community #note`; write `#now` and the model picks one. Only issues I open count. Close an issue as *not planned*, or label it `hide`, to take it down. Lines in [`content/now.md`](content/now.md) work the same way.
+**Posting an update.** Open an issue on this repo and start the title with a tag, for example `#academic Secured a 9.2 CGPA in semester 1` or `#paper Accepted at …`. Tags: `#building #shipped #academic #paper #award #work #talk #reading #community #cert #note`; write `#now` and the model picks one. Only issues I open count. Close an issue as *not planned*, or label it `hide`, to take it down. Lines in [`content/now.md`](content/now.md) work the same way.
 
-**Adding a project.** Give the repo the `portfolio` topic. It shows up in the explorer on the next run, filed under the category the model picks; pin one with a topic such as `portfolio-systems`, `portfolio-perf`, `portfolio-llm` or `portfolio-ml`. Projects written by hand on the page stay as written; the sync only fills in their summary column.
+**Adding a certification.** Open [New issue → Add a certification](https://github.com/eashaanmano/eashaanmano.github.io/issues/new?template=cert.yml) and fill in the name, issuer and year. Paste the credential link if there is one (Coursera: *Share certificate* gives a `coursera.org/verify/…` link), or drag the certificate PDF or image from your computer into the file box, and GitHub uploads it. Anything dragged into an issue here is public. A few minutes after submitting, the certificate appears in the Certifications list, linked to the credential or the file, and as a Now entry. A plain issue titled `#cert Name – Issuer – 2026` works too. Close it as *not planned*, or label it `hide`, to take it down.
+
+**Adding a project.** Give the repo the `portfolio` topic. It shows up in the explorer on the next run, filed under the category the model picks; pin one with a topic such as `portfolio-systems`, `portfolio-perf`, `portfolio-llm` or `portfolio-ml`. Projects written by hand on the page stay as written; the sync only fills in their summary column. Those are listed under `known` in [`scripts/sync/config.mjs`](scripts/sync/config.mjs).
 
 **The model.** A model tidies each update into one line and summarises READMEs and commits. Any number it writes must appear in the source text, or its output is dropped. Without one, the job still runs and uses the text as written. Add repository secrets for whichever you have; the job tries them in this order and falls back to the next if one fails:
 

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:35:56.655Z",
+  "generatedAt": "2026-12-15T14:26:27.507Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -8,42 +8,15 @@
   },
   "items": [
     {
-      "repo": "TinyInfer",
-      "panel": "tinyinfer",
-      "url": "https://github.com/eashaanmano/TinyInfer",
-      "homepage": null,
-      "pushedAt": "2026-12-13T17:07:59Z",
-      "commits30": 6,
-      "lastCommit": {
-        "subject": "Add .tinf model format, CNN runner and GPT runner with KV cache",
-        "date": "2026-12-13T17:07:54Z"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "pct": 99
-        },
-        {
-          "name": "C",
-          "pct": 1
-        }
-      ],
-      "hash": "c036f0e96c1e6012",
-      "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes a .tinf model format, CNN and GPT runners with KV cache, and various operators like im2col, pooling, softmax, and attention. Work includes optimized GEMM implementations and runtime utilities.",
-      "recent": "In the last 30 days, the project added the .tinf model format, CNN and GPT runners, multiple operators, INT8 GEMM with VNNI paths, BLIS-style packed GEMM with micro-kernels, and runtime scaffolding utilities.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
       "repo": "ServeSim",
       "panel": "servesim",
       "url": "https://github.com/eashaanmano/ServeSim",
       "homepage": null,
-      "pushedAt": "2026-12-13T06:05:21Z",
-      "commits30": 18,
+      "pushedAt": "2026-12-15T12:54:37Z",
+      "commits30": 21,
       "lastCommit": {
-        "subject": "Simulator vs real-model validation",
-        "date": "2026-12-13T06:05:14Z"
+        "subject": "Simulate command for synthetic or real traces",
+        "date": "2026-12-15T12:53:26Z"
       },
       "languages": [
         {
@@ -51,10 +24,38 @@
           "pct": 100
         }
       ],
-      "hash": "3a7c93348086c2c9",
-      "summary": "A discrete-event simulator for LLM inference-server scheduling.",
-      "recent": "18 commits in the last 30 days; the latest: “Simulator vs real-model validation”.",
-      "by": "source"
+      "hash": "d6e81ba09d495f54",
+      "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling with multiple scheduling policies and a step-latency model calibrated on real models. It supports replaying synthetic and real request traces, paged KV cache with prefix sharing, and workload sweeps. Current work includes policy evaluation and validation against real-model measurements.",
+      "recent": "Recent commits added simulation commands for synthetic and real traces, Hugging Face executor integration, trace loaders, real-model validation, cost-model calibration, plotting helpers, and implemented scheduling policies including SJF and chunked prefill.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "repo": "TinyInfer",
+      "panel": "tinyinfer",
+      "url": "https://github.com/eashaanmano/TinyInfer",
+      "homepage": null,
+      "pushedAt": "2026-12-14T17:22:37Z",
+      "commits30": 7,
+      "lastCommit": {
+        "subject": "Add CMake build, run/eval/bench CLIs and kernel test suite",
+        "date": "2026-12-14T17:22:28Z"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "pct": 98
+        },
+        {
+          "name": "CMake",
+          "pct": 2
+        }
+      ],
+      "hash": "aee1e383d7cbdcf2",
+      "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes a .tinf model format, CNN and GPT runners with KV cache, and various operators like im2col, pooling, and attention. Work is ongoing on kernel optimizations and runtime utilities.",
+      "recent": "In the last 30 days, the project added CMake build system, command-line interfaces, kernel test suite, new operators, INT8 GEMM with VNNI paths, BLIS-style packed GEMM with micro-kernels, and runtime scaffolding.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
     },
     {
       "repo": "Mutiny",
@@ -147,7 +148,7 @@
       "url": "https://github.com/eashaanmano/HireFlo",
       "homepage": null,
       "pushedAt": "2026-11-26T17:57:45Z",
-      "commits30": 19,
+      "commits30": 18,
       "lastCommit": {
         "subject": "Job notification form page, cell review page and inbox entry",
         "date": "2026-11-25T16:53:29Z"
@@ -166,9 +167,9 @@
           "pct": 4
         }
       ],
-      "hash": "2246d1ee919b9e53",
-      "summary": "The project has built a platform that integrates with existing placement cell tools to manage campus placement drives, featuring constraint-based scheduling, live re-planning, explainable eligibility rules, and a grounded AI assistant. It supports multi-day drives, live updates via WebSockets, and includes a drive simulator. The platform is production-ready with security features and deployment options.",
-      "recent": "Recent commits added the job notification form with cell review and approval, improved alert wording for interviews running late, enhanced Google sign-in restricted to NITC accounts, and introduced a demo data refresh workflow.",
+      "hash": "d687db74a94a6e99",
+      "summary": "The project has built a constraint-based scheduling system with live re-planning, an explainable eligibility and policy engine, and a grounded AI assistant supporting Azure OpenAI and Groq. It supports multiple user roles with tailored dashboards and live updates via WebSockets. Current work includes job notification forms, cell review workflows, and alert improvements.",
+      "recent": "Recent commits added job notification form pages, cell review and approval features, improved alert wording, integrated Google sign-in restricted to NITC accounts, and enhanced demo data refresh workflows.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

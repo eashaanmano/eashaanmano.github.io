@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-14T14:36:10.511Z",
+  "generatedAt": "2026-12-15T14:26:35.080Z",
   "profileUrl": "https://codeyes.in/u/martymcfly",
-  "syncedAt": "2026-12-14T11:05:45.482+00:00",
-  "totalSolved": 342,
+  "syncedAt": "2026-12-15T09:25:51.116+00:00",
+  "totalSolved": 346,
   "contests": 10,
   "activeDays": 56,
   "currentStreak": 27,
   "maxStreak": 27,
   "difficulty": {
-    "easy": 175,
+    "easy": 178,
     "medium": 105,
-    "hard": 31
+    "hard": 32
   },
   "platforms": [
     {
@@ -18,11 +18,11 @@
       "name": "LeetCode",
       "handle": "complanboy",
       "url": "https://leetcode.com/u/complanboy/",
-      "solved": 210,
+      "solved": 213,
       "difficulty": {
-        "easy": 100,
+        "easy": 102,
         "medium": 85,
-        "hard": 25
+        "hard": 26
       },
       "rating": null,
       "history": [
@@ -45,9 +45,9 @@
       "name": "Codeforces",
       "handle": "jacobperalta",
       "url": "https://codeforces.com/profile/jacobperalta",
-      "solved": 100,
+      "solved": 101,
       "difficulty": {
-        "easy": 74,
+        "easy": 75,
         "medium": 19,
         "hard": 6
       },
@@ -223,6 +223,6 @@
     "2026-12-11": 2,
     "2026-12-12": 18,
     "2026-12-13": 5,
-    "2026-12-14": 1
+    "2026-12-14": 5
   }
 }

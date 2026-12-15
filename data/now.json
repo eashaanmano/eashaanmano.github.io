@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:36:02.234Z",
+  "generatedAt": "2026-12-15T14:26:33.135Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -14,6 +14,32 @@
     "note": "Note"
   },
   "items": [
+    {
+      "id": "gh:ServeSim:2026-12-14",
+      "date": "2026-12-15",
+      "tag": "building",
+      "source": "github",
+      "title": "ServeSim",
+      "url": "https://github.com/eashaanmano/ServeSim/commits",
+      "count": 3,
+      "hash": "76d0d59a281b1496",
+      "text": "I added simulation commands for synthetic and real traces, integrated an optional Hugging Face executor for LLM calibration, and included ShareGPT and Azure LLM trace loaders.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "id": "gh:TinyInfer:2026-12-14",
+      "date": "2026-12-14",
+      "tag": "building",
+      "source": "github",
+      "title": "TinyInfer",
+      "url": "https://github.com/eashaanmano/TinyInfer/commits",
+      "count": 1,
+      "hash": "8a09771d2b22a7f2",
+      "text": "I implemented CMake build support, command-line interfaces for running, evaluating, and benchmarking, and developed a kernel test suite for the CPU inference engine.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
     {
       "id": "gh:Mutiny:2026-12-07",
       "date": "2026-12-13",
@@ -232,19 +258,6 @@
       "count": 3,
       "hash": "f0e51bb5cf60be13",
       "text": "I added a README, end-to-end concurrency and load tests, CI workflow, React dashboard, and wired services with docker-compose.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:ledgerflow:2026-10-26",
-      "date": "2026-10-31",
-      "tag": "building",
-      "source": "github",
-      "title": "LedgerFlow",
-      "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 1,
-      "hash": "d654c300da41889a",
-      "text": "I added an upstream proxy, request-id tracing, and an SSE event hub to improve request handling and event streaming.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

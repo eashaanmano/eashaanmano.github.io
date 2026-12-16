@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:26:27.507Z",
+  "generatedAt": "2026-12-16T08:50:50.458Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -7,6 +7,41 @@
     "ml": "Applied ML and research"
   },
   "items": [
+    {
+      "repo": "TinyInfer",
+      "panel": "tinyinfer",
+      "url": "https://github.com/eashaanmano/TinyInfer",
+      "homepage": null,
+      "pushedAt": "2026-12-16T05:34:12Z",
+      "commits30": 9,
+      "lastCommit": {
+        "subject": "Add PyTorch CNN/TinyGPT training and export to .tinf + ONNX",
+        "date": "2026-12-16T05:34:06Z"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "pct": 73
+        },
+        {
+          "name": "Python",
+          "pct": 23
+        },
+        {
+          "name": "Shell",
+          "pct": 3
+        },
+        {
+          "name": "CMake",
+          "pct": 1
+        }
+      ],
+      "hash": "82f7cc2f9d117836",
+      "summary": "The project has built a C++20 CPU inference engine supporting PyTorch models with CNN and GPT runners, a custom .tinf model format, and various operators including INT8 GEMM with optimized micro-kernels. It includes benchmarking against ONNX Runtime and tools for training, exporting, and evaluation. The engine is currently a work in progress.",
+      "recent": "Recent commits added PyTorch training and export, ONNX writer and benchmarking, CMake build system, CLI tools, kernel tests, and multiple optimized GEMM implementations with OpenMP and SIMD support.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
     {
       "repo": "ServeSim",
       "panel": "servesim",
@@ -27,33 +62,6 @@
       "hash": "d6e81ba09d495f54",
       "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling with multiple scheduling policies and a step-latency model calibrated on real models. It supports replaying synthetic and real request traces, paged KV cache with prefix sharing, and workload sweeps. Current work includes policy evaluation and validation against real-model measurements.",
       "recent": "Recent commits added simulation commands for synthetic and real traces, Hugging Face executor integration, trace loaders, real-model validation, cost-model calibration, plotting helpers, and implemented scheduling policies including SJF and chunked prefill.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "repo": "TinyInfer",
-      "panel": "tinyinfer",
-      "url": "https://github.com/eashaanmano/TinyInfer",
-      "homepage": null,
-      "pushedAt": "2026-12-14T17:22:37Z",
-      "commits30": 7,
-      "lastCommit": {
-        "subject": "Add CMake build, run/eval/bench CLIs and kernel test suite",
-        "date": "2026-12-14T17:22:28Z"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "pct": 98
-        },
-        {
-          "name": "CMake",
-          "pct": 2
-        }
-      ],
-      "hash": "aee1e383d7cbdcf2",
-      "summary": "The project has built a C++20 CPU inference engine supporting SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes a .tinf model format, CNN and GPT runners with KV cache, and various operators like im2col, pooling, and attention. Work is ongoing on kernel optimizations and runtime utilities.",
-      "recent": "In the last 30 days, the project added CMake build system, command-line interfaces, kernel test suite, new operators, INT8 GEMM with VNNI paths, BLIS-style packed GEMM with micro-kernels, and runtime scaffolding.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

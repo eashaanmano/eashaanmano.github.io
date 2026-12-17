@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:47:47.296Z",
+  "generatedAt": "2026-12-17T22:30:09.482Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -15,28 +15,41 @@
   },
   "items": [
     {
-      "id": "gh:TinyInfer:2026-12-14",
-      "date": "2026-12-16",
-      "tag": "building",
-      "source": "github",
-      "title": "TinyInfer",
-      "url": "https://github.com/eashaanmano/TinyInfer/commits",
-      "count": 3,
-      "hash": "cd2315b2c99af829",
-      "text": "I added PyTorch CNN and TinyGPT training with export to .tinf and ONNX, implemented a NumPy reference and ONNX writer, and created build and test tools with benchmarks.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
       "id": "gh:ServeSim:2026-12-14",
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 3,
-      "hash": "76d0d59a281b1496",
-      "text": "I added simulation commands for synthetic and real traces, integrated an optional Hugging Face executor for LLM calibration, and included ShareGPT and Azure LLM trace loaders.",
+      "count": 4,
+      "hash": "bb23645f45406461",
+      "text": "I implemented dev/test seed splitting, tuning, load sweep, policy-workload heatmap, simulation commands, and added Hugging Face executor plus trace loaders for inference scheduling.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "id": "gh:TinyInfer:2026-12-14",
+      "date": "2026-12-17",
+      "tag": "building",
+      "source": "github",
+      "title": "TinyInfer",
+      "url": "https://github.com/eashaanmano/TinyInfer/commits",
+      "count": 4,
+      "hash": "43bad7477ec9a30e",
+      "text": "I added tiled SGEMM GPU kernels for HIP and CUDA, PyTorch training and export, NumPy reference, ONNX writer, benchmarking, and CMake build with test suites.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
+      "id": "gh:memshard:2026-12-14",
+      "date": "2026-12-17",
+      "tag": "building",
+      "source": "github",
+      "title": "memshard",
+      "url": "https://github.com/eashaanmano/memshard/commits",
+      "count": 1,
+      "hash": "107a8d89dc4fe4a2",
+      "text": "I scaffolded the project layout and set up pyproject and tooling for the codebase.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

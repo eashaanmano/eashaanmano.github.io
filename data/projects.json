@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:50:50.458Z",
+  "generatedAt": "2026-12-17T22:30:03.377Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -8,15 +8,38 @@
   },
   "items": [
     {
+      "repo": "ServeSim",
+      "panel": "servesim",
+      "url": "https://github.com/eashaanmano/ServeSim",
+      "homepage": null,
+      "pushedAt": "2026-12-17T15:15:02Z",
+      "commits30": 22,
+      "lastCommit": {
+        "subject": "Dev/test seed split, tuning, load sweep, policy x workload heatmap",
+        "date": "2026-12-17T15:14:41Z"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "pct": 100
+        }
+      ],
+      "hash": "a570eea3e717e542",
+      "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling, including multiple scheduling policies, a step-latency model calibrated and validated on real models, and a paged KV cache with prefix sharing and preemption. It supports replaying synthetic and real request traces and is conducting load and workload sweeps with policy-by-workload winner mapping. The project is currently a work in progress.",
+      "recent": "Recent commits added simulation commands for synthetic and real traces, Hugging Face executor integration, trace loaders for ShareGPT and Azure LLM inference, simulator validation against real models, cost-model calibration, plotting helpers, and enhancements to scheduling policies and cache management.",
+      "by": "model",
+      "via": "gpt-4.1-mini on Azure OpenAI"
+    },
+    {
       "repo": "TinyInfer",
       "panel": "tinyinfer",
       "url": "https://github.com/eashaanmano/TinyInfer",
       "homepage": null,
-      "pushedAt": "2026-12-16T05:34:12Z",
-      "commits30": 9,
+      "pushedAt": "2026-12-17T14:51:51Z",
+      "commits30": 10,
       "lastCommit": {
-        "subject": "Add PyTorch CNN/TinyGPT training and export to .tinf + ONNX",
-        "date": "2026-12-16T05:34:06Z"
+        "subject": "Add tiled SGEMM GPU kernel for HIP (AMD) and CUDA with CPU emulation test",
+        "date": "2026-12-17T14:51:46Z"
       },
       "languages": [
         {
@@ -36,32 +59,9 @@
           "pct": 1
         }
       ],
-      "hash": "82f7cc2f9d117836",
-      "summary": "The project has built a C++20 CPU inference engine supporting PyTorch models with CNN and GPT runners, a custom .tinf model format, and various operators including INT8 GEMM with optimized micro-kernels. It includes benchmarking against ONNX Runtime and tools for training, exporting, and evaluation. The engine is currently a work in progress.",
-      "recent": "Recent commits added PyTorch training and export, ONNX writer and benchmarking, CMake build system, CLI tools, kernel tests, and multiple optimized GEMM implementations with OpenMP and SIMD support.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "repo": "ServeSim",
-      "panel": "servesim",
-      "url": "https://github.com/eashaanmano/ServeSim",
-      "homepage": null,
-      "pushedAt": "2026-12-15T12:54:37Z",
-      "commits30": 21,
-      "lastCommit": {
-        "subject": "Simulate command for synthetic or real traces",
-        "date": "2026-12-15T12:53:26Z"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "pct": 100
-        }
-      ],
-      "hash": "d6e81ba09d495f54",
-      "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling with multiple scheduling policies and a step-latency model calibrated on real models. It supports replaying synthetic and real request traces, paged KV cache with prefix sharing, and workload sweeps. Current work includes policy evaluation and validation against real-model measurements.",
-      "recent": "Recent commits added simulation commands for synthetic and real traces, Hugging Face executor integration, trace loaders, real-model validation, cost-model calibration, plotting helpers, and implemented scheduling policies including SJF and chunked prefill.",
+      "hash": "40567774e7303f11",
+      "summary": "The project has developed a C++20 CPU inference engine supporting PyTorch models with SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes a .tinf model format, CNN and GPT runners with KV cache, and various operators. The engine features BLIS-style packed GEMM with AVX-512/AVX2/NEON micro-kernels and OpenMP, along with benchmarking tools and a test suite.",
+      "recent": "Recent commits added tiled SGEMM GPU kernels for HIP and CUDA, PyTorch training and export to .tinf, NumPy reference and ONNX tools, CMake build and CLI tools, and multiple operator and kernel enhancements.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -156,7 +156,7 @@
       "url": "https://github.com/eashaanmano/HireFlo",
       "homepage": null,
       "pushedAt": "2026-11-26T17:57:45Z",
-      "commits30": 18,
+      "commits30": 17,
       "lastCommit": {
         "subject": "Job notification form page, cell review page and inbox entry",
         "date": "2026-11-25T16:53:29Z"
@@ -175,9 +175,9 @@
           "pct": 4
         }
       ],
-      "hash": "d687db74a94a6e99",
-      "summary": "The project has built a constraint-based scheduling system with live re-planning, an explainable eligibility and policy engine, and a grounded AI assistant supporting Azure OpenAI and Groq. It supports multiple user roles with tailored dashboards and live updates via WebSockets. Current work includes job notification forms, cell review workflows, and alert improvements.",
-      "recent": "Recent commits added job notification form pages, cell review and approval features, improved alert wording, integrated Google sign-in restricted to NITC accounts, and enhanced demo data refresh workflows.",
+      "hash": "abc5273c2234d9e0",
+      "summary": "The project has built a constraint-based scheduling system with live re-planning, an explainable eligibility and policy engine, and a grounded AI assistant. It supports multi-day drives, live updates via WebSockets, and integrates with existing placement tools. Current work includes job notification forms, cell review workflows, and alert improvements for interviews.",
+      "recent": "The last 30 days added job notification form pages, cell review and approval features, improved interview alert wording, Google sign-in with NITC-only restrictions, and a demo data refresh workflow.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

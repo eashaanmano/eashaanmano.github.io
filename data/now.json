@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:30:09.482Z",
+  "generatedAt": "2026-12-18T22:26:49.137Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -16,14 +16,14 @@
   "items": [
     {
       "id": "gh:ServeSim:2026-12-14",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 4,
-      "hash": "bb23645f45406461",
-      "text": "I implemented dev/test seed splitting, tuning, load sweep, policy-workload heatmap, simulation commands, and added Hugging Face executor plus trace loaders for inference scheduling.",
+      "count": 7,
+      "hash": "3158636f5471eeaf",
+      "text": "I developed a full experiment suite with CPU and GPU calibrations, added various sweeps and ablation studies, improved admission policies, and integrated real trace simulation and Hugging Face executor.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -268,9 +268,9 @@
       "source": "github",
       "title": "LedgerFlow",
       "url": "https://github.com/eashaanmano/ledgerflow/commits",
-      "count": 2,
-      "hash": "1cad5414dc5ae4df",
-      "text": "I added a README detailing architecture, design decisions, and benchmark results, plus end-to-end concurrency, chaos, and load tests with a CI workflow this week.",
+      "count": 1,
+      "hash": "e7838dc74cf64306",
+      "text": "I added a README detailing the architecture, design decisions, and benchmark results for the project.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

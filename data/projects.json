@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:30:03.377Z",
+  "generatedAt": "2026-12-18T22:26:43.438Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,11 +12,11 @@
       "panel": "servesim",
       "url": "https://github.com/eashaanmano/ServeSim",
       "homepage": null,
-      "pushedAt": "2026-12-17T15:15:02Z",
-      "commits30": 22,
+      "pushedAt": "2026-12-18T14:49:47Z",
+      "commits30": 25,
       "lastCommit": {
-        "subject": "Dev/test seed split, tuning, load sweep, policy x workload heatmap",
-        "date": "2026-12-17T15:14:41Z"
+        "subject": "Full experiment suite (CPU-calibrated + GPU what-if)",
+        "date": "2026-12-18T14:49:42Z"
       },
       "languages": [
         {
@@ -24,9 +24,9 @@
           "pct": 100
         }
       ],
-      "hash": "a570eea3e717e542",
-      "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling, including multiple scheduling policies, a step-latency model calibrated and validated on real models, and a paged KV cache with prefix sharing and preemption. It supports replaying synthetic and real request traces and is conducting load and workload sweeps with policy-by-workload winner mapping. The project is currently a work in progress.",
-      "recent": "Recent commits added simulation commands for synthetic and real traces, Hugging Face executor integration, trace loaders for ShareGPT and Azure LLM inference, simulator validation against real models, cost-model calibration, plotting helpers, and enhancements to scheduling policies and cache management.",
+      "hash": "cb91c95a305bd5eb",
+      "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling, including multiple scheduling policies, a step-latency model calibrated on real hardware, and a paged KV cache with prefix sharing and preemption. It supports replaying synthetic and real request traces and performs load and workload sweeps to evaluate policy performance. The project is currently a work in progress.",
+      "recent": "The last 30 days of commits added a full experiment suite, various workload and policy sweeps, real-model calibration and validation, new scheduling policies, and enhancements to the KV cache and simulation commands.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },
@@ -121,7 +121,7 @@
       "url": "https://github.com/eashaanmano/orderbook",
       "homepage": null,
       "pushedAt": "2026-11-26T18:56:35Z",
-      "commits30": 6,
+      "commits30": 5,
       "lastCommit": {
         "subject": "Write README: architecture, design choices, results, caveats",
         "date": "2026-11-26T18:56:27Z"
@@ -144,9 +144,9 @@
           "pct": 1
         }
       ],
-      "hash": "16b74274fa8f0d3b",
-      "summary": "The project implements a low-latency limit order book and matching engine in C++20 with price-time priority and multiple order types. It includes a zero-allocation hot path, differential fuzzing for correctness, and a synthetic market data replay system. An Avellaneda–Stoikov market-making strategy with backtesting is integrated, and a threaded pipeline supports replay and publishing.",
-      "recent": "Recent commits added the README with architecture and results, the Avellaneda-Stoikov market maker and backtester, Binance depth and trade recorder, a threaded pipeline, replay tooling, and a Google Benchmark suite.",
+      "hash": "9fcef3be62af6f2d",
+      "summary": "The project implements a low-latency limit order book and matching engine in C++20 with price-time priority and multiple order types. It features a zero-allocation hot path, differential fuzzing for correctness, and replays real Binance market data through a lock-free threaded pipeline. An Avellaneda–Stoikov market maker strategy with backtesting is included.",
+      "recent": "Recent commits added the Avellaneda-Stoikov market maker and backtester, Binance depth and trade recorder, a threaded pipeline, and replay tooling including synthetic data generation, conversion, and single-thread replay.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

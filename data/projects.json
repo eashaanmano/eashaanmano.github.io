@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:59:44.239Z",
+  "generatedAt": "2026-12-19T21:41:12.528Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -8,59 +8,10 @@
   },
   "items": [
     {
-      "repo": "TinyInfer",
-      "panel": "tinyinfer",
-      "url": "https://github.com/eashaanmano/TinyInfer",
-      "hash": "35edfd1236a8b2a7",
-      "by": "source"
-    },
-    {
-      "repo": "ServeSim",
-      "panel": "servesim",
-      "url": "https://github.com/eashaanmano/ServeSim",
-      "hash": "9ab20172d33d2255",
-      "by": "source"
-    },
-    {
-      "repo": "Mutiny",
-      "panel": "mutiny",
-      "url": "https://github.com/eashaanmano/Mutiny",
-      "hash": "a48499a457ded7ce",
-      "by": "source"
-    },
-    {
-      "repo": "proctor",
-      "panel": "proctor",
-      "url": "https://github.com/eashaanmano/proctor",
-      "hash": "efc15bde0f6d6527",
-      "by": "source"
-    },
-    {
-      "repo": "orderbook",
-      "panel": "orderbook",
-      "url": "https://github.com/eashaanmano/orderbook",
-      "hash": "ffc82782c9b6e8d5",
-      "by": "source"
-    },
-    {
       "repo": "HireFlo",
       "panel": "hireflo",
       "url": "https://github.com/eashaanmano/HireFlo",
       "hash": "68ba0b6604d0d9fc",
-      "by": "source"
-    },
-    {
-      "repo": "ledgerflow",
-      "panel": "ledgerflow",
-      "url": "https://github.com/eashaanmano/ledgerflow",
-      "hash": "a6ad0fb1cdd58271",
-      "by": "source"
-    },
-    {
-      "repo": "raftkv",
-      "panel": "raftkv",
-      "url": "https://github.com/eashaanmano/raftkv",
-      "hash": "2004bdbff892ab2a",
       "by": "source"
     }
   ]

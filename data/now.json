@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:26:49.137Z",
+  "generatedAt": "2026-12-19T05:44:33.176Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -16,14 +16,14 @@
   "items": [
     {
       "id": "gh:ServeSim:2026-12-14",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "tag": "building",
       "source": "github",
       "title": "ServeSim",
       "url": "https://github.com/eashaanmano/ServeSim/commits",
-      "count": 7,
-      "hash": "3158636f5471eeaf",
-      "text": "I developed a full experiment suite with CPU and GPU calibrations, added various sweeps and ablation studies, improved admission policies, and integrated real trace simulation and Hugging Face executor.",
+      "count": 10,
+      "hash": "39ef6390b565872e",
+      "text": "I added results reporting, a detailed README, a report script, a full experiment suite, various simulation features, and support for real LLM calibration and trace loaders.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

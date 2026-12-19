@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T22:26:43.438Z",
+  "generatedAt": "2026-12-19T05:44:27.723Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -12,11 +12,11 @@
       "panel": "servesim",
       "url": "https://github.com/eashaanmano/ServeSim",
       "homepage": null,
-      "pushedAt": "2026-12-18T14:49:47Z",
-      "commits30": 25,
+      "pushedAt": "2026-12-19T04:01:03Z",
+      "commits30": 28,
       "lastCommit": {
-        "subject": "Full experiment suite (CPU-calibrated + GPU what-if)",
-        "date": "2026-12-18T14:49:42Z"
+        "subject": "Results reporting",
+        "date": "2026-12-19T04:00:33Z"
       },
       "languages": [
         {
@@ -24,9 +24,9 @@
           "pct": 100
         }
       ],
-      "hash": "cb91c95a305bd5eb",
-      "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling, including multiple scheduling policies, a step-latency model calibrated on real hardware, and a paged KV cache with prefix sharing and preemption. It supports replaying synthetic and real request traces and performs load and workload sweeps to evaluate policy performance. The project is currently a work in progress.",
-      "recent": "The last 30 days of commits added a full experiment suite, various workload and policy sweeps, real-model calibration and validation, new scheduling policies, and enhancements to the KV cache and simulation commands.",
+      "hash": "a1f6536cc2e561cf",
+      "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling that replays request traces through various schedulers and a paged KV-cache manager, using a latency model calibrated on real transformers. It includes modules for workload generation, cost modeling, real-model validation, and visualization. Current work includes full experiment suites, results reporting, and improvements to chunked prefill admission and policy tuning.",
+      "recent": "Recent commits added results reporting, a full experiment suite including CPU-calibrated and GPU what-if scenarios, improved chunked prefill admission, and expanded README with architecture, methodology, results, and limitations.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

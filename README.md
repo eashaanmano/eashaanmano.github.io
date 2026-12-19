@@ -5,18 +5,25 @@ My personal site — **[eashaan.runs-on.dev](https://eashaan.runs-on.dev)**
 A single hand-written HTML file: no framework, no build step, no trackers, fonts served from this repo. It's laid out like an opening title sequence, and everything interactive runs in your browser:
 
 - **Portfolio map** — click or tap a pin to open a section, drag it to pull the threads, or select the eye for a random section. Keyboard users can Tab to a pin and press Enter. **Back to map** returns to the same pin.
-- **Projects explorer** — fourteen projects on a rail, sorted into four categories; each opens with its spec sheet, a shortcut to its demo where available and a summary column kept current from the repo
+- **Projects explorer** — fourteen projects across four categories. Each has an interactive demo, a short walkthrough and a feature list.
 - **RaftKV** — a live 5-node Raft cluster; crash the leader and watch a new one get elected
 - **LedgerFlow** — a double-entry ledger that refuses to double-charge, with webhook retries and a dead-letter queue
+- **HireFlo** — mark a student absent or let an interview overrun, then replan the schedule
+- **PulseGate** — take a server offline and send a burst of requests through the gateway
 - **OrderBook** — a price-time priority matching engine you can sweep with market orders
+- **TinyInfer** — draw a digit and compare the scores and memory use with FP32 and INT8 weights
+- **ServeSim** — change a prompt's length and compare three scheduling policies
 - **Proctor** — scan a tool's output before an AI agent reads it: secrets masked, injected instructions withheld, every scan hash-chained
+- **HybridSearch** — balance keyword matching and topic similarity on a small set of passages
+- **Mutiny** — find the test case that exposes a bug in a delivery fee calculation
 - **SafeMind, scene description, MRI/CT/PET fusion, load forecasting** — the ML work, each with its own interactive figure
+- **Recognition** — select an award to open the work behind it, or expand the certification list
 - **Contact card** — click my name at the top
 - **Ctrl/⌘ + K** to jump anywhere, and a terminal for the toolkit (try `help`, `grep kafka` or `view ai`)
 
 **Recruiter briefs.** Choosing *SDE* or *AI, ML & data* at the top turns the first screen into a one-page brief (experience, selected projects, skills, contests, recognition and contacts), and printing it gives one A4 page. Direct links: [SDE brief](https://eashaan.runs-on.dev/#swe) · [AI/ML brief](https://eashaan.runs-on.dev/#ai)
 
-Project numbers come from each repo's README, with the hardware they were measured on.
+The demos run in the browser. They use small examples and simulations so you can try the ideas without connecting to the project backends.
 
 ## Keeping it current
 
@@ -25,15 +32,15 @@ A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) run
 | File | What it holds | Where it comes from |
 |---|---|---|
 | `data/now.json` | Update archive | Issues I open here, `content/now.md`, and my own pushes and releases |
-| `data/projects.json` | The summary column of each project, and any new project | READMEs and recent commits; repos with the `portfolio` topic are added as new projects |
+| `data/projects.json` | Optional feature updates and new project entries | READMEs and recent commits from known repos and those with the `portfolio` topic |
 | `data/certs.json` | Certifications added after launch | Issues I open with the *Add a certification* form |
 | `data/cp.json` | The competitive-programming figures | My public [codeyes.in](https://codeyes.in/u/martymcfly) profile |
 
 **Adding a certification.** Open [New issue → Add a certification](https://github.com/eashaanmano/eashaanmano.github.io/issues/new?template=cert.yml) and fill in the name, issuer and year. Paste the credential link if there is one (Coursera: *Share certificate* gives a `coursera.org/verify/…` link), or drag the certificate PDF or image from your computer into the file box, and GitHub uploads it. Anything dragged into an issue here is public. A few minutes after submitting, the certificate appears in the Certifications list, linked to the credential or the file. A plain issue titled `#cert Name – Issuer – 2026` works too. Close it as *not planned*, or label it `hide`, to take it down.
 
-**Adding a project.** Give the repo the `portfolio` topic. It shows up in the explorer on the next run, filed under the category the model picks; pin one with a topic such as `portfolio-systems`, `portfolio-perf`, `portfolio-llm` or `portfolio-ml`. Projects written by hand on the page stay as written; the sync only fills in their summary column. Those are listed under `known` in [`scripts/sync/config.mjs`](scripts/sync/config.mjs).
+**Adding a project.** Give the repo the `portfolio` topic. It shows up in the explorer on the next run. Pin a category with `portfolio-systems`, `portfolio-perf`, `portfolio-llm` or `portfolio-ml`. Demos are written by hand in `index.html`. For projects listed under `known` in [`scripts/sync/config.mjs`](scripts/sync/config.mjs), the sync preserves the page copy and can append one feature from a recent change.
 
-**The model.** A model tidies each update into one line and summarises READMEs and commits. Any number it writes must appear in the source text, or its output is dropped. Without one, the job still runs and uses the text as written. Add repository secrets for whichever you have; the job tries them in this order and falls back to the next if one fails:
+**The model.** The model drafts a short description, a walkthrough and a feature list for each new project. Each feature needs a matching source excerpt that includes any numbers in the claim. Without a model, the job uses the repo description or README. Configure one or more providers using repository secrets. The job tries them in the order below.
 
 | Provider | Secrets | Cost |
 |---|---|---|
@@ -41,6 +48,6 @@ A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) run
 | Groq | `GROQ_API_KEY` (optional `GROQ_MODEL` variable, default `llama-3.3-70b-versatile`) | Free tier |
 | Claude | `ANTHROPIC_API_KEY` (optional `SYNC_MODEL` variable, default `claude-opus-5-5`) | Billed per token |
 
-A `SYNC_PROVIDER` variable (`azure`, `groq` or `anthropic`) moves one to the front. The page names the model that wrote each summary. Run it by hand from the Actions tab, or locally with `GITHUB_TOKEN=$(gh auth token) node scripts/sync/sync.mjs` after `npm ci --prefix scripts/sync`.
+A `SYNC_PROVIDER` variable (`azure`, `groq` or `anthropic`) moves one to the front. Run the sync by hand from the Actions tab, or locally with `GITHUB_TOKEN=$(gh auth token) node scripts/sync/sync.mjs` after `npm ci --prefix scripts/sync`.
 
 Hosted on GitHub Pages · domain via [runs-on.dev](https://runs-on.dev)

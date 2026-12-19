@@ -8,7 +8,7 @@ export const CONFIG = {
   portfolioTopic: 'portfolio',
 
   // Projects already written by hand on the page: panel id on the page -> repo name.
-  // The sync only adds the summary column for these; their cards stay as written.
+  // The sync can append one feature to the list while preserving the hand-written copy.
   known: {
     raftkv: 'raftkv',
     ledgerflow: 'ledgerflow',

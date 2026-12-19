@@ -17,9 +17,9 @@ THESIS: The page plays like a mid-century opening title sequence: one flat colou
 
 OWN-WORLD: Burnt-orange field (#D85A26), ink (#141210), bone stock (#EFE6D2), with olive (#5E5A3E), midnight (#2E4A5C) and ochre (#C27A1F) as act fields. Flat fields, square edges, no shadows, a faint silk-screen grain. League Gothic skinny caps set slightly off baseline for titles, Libre Franklin for reading, JetBrains Mono only for data. Buttons are ink-outlined boxes; primary is an ink slab with bone caps.
 
-STORY: In one screen the visitor reads who he is and what he is doing this week, and can open the resume or his contact card. A band of four focus areas comes first. Then scrolling cuts through acts: Work (employment only), Projects (an explorer: a rail of fourteen projects in four categories, one title card open at a time with its measured spec sheet, its live demo and a summary column synced from the repo), Research, Toolkit as credits, Off the keyboard, End credits for awards and education, and a closing contact card. They leave believing the numbers, and they email him.
+The opening poster pairs the introduction and contact card with a map of Experience, Projects, Research, Toolkit, Beyond code, Recognition and Contact. The resume, copy-email action and role-specific briefs sit under the introduction. The graph moves below the copy on phones. The four focus areas follow the poster.
 
-FIRST VIEWPORT: Full-bleed orange field. Left two-thirds: EASHAAN / MANOHAR in giant bone skinny caps, the second line indented and tilted, the whole name a button that opens the contact card (a bone "Contact card" tag cut beside it); under it the role line (Full-stack platform and product engineer / AI + systems architect) in ink caps, one ink line of thesis, the role switch (Everything / SDE roles / AI, ML and data roles) and two actions, Resume (ink slab) and Copy email (outline). Choosing a role folds this into a masthead over The Brief, a bone newspaper front page for that role that fits one screen (user request, Dec 2026). Right third: Now showing, a bone card with a snipped corner listing the four newest entries of the synced feed (tag, date, line), the jittery line under the newest tag. The Raft cluster moved into the RaftKV project as an orange field sheet (user request, Dec 2026). Slim header on the field: name, section links, Jump to (Ctrl K), theme.
+Each project with a working demo includes a shortcut to it. The SDE and AI, ML & data briefs replace the poster with a printable page, and Full portfolio returns to the poster.
 
 FORM: Challenger world "Title Sequence" (catalog posters-covers-sleeves-saul-bass-title), chosen by the user over the assigned Market Monitor and the Datasheet pick; seed:67c5ae9b1ae1c4be. Signature interaction: a jittery hand-drawn line marks whatever is live (leader node, active section link, chosen role). Motion grammar: staccato paper-cut jumps (stepped timing), one orchestrated title entrance on load, nothing animated under reduced motion.
 
@@ -27,7 +27,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
 ## Memorable moment
 
-The Adi talam player as eight cut-paper hands: each beat swaps the silhouette (clap, finger counts, wave) as the tala plays.
+The eye follows the selected pin. Pulling a pin moves its connecting threads. Each pin opens a section and the header takes the visitor back to that pin.
 
 ## Unresolved
 

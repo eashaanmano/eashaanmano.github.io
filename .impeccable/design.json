@@ -323,7 +323,7 @@
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Demo heads, the Now Showing head, focus areas, community, facets, in-the-works entries, rail entries and prev/next steps."
+        "purpose": "Demo heads, focus areas, community, facets, in-the-works entries, rail entries and prev/next steps."
       },
       "role": {
         "displayName": "Role",
@@ -358,7 +358,7 @@
       {
         "name": "grain",
         "value": "SVG feTurbulence fractalNoise, baseFrequency .85, 2 octaves, 220px tile, opacity .24",
-        "purpose": "Silk-screen grain over every colour field (hero, header over the hero, act openers, tala band, contact, the contact card top, the Raft demo sheet)."
+        "purpose": "Silk-screen grain over every colour field (hero, header over the hero, act openers, contact, the contact card top, the Raft demo sheet)."
       },
       {
         "name": "scrim",
@@ -386,7 +386,7 @@
       {
         "name": "card-in",
         "value": ".36s steps(3,end), .28s delay",
-        "purpose": "The Now Showing card drops in from -18px, -2.5deg with the hero entrance."
+        "purpose": "The section map drops in from -18px, -2.5deg with the hero entrance."
       },
       {
         "name": "card-drop",
@@ -453,7 +453,7 @@
       {
         "name": "snipped-corner",
         "value": "clip-path: polygon(0 0, calc(100% - 24px) 0, 100% 24px, 100% 100%, 0 100%)",
-        "purpose": "The Now Showing card: a 45deg scissor snip at the top right, never a radius."
+        "purpose": "The brief uses a scissor snip at the top right, never a radius."
       },
       {
         "name": "square-marks",
@@ -499,7 +499,7 @@
       "name": "Header Nav",
       "kind": "nav",
       "description": "Sticky 64px bar with a 2px ink rule; the active link carries the jittery line.",
-      "html": "<nav class=\"ds-top\"><a class=\"ds-mark\" href=\"#\">Eashaan Manohar</a><div class=\"ds-nav\"><a href=\"#\">Work</a><a href=\"#\">Projects<svg class=\"ds-jl ds-jl-nav\" viewBox=\"0 0 100 8\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 4.6 L8 3.1 L16 5.2 L24 3.8 L32 4.9 L40 2.9 L48 4.4 L56 5.6 L64 3.3 L72 4.7 L80 3.6 L88 5.1 L96 4.0\"/></svg></a><a href=\"#\">Research</a></div></nav>",
+      "html": "<nav class=\"ds-top\"><a class=\"ds-mark\" href=\"#\">Eashaan Manohar</a><div class=\"ds-nav\"><a href=\"#\">Experience</a><a href=\"#\">Projects<svg class=\"ds-jl ds-jl-nav\" viewBox=\"0 0 100 8\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 4.6 L8 3.1 L16 5.2 L24 3.8 L32 4.9 L40 2.9 L48 4.4 L56 5.6 L64 3.3 L72 4.7 L80 3.6 L88 5.1 L96 4.0\"/></svg></a><a href=\"#\">Research</a></div></nav>",
       "css": ".ds-top{display:flex;align-items:center;gap:22px;height:64px;padding:0 20px;background:var(--ground,#EFE6D2);color:var(--fg,#141210);border-bottom:2px solid var(--fg,#141210)}.ds-mark{font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.65rem;letter-spacing:.03em;line-height:1;text-decoration:none;color:inherit}.ds-nav{display:flex;gap:2px;margin-left:auto}.ds-nav a{position:relative;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-size:1.12rem;letter-spacing:.07em;text-decoration:none;padding:10px 9px 7px;line-height:1;color:inherit}.ds-nav a:hover{text-decoration:underline}.ds-nav a:focus-visible{outline:3px solid #D85A26;outline-offset:3px}.ds-jl{position:absolute;left:4px;bottom:-9px;height:8px;width:calc(100% - 8px);overflow:visible;pointer-events:none}.ds-jl path{fill:none;stroke:#D85A26;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}.ds-jl-nav{bottom:-3px}"
     },
     {
@@ -509,14 +509,6 @@
       "description": "The cut-letter name is the button that opens the contact card; a bone name tag is pasted beside it and the role line sits beneath.",
       "html": "<div class=\"ds-hero\"><button class=\"ds-name\"><span>Eashaan</span><span class=\"ds-l2\"><span>Manohar</span><span class=\"ds-tag\">Contact card<svg viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M2 10 10 2M4 2h6v6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/></svg></span></span></button><p class=\"ds-role\"><span>Full-stack platform and product engineer</span><span class=\"ds-sep\">/</span><span>AI + systems architect</span></p></div>",
       "css": ".ds-hero{background:#D85A26;color:#141210;padding:24px}.ds-name{display:block;border:0;background:none;padding:0;cursor:pointer;text-align:left;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;color:#EFE6D2;font-size:5.4rem;line-height:.84;letter-spacing:.008em}.ds-name>span{display:block}.ds-l2{display:flex!important;flex-wrap:wrap;align-items:flex-start;gap:.06em .16em;margin-left:.42em;transform:rotate(-1.4deg);transform-origin:left center}.ds-tag{display:inline-flex;align-items:center;gap:7px;margin-top:.3em;font-size:1.06rem;line-height:1;letter-spacing:.09em;background:#EFE6D2;color:#141210;padding:.48em .62em .36em;transform:rotate(4deg);white-space:nowrap;transition:background-color .12s steps(2,end),color .12s steps(2,end)}.ds-tag svg{width:11px;height:11px}.ds-name:hover .ds-tag,.ds-name:focus-visible .ds-tag{background:#141210;color:#EFE6D2}.ds-name:focus-visible{outline:3px solid #141210;outline-offset:8px}.ds-role{margin:18px 0 0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;font-size:1.9rem;letter-spacing:.06em;line-height:1.08}.ds-role>span:not(.ds-sep){white-space:nowrap}.ds-sep{color:#EFE6D2;margin:0 .42em}"
-    },
-    {
-      "name": "Now Showing Card",
-      "kind": "card",
-      "refersTo": "now-card",
-      "description": "A bone card with a snipped corner pasted on the hero field; the newest tag carries the jittery line.",
-      "html": "<div class=\"ds-field\"><aside class=\"ds-now\"><div class=\"ds-now-head\"><h2>Now showing</h2><span>Updated 30 Nov</span></div><ol><li><p class=\"ds-meta\"><span class=\"ds-nt\">Building<svg class=\"ds-jl\" viewBox=\"0 0 100 8\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path d=\"M0 4.6 L8 3.1 L16 5.2 L24 3.8 L32 4.9 L40 2.9 L48 4.4 L56 5.6 L64 3.3 L72 4.7 L80 3.6 L88 5.1 L96 4.0\"/></svg></span><time>30 Nov</time></p><p class=\"ds-nx\"><a href=\"#\">TinyInfer</a> Add INT8 GEMM with per-channel weights.</p></li><li><p class=\"ds-meta\"><span class=\"ds-nt\">Building</span><time>28 Nov</time></p><p class=\"ds-nx\"><a href=\"#\">Proctor</a> Add the response scanner.</p></li></ol></aside></div>",
-      "css": ".ds-field{background:#D85A26;padding:24px}.ds-now{background:#EFE6D2;color:#141210;padding:22px 22px 16px;max-width:380px;clip-path:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,0 100%);font-family:\"Libre Franklin\",system-ui,sans-serif}.ds-now-head{display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;border-bottom:2px solid #141210;padding:0 18px 10px 0}.ds-now-head h2{margin:0;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;font-size:2.4rem;line-height:.9;letter-spacing:.03em}.ds-now-head span{font-size:.82rem;font-weight:600;color:#544C42}.ds-now ol{list-style:none;margin:0;padding:0}.ds-now li{padding:11px 0 10px;border-bottom:1px solid rgba(20,18,16,.2)}.ds-meta{display:flex;align-items:baseline;gap:10px;margin:0 0 4px}.ds-nt{position:relative;font-family:\"League Gothic\",\"Arial Narrow\",sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.09em;font-size:1.06rem;line-height:1;color:#A63A12}.ds-meta time{font-family:\"JetBrains Mono\",ui-monospace,monospace;font-size:.72rem;color:#544C42}.ds-nx{margin:0;font-size:.95rem;line-height:1.45}.ds-nx a{font-weight:700;color:inherit;text-decoration-color:#D85A26;margin-right:.3em}.ds-nx a:hover{color:#A63A12}.ds-jl{position:absolute;left:0;bottom:-7px;height:8px;width:100%;overflow:visible;pointer-events:none}.ds-jl path{fill:none;stroke:#D85A26;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}"
     },
     {
       "name": "Contact Card",
@@ -581,7 +573,7 @@
   ],
   "narrative": {
     "northStar": "Title Sequence",
-    "overview": "The page plays like a mid-century opening title sequence. Each act opens on one flat colour field, carries one idea, and cuts to the next; the cut-paper shapes on those fields are not decoration but the live demos themselves (the Raft cluster is five ink discs on an orange sheet inside its project, the tala is eight paper hands). Between the acts, reading happens on bone stock under ink rules, set like screen credits: right-aligned role, left-aligned names, a centred end-credits roll.\n\nDensity is cinematic at the openers and documentary inside them. Titles are enormous skinny caps set slightly off their baseline, as if each letter were cut and pasted; reading text is a sober grotesque at a comfortable measure; numbers that prove something are set in the title face, large and tabular, on measured spec sheets. Everything is square-edged and flat. Depth comes from colour fields, ink rules and a faint silk-screen grain, never from shadow. Motion is staccato: stepped timing, one authored entrance, nothing animated under reduced motion.\n\nThe world refuses the developer-portfolio default: rounded cards, pill chips and a dark neon hero.",
+    "overview": "The page plays like a mid-century opening title sequence. Each act opens on a flat colour field. The seven cutouts in the opening map lead to the main sections. The Raft cluster uses five ink discs on an orange sheet inside its project. Between the acts, reading happens on bone stock under ink rules, set like screen credits: right-aligned role, left-aligned names, a centred end-credits roll.\n\nDensity is cinematic at the openers and documentary inside them. Titles are enormous skinny caps set slightly off their baseline, as if each letter were cut and pasted; reading text is a sober grotesque at a comfortable measure; numbers that prove something are set in the title face, large and tabular, on measured spec sheets. Everything is square-edged and flat. Depth comes from colour fields, ink rules and a faint silk-screen grain, never from shadow. Motion is staccato: stepped timing, one authored entrance, nothing animated under reduced motion.\n\nThe world refuses the developer-portfolio default: rounded cards, pill chips and a dark neon hero.",
     "keyCharacteristics": [
       "One flat colour field per act (orange, ochre, midnight, olive), with a cut-paper silhouette bleeding off the edge.",
       "League Gothic skinny caps for every title, label and button; Libre Franklin for reading; JetBrains Mono for data only; one handwritten signature on the contact card.",
@@ -659,7 +651,7 @@
       "**Don't** use JetBrains Mono for anything that is not data.",
       "**Don't** use the signature face anywhere but the contact card's signature.",
       "**Don't** gradient or split a field, or put two silhouettes on one act.",
-      "**Don't** add a second authored entrance; the hero name letters and the Now Showing card cut in once (steps(3), 34ms per letter, the card after 0.28s), and nothing animates under reduced motion.",
+      "**Don't** add a second authored entrance; the hero name letters and the map cut in once (steps(3), 34ms per letter, the card after 0.28s), and nothing animates under reduced motion.",
       "**Don't** set Orange #D85A26 as text on bone; use Ledger Rust #A63A12 for text-weight accents."
     ]
   }

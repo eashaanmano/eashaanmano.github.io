@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:57:22.430Z",
+  "generatedAt": "2026-12-19T14:59:44.239Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -11,60 +11,56 @@
       "repo": "TinyInfer",
       "panel": "tinyinfer",
       "url": "https://github.com/eashaanmano/TinyInfer",
-      "hash": "8ae3370d9dbffae1",
-      "by": "model",
-      "detail": "Implements a GPU tiled SGEMM kernel compatible with both HIP (AMD) and CUDA, verified through CPU emulation tests to ensure correctness."
+      "hash": "35edfd1236a8b2a7",
+      "by": "source"
     },
     {
       "repo": "ServeSim",
       "panel": "servesim",
       "url": "https://github.com/eashaanmano/ServeSim",
-      "hash": "888ff43b882f1fb2",
-      "by": "model"
+      "hash": "9ab20172d33d2255",
+      "by": "source"
     },
     {
       "repo": "Mutiny",
       "panel": "mutiny",
       "url": "https://github.com/eashaanmano/Mutiny",
-      "hash": "d34a9bc5313ed8b2",
-      "by": "model",
-      "detail": "Adds a data model layer using pydantic to manage settings and load target code for testing."
+      "hash": "a48499a457ded7ce",
+      "by": "source"
     },
     {
       "repo": "proctor",
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
-      "hash": "d822d0905aed14ea",
-      "by": "model",
-      "detail": "The dashboard now shows the reason why a held call ended when no one made a decision, providing clearer feedback on call outcomes."
+      "hash": "efc15bde0f6d6527",
+      "by": "source"
     },
     {
       "repo": "orderbook",
       "panel": "orderbook",
       "url": "https://github.com/eashaanmano/orderbook",
-      "hash": "099397ed8ece4da1",
-      "by": "model",
-      "detail": "Adds a threaded pipeline that connects the gateway, engine, and publisher components to process commands concurrently, improving throughput on multi-core systems."
+      "hash": "ffc82782c9b6e8d5",
+      "by": "source"
     },
     {
       "repo": "HireFlo",
       "panel": "hireflo",
       "url": "https://github.com/eashaanmano/HireFlo",
-      "hash": "24b52f4a3055b55a",
-      "by": "model"
+      "hash": "68ba0b6604d0d9fc",
+      "by": "source"
     },
     {
       "repo": "ledgerflow",
       "panel": "ledgerflow",
       "url": "https://github.com/eashaanmano/ledgerflow",
-      "hash": "963c08a71ede22fc",
+      "hash": "a6ad0fb1cdd58271",
       "by": "source"
     },
     {
       "repo": "raftkv",
       "panel": "raftkv",
       "url": "https://github.com/eashaanmano/raftkv",
-      "hash": "a086bfbbb250825e",
+      "hash": "2004bdbff892ab2a",
       "by": "source"
     }
   ]

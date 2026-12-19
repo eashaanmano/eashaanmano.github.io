@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:44:27.723Z",
+  "generatedAt": "2026-12-19T14:57:22.430Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -8,238 +8,64 @@
   },
   "items": [
     {
-      "repo": "ServeSim",
-      "panel": "servesim",
-      "url": "https://github.com/eashaanmano/ServeSim",
-      "homepage": null,
-      "pushedAt": "2026-12-19T04:01:03Z",
-      "commits30": 28,
-      "lastCommit": {
-        "subject": "Results reporting",
-        "date": "2026-12-19T04:00:33Z"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "pct": 100
-        }
-      ],
-      "hash": "a1f6536cc2e561cf",
-      "summary": "The project has built a discrete-event simulator for LLM inference-server scheduling that replays request traces through various schedulers and a paged KV-cache manager, using a latency model calibrated on real transformers. It includes modules for workload generation, cost modeling, real-model validation, and visualization. Current work includes full experiment suites, results reporting, and improvements to chunked prefill admission and policy tuning.",
-      "recent": "Recent commits added results reporting, a full experiment suite including CPU-calibrated and GPU what-if scenarios, improved chunked prefill admission, and expanded README with architecture, methodology, results, and limitations.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
       "repo": "TinyInfer",
       "panel": "tinyinfer",
       "url": "https://github.com/eashaanmano/TinyInfer",
-      "homepage": null,
-      "pushedAt": "2026-12-17T14:51:51Z",
-      "commits30": 10,
-      "lastCommit": {
-        "subject": "Add tiled SGEMM GPU kernel for HIP (AMD) and CUDA with CPU emulation test",
-        "date": "2026-12-17T14:51:46Z"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "pct": 73
-        },
-        {
-          "name": "Python",
-          "pct": 23
-        },
-        {
-          "name": "Shell",
-          "pct": 3
-        },
-        {
-          "name": "CMake",
-          "pct": 1
-        }
-      ],
-      "hash": "40567774e7303f11",
-      "summary": "The project has developed a C++20 CPU inference engine supporting PyTorch models with SIMD, OpenMP, and INT8 kernels for CNNs and transformers. It includes a .tinf model format, CNN and GPT runners with KV cache, and various operators. The engine features BLIS-style packed GEMM with AVX-512/AVX2/NEON micro-kernels and OpenMP, along with benchmarking tools and a test suite.",
-      "recent": "Recent commits added tiled SGEMM GPU kernels for HIP and CUDA, PyTorch training and export to .tinf, NumPy reference and ONNX tools, CMake build and CLI tools, and multiple operator and kernel enhancements.",
+      "hash": "8ae3370d9dbffae1",
       "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
+      "detail": "Implements a GPU tiled SGEMM kernel compatible with both HIP (AMD) and CUDA, verified through CPU emulation tests to ensure correctness."
+    },
+    {
+      "repo": "ServeSim",
+      "panel": "servesim",
+      "url": "https://github.com/eashaanmano/ServeSim",
+      "hash": "888ff43b882f1fb2",
+      "by": "model"
     },
     {
       "repo": "Mutiny",
       "panel": "mutiny",
       "url": "https://github.com/eashaanmano/Mutiny",
-      "homepage": null,
-      "pushedAt": "2026-12-13T05:56:38Z",
-      "commits30": 4,
-      "lastCommit": {
-        "subject": "Add AST code index with signatures, docstrings and complexity",
-        "date": "2026-12-13T05:56:31Z"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "pct": 100
-        }
-      ],
-      "hash": "ed211ee1b17731ae",
-      "summary": "The project implements adversarial multi-agent mutation testing involving a Red team planting bugs, a Blue team writing tests from documentation, and a deterministic sandbox acting as referee. Current work includes building core components such as code indexing, data models, and demo targets. The project is ongoing with foundational elements being established.",
-      "recent": "In the last 30 days, the project added an AST code index with signatures, docstrings, and complexity, introduced pydantic data models and settings, added a minikit demo target with incomplete tests, and initialized repository configuration and build specifications.",
+      "hash": "d34a9bc5313ed8b2",
       "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
+      "detail": "Adds a data model layer using pydantic to manage settings and load target code for testing."
     },
     {
       "repo": "proctor",
       "panel": "proctor",
       "url": "https://github.com/eashaanmano/proctor",
-      "homepage": null,
-      "pushedAt": "2026-12-09T03:31:48Z",
-      "commits30": 11,
-      "lastCommit": {
-        "subject": "Say why a held call ended when no one decided",
-        "date": "2026-12-09T03:31:42Z"
-      },
-      "languages": [
-        {
-          "name": "TypeScript",
-          "pct": 88
-        },
-        {
-          "name": "CSS",
-          "pct": 12
-        }
-      ],
-      "hash": "c433d4e440bc5dea",
-      "summary": "The project implements a gateway that enforces YAML-written policies on AI agent tool calls, categorizing them as allowed, held for approval, or denied. It scans outputs for secrets and injections, records all actions in a hash-chained ledger, and provides a dashboard for live monitoring, approvals, session replay, and evidence reports. Development includes a demo, CLI, HTTP API, and integration with MCP and Anthropic SDK.",
-      "recent": "In the last 30 days, commits added the dashboard with sign-in, live feed, approvals, session replay, policy view, evidence reports, the demo command, security notes, Docker files, and detailed README content.",
+      "hash": "d822d0905aed14ea",
       "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
+      "detail": "The dashboard now shows the reason why a held call ended when no one made a decision, providing clearer feedback on call outcomes."
     },
     {
       "repo": "orderbook",
       "panel": "orderbook",
       "url": "https://github.com/eashaanmano/orderbook",
-      "homepage": null,
-      "pushedAt": "2026-11-26T18:56:35Z",
-      "commits30": 5,
-      "lastCommit": {
-        "subject": "Write README: architecture, design choices, results, caveats",
-        "date": "2026-11-26T18:56:27Z"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "pct": 88
-        },
-        {
-          "name": "Python",
-          "pct": 8
-        },
-        {
-          "name": "CMake",
-          "pct": 3
-        },
-        {
-          "name": "Shell",
-          "pct": 1
-        }
-      ],
-      "hash": "9fcef3be62af6f2d",
-      "summary": "The project implements a low-latency limit order book and matching engine in C++20 with price-time priority and multiple order types. It features a zero-allocation hot path, differential fuzzing for correctness, and replays real Binance market data through a lock-free threaded pipeline. An Avellaneda–Stoikov market maker strategy with backtesting is included.",
-      "recent": "Recent commits added the Avellaneda-Stoikov market maker and backtester, Binance depth and trade recorder, a threaded pipeline, and replay tooling including synthetic data generation, conversion, and single-thread replay.",
+      "hash": "099397ed8ece4da1",
       "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
+      "detail": "Adds a threaded pipeline that connects the gateway, engine, and publisher components to process commands concurrently, improving throughput on multi-core systems."
     },
     {
       "repo": "HireFlo",
       "panel": "hireflo",
       "url": "https://github.com/eashaanmano/HireFlo",
-      "homepage": null,
-      "pushedAt": "2026-11-26T17:57:45Z",
-      "commits30": 17,
-      "lastCommit": {
-        "subject": "Job notification form page, cell review page and inbox entry",
-        "date": "2026-11-25T16:53:29Z"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "pct": 59
-        },
-        {
-          "name": "TypeScript",
-          "pct": 36
-        },
-        {
-          "name": "CSS",
-          "pct": 4
-        }
-      ],
-      "hash": "abc5273c2234d9e0",
-      "summary": "The project has built a constraint-based scheduling system with live re-planning, an explainable eligibility and policy engine, and a grounded AI assistant. It supports multi-day drives, live updates via WebSockets, and integrates with existing placement tools. Current work includes job notification forms, cell review workflows, and alert improvements for interviews.",
-      "recent": "The last 30 days added job notification form pages, cell review and approval features, improved interview alert wording, Google sign-in with NITC-only restrictions, and a demo data refresh workflow.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
+      "hash": "24b52f4a3055b55a",
+      "by": "model"
     },
     {
       "repo": "ledgerflow",
       "panel": "ledgerflow",
       "url": "https://github.com/eashaanmano/ledgerflow",
-      "homepage": null,
-      "pushedAt": "2026-11-04T16:15:37Z",
-      "commits30": 0,
-      "lastCommit": null,
-      "languages": [
-        {
-          "name": "JavaScript",
-          "pct": 40
-        },
-        {
-          "name": "Java",
-          "pct": 34
-        },
-        {
-          "name": "TypeScript",
-          "pct": 19
-        },
-        {
-          "name": "CSS",
-          "pct": 4
-        }
-      ],
-      "hash": "4b0bb42f94ea30cb",
-      "summary": "The project implements a Stripe-style payments backend with a double-entry ledger, idempotent transfers, transactional outbox, webhook delivery with retries, and a dashboard for accounts and transfers. It supports concurrency, reconciliation, and rate limiting. Known limitations include a hot system account, full journal reconciliation, and no idempotency key expiration. The README details API routes and design decisions.",
-      "recent": "",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
+      "hash": "963c08a71ede22fc",
+      "by": "source"
     },
     {
       "repo": "raftkv",
       "panel": "raftkv",
       "url": "https://github.com/eashaanmano/raftkv",
-      "homepage": null,
-      "pushedAt": "2026-10-26T10:11:09Z",
-      "commits30": 0,
-      "lastCommit": null,
-      "languages": [
-        {
-          "name": "Go",
-          "pct": 98
-        },
-        {
-          "name": "Shell",
-          "pct": 1
-        },
-        {
-          "name": "Makefile",
-          "pct": 1
-        }
-      ],
-      "hash": "0eb4a8de43524b15",
-      "summary": "The project implements a fault-tolerant, linearizable, sharded key-value store using a custom Raft protocol in Go. Features include leader election with PreVote, log replication, snapshots, membership changes, linearizable reads, exactly-once writes, group commit, sharding, and fault injection with a linearizability checker. Testing covers unit tests, fault injection, and negative control checks.",
-      "recent": "",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
+      "hash": "a086bfbbb250825e",
+      "by": "source"
     }
   ]
 }

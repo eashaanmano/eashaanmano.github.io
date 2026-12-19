@@ -7,6 +7,9 @@ export const CONFIG = {
   // A repo with this topic is added to the Projects explorer automatically.
   portfolioTopic: 'portfolio',
 
+  // The hand-written entries already cover the project history through this review.
+  projectCopyThrough: '2026-12-19T14:56:00Z',
+
   // Projects already written by hand on the page: panel id on the page -> repo name.
   // The sync can append one feature to the list while preserving the hand-written copy.
   known: {

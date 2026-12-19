@@ -40,7 +40,7 @@ A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) run
 
 **Adding a project.** Give the repo the `portfolio` topic. It shows up in the explorer on the next run. Pin a category with `portfolio-systems`, `portfolio-perf`, `portfolio-llm` or `portfolio-ml`. Demos are written by hand in `index.html`. For projects listed under `known` in [`scripts/sync/config.mjs`](scripts/sync/config.mjs), the sync preserves the page copy and can append one feature from a recent change.
 
-**The model.** The model drafts a short description, a walkthrough and a feature list for each new project. Each feature needs a matching source excerpt that includes any numbers in the claim. Without a model, the job uses the repo description or README. Configure one or more providers using repository secrets. The job tries them in the order below.
+**The model.** The model drafts a short description, a walkthrough and a feature list for each new project. Each feature needs a matching source excerpt that includes any numbers in the claim. For hand-written entries, only changes after `projectCopyThrough` qualify. Update that date after reviewing all entries together. Without a model, the job uses the repo description or README. Configure one or more providers using repository secrets. The job tries them in the order below.
 
 | Provider | Secrets | Cost |
 |---|---|---|

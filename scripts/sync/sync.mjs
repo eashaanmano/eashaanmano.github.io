@@ -532,6 +532,7 @@ async function buildProjects(repos) {
   const cache = new Map(prev.items.map((i) => [i.repo.toLowerCase(), i]));
   const html = await fs.readFile(path.join(ROOT, 'index.html'), 'utf8');
   const known = new Map(Object.entries(CONFIG.known).map(([id, repo]) => [repo.toLowerCase(), id]));
+  const reviewed = Date.parse(CONFIG.projectCopyThrough);
   const items = [];
   for (const r of repos) {
     const panel = known.get(r.name.toLowerCase()) || null;
@@ -543,9 +544,10 @@ async function buildProjects(repos) {
       commitsSince(r.name, 30),
     ]);
     const text = readmeText(readme);
-      const changes = commits.slice(0, 40).map(c => c.subject).join('\n');
-      const source = [r.name, r.description, 'Documentation:', text.slice(0, inputCap()), 'Recent changes:', changes].join('\n');
-    const hash = sha(JSON.stringify(['readme-v1', panel, topic, copy, source]));
+    const updates = panel ? commits.filter(c => Date.parse(c.date) > reviewed) : commits;
+    const changes = updates.slice(0, 40).map(c => c.subject).join('\n');
+    const source = [r.name, r.description, 'Documentation:', text.slice(0, inputCap()), 'Recent changes:', changes].join('\n');
+    const hash = sha(JSON.stringify(['readme-v2', panel, topic, copy, source]));
     const old = cache.get(r.name.toLowerCase());
     const base = { repo: r.name, panel, url: r.html_url, hash };
     if (old?.hash === hash && (old.by === 'model' || !llmOn())) {
@@ -560,13 +562,13 @@ async function buildProjects(repos) {
         stack: r.language ? [r.language] : [], workflow: '', points: [],
       });
     }
-    if (llmOn() && text && (!panel || (copy && commits.length))) {
+    if (llmOn() && text && (!panel || (copy && changes))) {
       const instructions = panel
-        ? 'Return ONE additional feature point supported by a recent change. Skip housekeeping, repeats and minor edits. If nothing new merits a point, return empty strings for both fields. Existing entry: ' + copy
+        ? 'Describe ONE new capability in the present tense. Copy evidence from Recent changes only. Use Documentation for context. Skip housekeeping, minor edits and anything already described, even with different wording. Avoid release notes and claims of improved performance. If nothing qualifies, return empty strings for both fields. Existing entry: ' + copy
         : 'Write a project entry. Use the product name for title and a short noun phrase for kind. description is one sentence on what the software does and who uses it. workflow is one sentence tracing a real input through processing to output. Give 4 to 6 distinct feature points when supported, fewer for small projects. Include up to 6 actual technologies in stack. Use sys for software, ml for AI, sys ml for both. Use building for unfinished work. Categories: ' + JSON.stringify(CONFIG.categories);
-        const response = await ask(PROJECT_VOICE, instructions + '\n\nSource material:\n' + source, panel ? POINT : PROJECT_SCHEMA);
+      const response = await ask(PROJECT_VOICE, instructions + '\n\nSource material:\n' + source, panel ? POINT : PROJECT_SCHEMA);
       if (response && panel) {
-        const detail = feature(response, source, copy);
+        const detail = feature(response, changes, copy);
         if (detail) item.detail = detail;
         item.by = 'model';
       } else if (response) {

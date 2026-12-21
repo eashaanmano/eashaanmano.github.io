@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:41:12.528Z",
+  "generatedAt": "2026-12-21T10:53:31.462Z",
   "categories": {
     "systems": "Backend and distributed systems",
     "perf": "Performance engineering",
@@ -7,6 +7,13 @@
     "ml": "Applied ML and research"
   },
   "items": [
+    {
+      "repo": "ratchet",
+      "panel": "ratchet",
+      "url": "https://github.com/eashaanmano/ratchet",
+      "hash": "13a2abd5d63a58bf",
+      "by": "source"
+    },
     {
       "repo": "HireFlo",
       "panel": "hireflo",

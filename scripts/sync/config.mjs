@@ -21,6 +21,11 @@ export const CONFIG = {
     hireflo: 'HireFlo',
     servesim: 'ServeSim',
     mutiny: 'Mutiny',
+    ratchet: 'ratchet',
+    glassbox: 'glassbox',
+    memshard: 'memshard',
+    issuebench: 'issuebench',
+    axiomshift: 'axiomshift',
   },
 
   // How repo names are written on the page (lowercase repo name -> display name).
@@ -28,6 +33,8 @@ export const CONFIG = {
     raftkv: 'RaftKV', ledgerflow: 'LedgerFlow', orderbook: 'OrderBook',
     tinyinfer: 'TinyInfer', proctor: 'Proctor', hireflo: 'HireFlo',
     servesim: 'ServeSim', mutiny: 'Mutiny',
+    ratchet: 'Ratchet', glassbox: 'Glassbox', memshard: 'MemShard',
+    issuebench: 'IssueBench', axiomshift: 'AXIOMSHIFT',
   },
 
   // Pushes to these repos never become Now entries.

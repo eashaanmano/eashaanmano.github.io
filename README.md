@@ -5,7 +5,7 @@ My personal site — **[eashaan.runs-on.dev](https://eashaan.runs-on.dev)**
 A single hand-written HTML file: no framework, no build step, no trackers, fonts served from this repo. It's laid out like an opening title sequence, and everything interactive runs in your browser:
 
 - **Portfolio map** — click or tap a pin to open a section, drag it to pull the threads, or select the eye for a random section. Keyboard users can Tab to a pin and press Enter. **Back to map** returns to the same pin.
-- **Projects explorer** — fourteen projects across four categories. Each has an interactive demo, a short walkthrough and a feature list.
+- **Projects explorer** — nineteen projects across four categories. Each has an interactive demo, a short walkthrough and a feature list.
 - **RaftKV** — a live 5-node Raft cluster; crash the leader and watch a new one get elected
 - **LedgerFlow** — a double-entry ledger that refuses to double-charge, with webhook retries and a dead-letter queue
 - **HireFlo** — mark a student absent or let an interview overrun, then replan the schedule
@@ -13,6 +13,11 @@ A single hand-written HTML file: no framework, no build step, no trackers, fonts
 - **OrderBook** — a price-time priority matching engine you can sweep with market orders
 - **TinyInfer** — draw a digit and compare the scores and memory use with FP32 and INT8 weights
 - **ServeSim** — change a prompt's length and compare three scheduling policies
+- **Ratchet** — run checks on a proposed change to an assistant before it can merge
+- **Glassbox** — follow a token through the layers of a language model
+- **MemShard** — route a question to a memory shard or fall back to retrieval
+- **IssueBench** — compare two ticket-triage decisions on the same case
+- **AXIOMSHIFT** — test a causal rule, then change the world and test it again
 - **Proctor** — scan a tool's output before an AI agent reads it: secrets masked, injected instructions withheld, every scan hash-chained
 - **HybridSearch** — balance keyword matching and topic similarity on a small set of passages
 - **Mutiny** — find the test case that exposes a bug in a delivery fee calculation

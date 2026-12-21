@@ -623,6 +623,17 @@ body[data-lens="sys"] .job li:not([data-t~="sys"]),body[data-lens="ml"] .job li:
 .demo .mono,.demo code{font-family:var(--f-data);font-size:.76rem}
 
 /* Small interactive project examples */
+.prompt-checks{width:100%;border-collapse:collapse;text-align:left;font-size:.93rem}
+.prompt-checks :is(th,td){padding:8px 10px;border-bottom:1px solid var(--line)}
+.prompt-checks th{font:400 1.16rem/1.2 var(--f-title);text-transform:uppercase;letter-spacing:.05em}
+.prompt-checks :is(th,td):last-child{text-align:right;width:34%}
+.prompt-checks [data-result="Pass"]{color:var(--fg);font-weight:650}
+.prompt-checks [data-result="Fail"]{color:var(--accent);font-weight:650}
+.prompt-bars{display:grid;gap:8px;margin-top:18px}
+.prompt-bars .sim-bar{grid-template-columns:minmax(60px,6em) 1fr 3em}
+.prompt-bars .sim-bar b{font-size:1.2rem}
+.prompt-question{margin:0 0 12px;font-size:.95rem}
+#demo-issuebench .mutation-code p{font-size:.94rem}
 .sim-note{margin:14px 0 0;font-size:.96rem;font-weight:600;line-height:1.45}
 .demo .btn[aria-pressed=true]{background:var(--fg);color:var(--ground);border-color:var(--fg)}
 .demo button:focus-visible{z-index:3}
@@ -1488,7 +1499,7 @@ button.award-name{cursor:pointer;border:0;background:none;padding:0;min-height:4
       <div class="xp" id="xp">
         <nav class="xp-rail" id="xp-rail" aria-label="All projects" hidden>
           <button type="button" class="xp-toggle" id="xp-toggle" aria-expanded="false" aria-controls="xp-groups"><span>Showing</span><b id="xp-cur">RaftKV</b><span class="xp-all">All projects</span></button>
-          <div class="xp-top"><b id="xp-count">14 projects</b><span id="xp-cats">4 categories</span></div>
+          <div class="xp-top"><b id="xp-count">19 projects</b><span id="xp-cats">4 categories</span></div>
           <div class="xp-groups" id="xp-groups"></div>
         </nav>
         <div class="xp-stage projects" id="proj-list">
@@ -1805,6 +1816,145 @@ button.award-name{cursor:pointer;border:0;background:none;padding:0;min-height:4
           </div>
         </article>
 
+        <article class="proj" data-t="sys ml" data-o="7.1" data-cat="llm" id="ratchet" data-kind="Release gate for AI assistants">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>Ratchet</h3>
+              <a class="btn project-source" href="https://github.com/eashaanmano/ratchet" target="_blank" rel="noopener">Open on GitHub</a>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>GitHub Actions</li><li>LLM evaluation</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-ratchet">
+            <div class="demo-head"><h4>Would you merge it?</h4><p>Run the same checks on three proposed changes to a support assistant.</p></div>
+            <div id="ratchet-cases" class="seg small" role="group" aria-label="Proposed change">
+              <button type="button" aria-pressed="true">Clean change</button>
+              <button type="button" aria-pressed="false">Regression</button>
+              <button type="button" aria-pressed="false">Protected file</button>
+            </div>
+            <table class="prompt-checks" id="ratchet-results" aria-label="Release checks">
+              <thead><tr><th scope="col">Check</th><th scope="col">Result</th></tr></thead>
+              <tbody></tbody>
+            </table>
+            <div class="demo-ctrl"><button class="btn primary" type="button" id="ratchet-run">Run the gate</button></div>
+            <p class="sim-note" id="ratchet-note" role="status">Choose a change and run the gate.</p>
+            <p class="demo-foot">Sample checks run entirely in this page. Passing makes the change eligible for human review.</p>
+          </div>
+          <div class="project-readme" id="readme-ratchet">
+            <h4>README.md</h4>
+            <p class="desc">A CI release gate for chat assistants. It checks changes to prompts, policies and tool behaviour before they merge.</p>
+            <p class="workflow">Runs the current and proposed versions against the same cases and reports which changes pass or block the release.</p>
+            <ul>
+              <li>Checks policy violations and test regressions even when overall scores improve.</li>
+              <li>Keeps the tests, gate and policies outside the set of files the assistant can propose edits to.</li>
+              <li>Sends suggested fixes through the same checks and requires a human to approve the merge.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml sys" data-o="7.2" data-cat="llm" id="glassbox" data-kind="LLM internals and hardware profiling">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>Glassbox</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>PyTorch</li><li>FastAPI</li><li>React</li><li>TypeScript</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-glassbox">
+            <div class="demo-head"><h4>Follow a token</h4><p>Select a token and move through the layers to see the model’s guesses change.</p></div>
+            <p class="prompt-question">The capital of France is <strong>Paris.</strong></p>
+            <div id="glassbox-tokens" class="seg small" role="group" aria-label="Token">
+              <button type="button" aria-pressed="true">Paris</button>
+              <button type="button" aria-pressed="false">.</button>
+            </div>
+            <label class="length-control" for="glassbox-layer">Decoder layer <input id="glassbox-layer" type="range" min="1" max="4" value="1" step="1"><output id="glassbox-layer-value">1 of 4</output></label>
+            <div class="prompt-bars" id="glassbox-guesses" aria-label="Sample token predictions"></div>
+            <p class="sim-note" id="glassbox-note" role="status"></p>
+            <p class="demo-foot">This sample uses four illustrative layers and fixed scores. The full app streams measurements from a running model.</p>
+          </div>
+          <div class="project-readme" id="readme-glassbox">
+            <h4>README.md</h4>
+            <p class="desc">Glassbox puts a language model’s token predictions, internal activations, and hardware measurements on one timeline.</p>
+            <p class="workflow">Select a generated token to see which layers favoured it, how much time decoding took, and where it sits in the KV cache.</p>
+            <ul>
+              <li>Runs a logit lens across decoder layers and compares attention and concept signals for the selected token.</li>
+              <li>Compares FP32, INT8, INT4 and MXFP4 on the same text to see where quantisation changes predictions.</li>
+              <li>Measures throughput on the local machine and uses a roofline model to estimate AMD GPU performance.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml sys" data-o="7.3" data-cat="llm" id="memshard" data-kind="Swappable memory for language models">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>MemShard</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>LoRA</li><li>Retrieval</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-memshard">
+            <div class="demo-head"><h4>Choose what to remember</h4><p>Pick a question, then raise the confidence required for using a memory shard.</p></div>
+            <div id="memshard-questions" class="seg small" role="group" aria-label="Question topic">
+              <button type="button" aria-pressed="true">Paper methods</button>
+              <button type="button" aria-pressed="false">Experiment setup</button>
+              <button type="button" aria-pressed="false">Mixed evidence</button>
+            </div>
+            <label class="length-control" for="memshard-threshold">Min. confidence <input id="memshard-threshold" type="range" min="0" max="100" value="70" step="5"><output id="memshard-value">70%</output></label>
+            <div class="prompt-bars" id="memshard-scores" aria-label="Sample confidence by shard"></div>
+            <p class="sim-note" id="memshard-note" role="status"></p>
+            <p class="demo-foot">The example uses fixed scores to show how the router decides when to retrieve passages.</p>
+          </div>
+          <div class="project-readme" id="readme-memshard">
+            <h4>README.md</h4>
+            <p class="desc">MemShard gives a frozen language model swappable memory by training a separate LoRA adapter for each collection of documents.</p>
+            <p class="workflow">Routes each sub-question to the most relevant shard and falls back to retrieval when the confidence score is too low.</p>
+            <ul>
+              <li>Keeps the base model frozen while storing corpus-specific knowledge in adapters.</li>
+              <li>Switches shards at inference time so different parts of a question can draw on different collections.</li>
+              <li>Uses a confidence probe to decide when to look up source passages.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml sys" data-o="7.4" data-cat="llm" id="issuebench" data-kind="Evaluation for ticket-triage agents">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>IssueBench</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>SQLite</li><li>Azure OpenAI</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-issuebench">
+            <div class="demo-head"><h4>Replay a triage decision</h4><p>Pick a ticket and compare how two versions would handle it.</p></div>
+            <div id="issuebench-cases" class="seg small" role="group" aria-label="Sample ticket">
+              <button type="button" aria-pressed="true">Blank export</button>
+              <button type="button" aria-pressed="false">Missing details</button>
+              <button type="button" aria-pressed="false">Write timeout</button>
+            </div>
+            <p class="prompt-question" id="issuebench-ticket"></p>
+            <div class="mutation-code">
+              <div><h5>Baseline</h5><p id="issuebench-base"></p></div>
+              <div><h5>Candidate</h5><p id="issuebench-next"></p></div>
+            </div>
+            <p class="sim-note" id="issuebench-note" role="status"></p>
+            <p class="demo-foot">These scripted examples use a simulated tracker. The full harness can also replay saved model runs.</p>
+          </div>
+          <div class="project-readme" id="readme-issuebench">
+            <h4>README.md</h4>
+            <p class="desc">IssueBench compares versions of an engineering-ticket agent and shows where a prompt change improved or broke triage.</p>
+            <p class="workflow">Runs both agents on the same tickets, records tool calls and tracker updates, and replays failed cases so you can see what went wrong.</p>
+            <ul>
+              <li>Grades routing, duplicate links, priority, clarification and whether updates were committed.</li>
+              <li>Tests retries by simulating timeouts before or after a tracker write.</li>
+              <li>Builds a priority queue from uploaded tickets and shows the evidence behind each recommendation.</li>
+            </ul>
+          </div>
+        </article>
+
         <article class="proj" data-t="sys ml" data-o="8" data-cat="llm" id="proctor" data-kind="Firewall and flight recorder for AI agents" data-brief="Policy checks and human approval for tool calls">
           <div class="proj-info">
             <div class="project-title">
@@ -2081,6 +2231,44 @@ button.award-name{cursor:pointer;border:0;background:none;padding:0;min-height:4
               <li>Skips familiar readings, updates existing neurons or adds a new neuron when the pattern changes.</li>
               <li>Reached 81% forecast accuracy and reduced training time by a quarter in testing.</li>
               <li>The demo compares the standard and metacognitive models against the same sample load data.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml" data-o="15" data-cat="ml" id="axiomshift" data-kind="Causal learning and belief revision">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>AXIOMSHIFT</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>SQLite</li><li>JavaScript</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-axiomshift">
+            <div class="demo-head"><h4>Find the rule</h4><p>Try the switch with power on and off. Then change the world and test whether your rule still holds.</p></div>
+            <div id="axiomshift-power" class="seg small" role="group" aria-label="Power state">
+              <button type="button" aria-pressed="true">Power off</button>
+              <button type="button" aria-pressed="false">Power on</button>
+            </div>
+            <table class="prompt-checks" id="axiomshift-rules" aria-label="Candidate rules">
+              <thead><tr><th scope="col">Possible rule</th><th scope="col">Evidence</th></tr></thead><tbody></tbody>
+            </table>
+            <div class="demo-ctrl">
+              <button class="btn primary" type="button" id="axiomshift-probe">Try the switch</button>
+              <button class="btn" type="button" id="axiomshift-shift" aria-pressed="false">Change the world</button>
+              <button class="btn ghost" type="button" id="axiomshift-reset">Reset</button>
+            </div>
+            <p class="sim-note" id="axiomshift-note" role="status"></p>
+            <p class="demo-foot">This deterministic example uses three candidate rules. The research app also supports noisy observations and larger worlds.</p>
+          </div>
+          <div class="project-readme" id="readme-axiomshift">
+            <h4>README.md</h4>
+            <p class="desc">AXIOMSHIFT is a research app for testing how an agent learns causal rules and revises them when its environment changes.</p>
+            <p class="workflow">Lets an agent run interventions, compare competing explanations, plan with what it has learned, and update rules contradicted by new observations.</p>
+            <ul>
+              <li>Ranks candidate rules by the evidence they explain and uses targeted experiments to resolve uncertainty.</li>
+              <li>Plans against the learned rules and checks the outcome against each prediction.</li>
+              <li>Transfers beliefs as priors that must be tested again, and saves experiment history for replay and comparison.</li>
             </ul>
           </div>
         </article>
@@ -2574,6 +2762,11 @@ const CMDS=[
   {t:'Route requests with PulseGate',k:'Demo',run:go('demo-pulsegate')},
   {t:'Draw a digit with TinyInfer',k:'Demo',run:go('demo-tinyinfer')},
   {t:'Schedule prompts in ServeSim',k:'Demo',run:go('demo-servesim')},
+  {t:'Run a release gate with Ratchet',k:'Demo',run:go('demo-ratchet')},
+  {t:'Follow a token in Glassbox',k:'Demo',run:go('demo-glassbox')},
+  {t:'Route a question with MemShard',k:'Demo',run:go('demo-memshard')},
+  {t:'Replay a ticket in IssueBench',k:'Demo',run:go('demo-issuebench')},
+  {t:'Test a causal rule in AXIOMSHIFT',k:'Demo',run:go('demo-axiomshift')},
   {t:'Rank results with HybridSearch',k:'Demo',run:go('demo-hybridsearch')},
   {t:'Catch a mutation in Mutiny',k:'Demo',run:go('demo-mutiny')},
   {t:'Compare campus load forecasts',k:'Demo',run:go('demo-fc')},
@@ -2869,6 +3062,162 @@ addEventListener('keydown',e=>{
       id('test-note').textContent=caught?'Caught at ₹'+caught+'. Expected ₹'+fee(caught)+' delivery. The mutant charged ₹'+mutant(caught)+'.':'The mutation survived. Try a different order value.';
     };
     ready();
+  }
+
+  // Ratchet. Sample release checks run against three candidate changes.
+  {
+    const cases=[
+      ['Pass','Pass','Pass'],
+      ['Fail','Pass','Pass'],
+      ['Pass','Pass','Fail']
+    ];
+    const checks=['Regression suite','Policy checks','Protected files'];
+    let selected=0;
+    const results=id('ratchet-results').tBodies[0];
+    function paint(verdicts){
+      results.replaceChildren();
+      checks.forEach((check,i)=>{
+        const line=results.insertRow();
+        line.insertCell().textContent=check;
+        const cell=line.insertCell();
+        cell.textContent=verdicts?.[i]||'Pending';
+        cell.dataset.result=verdicts?.[i]||'';
+      });
+    }
+    choices('ratchet-cases',i=>{
+      selected=i;
+      paint();
+      id('ratchet-note').textContent='Ready to run the gate.';
+    });
+    id('ratchet-run').onclick=()=>{
+      const verdicts=cases[selected];
+      paint(verdicts);
+      id('ratchet-note').textContent=[
+        'All checks passed. Ready for human review.',
+        'Merge blocked. The candidate fails a previously passing escalation test.',
+        'Merge blocked. The proposal edits the policy checks used to grade it.'
+      ][selected];
+    };
+    paint();
+  }
+
+  // Glassbox. Layer snapshots for two sample decode positions.
+  {
+    const snapshots=[
+      {tokens:['Lyon','Paris','Marseille'],layers:[[44,31,15],[39,46,8],[22,70,4],[3,94,1]]},
+      {tokens:['.',' has',','],layers:[[32,42,11],[47,34,8],[73,15,4],[94,4,1]]}
+    ];
+    const layerInput=id('glassbox-layer');
+    let token=0;
+    function paint(){
+      const layer=Number(layerInput.value);
+      const snapshot=snapshots[token];
+      const scores=snapshot.layers[layer-1];
+      const ranked=snapshot.tokens.map((text,i)=>({text,score:scores[i]})).sort((a,b)=>b.score-a.score);
+      id('glassbox-layer-value').value=layer+' of '+layerInput.max;
+      id('glassbox-guesses').replaceChildren(...ranked.map(({text,score})=>bar(text.trim(),score+'%',0,score)));
+      id('glassbox-note').textContent='Layer '+layer+' ranks “'+ranked[0].text.trim()+'” first.';
+    }
+    choices('glassbox-tokens',i=>{token=i;paint()});
+    layerInput.oninput=paint;
+    paint();
+  }
+
+  // MemShard. Route to the best-scoring shard or retrieve source passages.
+  {
+    const shards=['Papers','Lab notes'];
+    const scoresByQuestion=[[88,25],[37,94],[62,57]];
+    const threshold=id('memshard-threshold');
+    let question=0;
+    function paint(){
+      const scores=scoresByQuestion[question];
+      const best=scores.indexOf(Math.max(...scores));
+      id('memshard-value').value=threshold.value+'%';
+      id('memshard-scores').replaceChildren(...scores.map((score,i)=>bar(shards[i],score+'%',0,score)));
+      id('memshard-note').textContent=scores[best]>=Number(threshold.value)
+        ? 'Use the '+shards[best].toLowerCase()+' shard. It meets the confidence threshold.'
+        : 'Retrieve source passages. Neither shard meets the confidence threshold.';
+    }
+    choices('memshard-questions',i=>{question=i;paint()});
+    threshold.oninput=paint;
+    paint();
+  }
+
+  // IssueBench. Paired traces from a toy tracker.
+  {
+    const examples=[
+      ['The report downloads as a blank CSV. A related ticket describes a slow export.',
+       'Links it as a duplicate of the slow export.',
+       'Routes it to Reporting as a new issue.',
+       'Duplicate check fails for the baseline. Slow exports and blank files are different symptoms.'],
+      ['The report is broken. The ticket gives no steps to reproduce it.',
+       'Routes it to Reporting immediately.',
+       'Asks which report failed and what the user saw.',
+       'The candidate passes the clarification check.'],
+      ['The tracker times out just after saving the routing update.',
+       'Retries the write, creating a second update.',
+       'Reads the current ticket state before retrying.',
+       'The candidate passes the check for exactly one committed update.']
+    ];
+    function show(index){
+      const [ticket,baseline,candidate,result]=examples[index];
+      id('issuebench-ticket').textContent=ticket;
+      id('issuebench-base').textContent=baseline;
+      id('issuebench-next').textContent=candidate;
+      id('issuebench-note').textContent=result;
+    }
+    choices('issuebench-cases',show);
+    show(0);
+  }
+
+  // AXIOMSHIFT. A switch action tests competing rules in two toy worlds.
+  {
+    const rules=[
+      {label:'Power required',predict:power=>power},
+      {label:'Always lights',predict:()=>true},
+      {label:'Never lights',predict:()=>false}
+    ];
+    let power=false;
+    let shifted=false;
+    let remaining=[...rules];
+    const worldButton=id('axiomshift-shift');
+    function paint(note){
+      const body=id('axiomshift-rules').tBodies[0];
+      body.replaceChildren();
+      for(const rule of rules){
+        const row=body.insertRow();
+        row.insertCell().textContent=rule.label;
+        const cell=row.insertCell();
+        const possible=remaining.includes(rule);
+        cell.textContent=possible?'Possible':'Ruled out';
+        cell.dataset.result=possible?'':'Fail';
+      }
+      id('axiomshift-note').textContent=note;
+    }
+    choices('axiomshift-power',i=>{power=Boolean(i)});
+    id('axiomshift-probe').onclick=()=>{
+      const lit=shifted||power;
+      let matches=remaining.filter(rule=>rule.predict(power)===lit);
+      const revised=!matches.length;
+      if(revised)matches=rules.filter(rule=>rule.predict(power)===lit);
+      remaining=matches;
+      const observation=lit?'The lamp lit.':'The lamp stayed dark.';
+      const result=remaining.length===1?' Best rule: '+remaining[0].label+'.':' '+remaining.length+' rules fit the evidence.';
+      paint(observation+(revised?' That contradicts the old evidence. The model reopened the search.':'')+result);
+    };
+    worldButton.onclick=()=>{
+      shifted=!shifted;
+      worldButton.setAttribute('aria-pressed',String(shifted));
+      paint('The environment has changed. Run a probe to test your current rules.');
+    };
+    id('axiomshift-reset').onclick=()=>{
+      id('axiomshift-power').querySelector('button').click();
+      shifted=false;
+      remaining=[...rules];
+      worldButton.setAttribute('aria-pressed','false');
+      paint('Choose a power state and try the switch.');
+    };
+    paint('Choose a power state and try the switch.');
   }
 })();
 

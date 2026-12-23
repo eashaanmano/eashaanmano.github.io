@@ -5,6 +5,11 @@ My personal site — **[eashaan.runs-on.dev](https://eashaan.runs-on.dev)**
 A single hand-written HTML file: no framework, no build step, no trackers, fonts served from this repo. It's laid out like an opening title sequence, and everything interactive runs in your browser:
 
 - **Portfolio map** — click or tap a pin to open a section, drag it to pull the threads, or select the eye for a random section. Keyboard users can Tab to a pin and press Enter. **Back to map** returns to the same pin.
+- **The dive** — scroll from the first screen and the pupil opens until the page is inside the eye, where each focus area redraws the line figure
+- **Experience** — one hundred pieces of paper rearrange into each result as you read; click them to scatter them
+- **Research** — the list, the dot map and the preview sheet follow each other
+- **Toolkit** — search the list, or select an underlined tool to see where it was used
+- **Strum a raga** — eight strings tuned to Mohanam, Hamsadhwani, Kalyani or Hindolam, synthesised in the browser
 - **Projects explorer** — nineteen projects across four categories. Each has an interactive demo, a short walkthrough and a feature list.
 - **RaftKV** — a live 5-node Raft cluster; crash the leader and watch a new one get elected
 - **LedgerFlow** — a double-entry ledger that refuses to double-charge, with webhook retries and a dead-letter queue
@@ -23,6 +28,7 @@ A single hand-written HTML file: no framework, no build step, no trackers, fonts
 - **Mutiny** — find the test case that exposes a bug in a delivery fee calculation
 - **SafeMind, scene description, MRI/CT/PET fusion, load forecasting** — the ML work, each with its own interactive figure
 - **Recognition** — select an award to open the work behind it, or expand the certification list
+- **Tried demos** — each demo you try gets its slip punched; the count is kept only in your browser
 - **Contact card** — click my name at the top
 - **Ctrl/⌘ + K** to jump anywhere, and a terminal for the toolkit (try `help`, `grep kafka` or `view ai`)
 

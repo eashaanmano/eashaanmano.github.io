@@ -403,5 +403,17 @@ The toast is an ink box with a 2px bone border and label caps, centred at the bo
 - **Don't** use JetBrains Mono for anything that is not data.
 - **Don't** use the signature face anywhere but the contact card's signature.
 - **Don't** gradient or split a field, or put two silhouettes on one act.
-- **Don't** add a second authored entrance; the hero name letters and the map (or the brief, in a recruiter edition) cut in once (steps(3), 34ms per letter, the card after 0.28s), and nothing animates under reduced motion.
+- **Don't** add motion that is not tied to scroll, pointer or a choice. The authored moments are listed under The Moving Picture; everything else stays still, and nothing animates under reduced motion.
 - **Don't** set Orange #D85A26 as text on bone; use Ledger Rust #A63A12 for text-weight accents.
+
+## The Moving Picture
+
+Added December 2026. The page behaves like the title sequence it is drawn as. Each part is an enhancement over a complete static layout, stops when off screen, and is off under reduced motion (the paper pieces still change, without travel).
+
+- **The dive.** The hero pins while four crooked paper rings (bone, ochre, midnight, ink) open from the pupil. Focus areas sits on the resulting ink field with one line figure per area.
+- **Acts.** Fields have torn top and bottom edges. Title letters rise once (`steps(5)`, 38ms apart). Silhouette pieces assemble with the scroll in twelfths and dodge the pointer.
+- **One hundred pieces.** Experience figures use exactly 100 cut squares on an ochre sheet. Ink is what remains, bone is what the result is about, dashed slots are what was removed. A key says what one piece stands for.
+- **Linked views.** In Research, the selected row, its dot and the preview sheet always match.
+- **Evidence slips.** An underlined tool opens an orange slip naming the work that used it. Matches come from the page's own stacks and copy, never from a hand-kept list.
+- **Header.** Takes the field beneath it (orange, ink or ground), carries reading progress as a 4px rule, and its eye blinks when the field changes.
+- **Theme change.** An iris opens from the switch.

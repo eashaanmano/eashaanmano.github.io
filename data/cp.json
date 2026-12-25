@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T19:15:04.043Z",
+  "generatedAt": "2026-12-25T06:58:18.137Z",
   "profileUrl": "https://codeyes.in/u/martymcfly",
-  "syncedAt": "2026-12-24T12:06:48.247+00:00",
-  "totalSolved": 379,
+  "syncedAt": "2026-12-25T02:25:50.012+00:00",
+  "totalSolved": 380,
   "contests": 10,
-  "activeDays": 65,
-  "currentStreak": 36,
-  "maxStreak": 36,
+  "activeDays": 66,
+  "currentStreak": 37,
+  "maxStreak": 37,
   "difficulty": {
     "easy": 189,
-    "medium": 118,
+    "medium": 119,
     "hard": 37
   },
   "platforms": [
@@ -18,10 +18,10 @@
       "name": "LeetCode",
       "handle": "complanboy",
       "url": "https://leetcode.com/u/complanboy/",
-      "solved": 238,
+      "solved": 239,
       "difficulty": {
         "easy": 109,
-        "medium": 98,
+        "medium": 99,
         "hard": 31
       },
       "rating": null,
@@ -36,6 +36,18 @@
           "t": 1796481000,
           "rating": 1500,
           "name": "Biweekly Contest 197",
+          "rank": null
+        },
+        {
+          "t": 1797690600,
+          "rating": 1500,
+          "name": "Biweekly Contest 198",
+          "rank": null
+        },
+        {
+          "t": 1797733800,
+          "rating": 1500,
+          "name": "Weekly Contest 533",
           "rank": null
         }
       ]
@@ -232,6 +244,7 @@
     "2026-12-20": 10,
     "2026-12-21": 1,
     "2026-12-22": 2,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
   }
 }

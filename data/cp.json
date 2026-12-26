@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T19:00:35.791Z",
+  "generatedAt": "2026-12-26T06:40:26.080Z",
   "profileUrl": "https://codeyes.in/u/martymcfly",
-  "syncedAt": "2026-12-25T17:06:27.454+00:00",
-  "totalSolved": 380,
+  "syncedAt": "2026-12-26T00:26:34.545+00:00",
+  "totalSolved": 381,
   "contests": 10,
-  "activeDays": 66,
-  "currentStreak": 37,
-  "maxStreak": 37,
+  "activeDays": 67,
+  "currentStreak": 38,
+  "maxStreak": 38,
   "difficulty": {
     "easy": 189,
-    "medium": 119,
+    "medium": 120,
     "hard": 37
   },
   "platforms": [
@@ -18,10 +18,10 @@
       "name": "LeetCode",
       "handle": "complanboy",
       "url": "https://leetcode.com/u/complanboy/",
-      "solved": 239,
+      "solved": 240,
       "difficulty": {
         "easy": 109,
-        "medium": 99,
+        "medium": 100,
         "hard": 31
       },
       "rating": null,
@@ -245,6 +245,7 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-23": 1,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
   }
 }

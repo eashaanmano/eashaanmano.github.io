@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:53:34.832Z",
+  "generatedAt": "2026-12-29T20:28:23.718Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -50,19 +50,6 @@
       "count": 7,
       "hash": "265ecbadf4764639",
       "text": "I updated the README, added a refresh demo data workflow, hosted the demo on Render and Neon, and integrated LangSmith tracing and Azure OpenAI calls.",
-      "by": "model",
-      "via": "gpt-4.1-mini on Azure OpenAI"
-    },
-    {
-      "id": "gh:HireFlo:2026-11-09",
-      "date": "2026-11-14",
-      "tag": "building",
-      "source": "github",
-      "title": "HireFlo",
-      "url": "https://github.com/eashaanmano/HireFlo/commits",
-      "count": 1,
-      "hash": "27f28c4029d6d098",
-      "text": "I developed HireFlo, a placement drive operations platform with CP-SAT scheduling, live re-planning, and a grounded AI assistant.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

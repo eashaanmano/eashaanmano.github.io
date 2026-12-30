@@ -147,7 +147,9 @@ main section>h2[tabindex="-1"]:focus-visible,.quiet-h h2[tabindex="-1"]:focus-vi
 .kbtn kbd{font-family:var(--f-data);font-size:.72rem;letter-spacing:0;text-transform:none;border:1px solid currentColor;padding:2px 5px}
 .icon-btn{width:40px;padding:0;justify-content:center}
 .icon-btn svg{width:18px;height:18px}
+.blog-btn{display:none;text-decoration:none;font-family:var(--f-title,inherit);text-transform:uppercase;letter-spacing:.07em;font-size:1.05rem}
 @media (max-width:1060px){.nav{display:none}.tools{margin-left:auto}}
+@media (max-width:1060px){.blog-btn{display:inline-flex}}
 @media (pointer:coarse),(max-width:520px){.kbtn kbd{display:none}.kbtn{height:44px}.icon-btn{width:44px}}
 @media (max-width:520px){.top .wrap{gap:8px}.mark{font-size:clamp(1.13rem,5.6vw,1.5rem);gap:6px}.mark svg{width:29px}}
 
@@ -1411,6 +1413,7 @@ html.iris-wipe::view-transition-new(root){animation:iris .62s cubic-bezier(.7,0,
       <a href="#work">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#skills">Toolkit</a><a href="#beyond">Beyond code</a><a href="#recognition">Recognition</a><a href="/blog/">Blog</a><a href="#contact">Contact</a>
     </nav>
     <div class="tools">
+      <a class="kbtn blog-btn" href="/blog/">Blog</a>
       <button class="kbtn" id="open-pal" type="button" aria-haspopup="dialog"><span class="lbl" id="kbd-lbl">Jump to</span><kbd id="kbd-hint">Ctrl K</kbd></button>
       <button class="kbtn icon-btn" id="theme-btn" type="button" aria-label="Switch colour theme">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18z" fill="currentColor"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
@@ -2964,6 +2967,7 @@ const CMDS=[
   {t:'Go to Beyond code',k:'Section',run:go('beyond')},
   {t:'Go to Education',k:'Section',run:go('education')},
   {t:'Go to Contact',k:'Section',run:go('contact')},
+  {t:'Read the blog',k:'Page',run:()=>{location.href='/blog/';}},
   {t:'One-page brief for SDE roles',k:'View',run:()=>{setLens('sys',true);go('hero')();}},
   {t:'One-page brief for AI, ML and data roles',k:'View',run:()=>{setLens('ml',true);go('hero')();}},
   {t:'Explore the portfolio map',k:'View',run:()=>{setLens('all',true);go('hero')();}},

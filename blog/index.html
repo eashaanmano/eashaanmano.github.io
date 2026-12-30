@@ -1,0 +1,26 @@
+---
+layout: blog-base
+title: Blog
+description: Reflections, decisions and engineering notes from Eashaan Manohar. What I built, what broke, and what I measured.
+---
+<section class="b-hero">
+  <div class="wrap">
+    <p class="kicker">Eashaan Manohar</p>
+    <h1 class="b-title">Blog</h1>
+    <p class="dek">Reflections, decisions and engineering notes. What I built, what broke, and what I measured, written as I go.</p>
+    <p class="b-sub"><a href="/blog/feed.xml">Subscribe via RSS</a></p>
+  </div>
+  <div class="strip" aria-hidden="true"></div>
+</section>
+
+<section class="b-list wrap" aria-label="Posts">
+  {%- for post in site.posts -%}
+  {%- assign words = post.content | strip_html | number_of_words -%}
+  {%- assign mins = words | divided_by: 220 | plus: 1 -%}
+  <article class="card">
+    <p class="card-meta"><span class="no">{% if post.number %}No. {{ post.number }}{% endif %}</span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time><span>{{ mins }} min</span>{% if post.kicker %}<span>{{ post.kicker }}</span>{% endif %}</p>
+    <h2 class="card-title"><a href="{{ post.url }}">{{ post.title }}</a></h2>
+    {% if post.description %}<p class="card-dek">{{ post.description }}</p>{% endif %}
+  </article>
+  {%- endfor -%}
+</section>

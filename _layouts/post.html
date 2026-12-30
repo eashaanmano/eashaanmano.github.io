@@ -1,0 +1,32 @@
+---
+layout: blog-base
+body_class: b-post
+---
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign mins = words | divided_by: 220 | plus: 1 -%}
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="post-head">
+    <div class="wrap">
+      <p class="kicker">{% if page.kicker %}{{ page.kicker }}{% else %}Blog{% endif %}{% if page.number %} <span>No. {{ page.number }}</span>{% endif %}</p>
+      <h1 class="post-title" itemprop="headline">{{ page.title }}</h1>
+      {% if page.description %}<p class="dek">{{ page.description }}</p>{% endif %}
+      <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%-d %B %Y" }}</time><span aria-hidden="true">·</span>{{ mins }} min read</p>
+    </div>
+    <div class="strip" aria-hidden="true"></div>
+  </header>
+
+  <div class="prose" itemprop="articleBody">
+{{ content }}
+  </div>
+
+  <nav class="post-nav wrap" aria-label="More posts">
+    {% if page.previous %}<a class="pn prev" href="{{ page.previous.url }}"><span>Older</span>{{ page.previous.title }}</a>{% endif %}
+    <a class="pn all" href="/blog/"><span>Blog</span>All posts</a>
+    {% if page.next %}<a class="pn next" href="{{ page.next.url }}"><span>Newer</span>{{ page.next.title }}</a>{% endif %}
+  </nav>
+
+  <aside class="follow wrap">
+    <p class="follow-h">Follow along</p>
+    <p>New posts every couple of weeks. Subscribe with <a href="/blog/feed.xml">RSS</a>, or find them on <a href="https://www.linkedin.com/in/eashaanmano">LinkedIn</a>.</p>
+  </aside>
+</article>

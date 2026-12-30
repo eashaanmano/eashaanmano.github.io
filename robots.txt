@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eashaan.runs-on.dev/sitemap.xml

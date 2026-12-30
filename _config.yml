@@ -5,3 +5,44 @@ exclude:
   - DESIGN.md
   - scripts
   - content
+
+# ---------------------------------------------------------------- blog
+title: Eashaan Manohar
+description: >-
+  Reflections, decisions and engineering notes from Eashaan Manohar, M.Tech CSE at NIT Calicut:
+  what I built, what broke, and what I measured.
+url: https://eashaan.runs-on.dev
+lang: en
+author:
+  name: Eashaan Manohar
+  url: https://eashaan.runs-on.dev
+logo: /img/og.png
+social:
+  name: Eashaan Manohar
+  links:
+    - https://github.com/eashaanmano
+    - https://www.linkedin.com/in/eashaanmano
+
+# Posts live at /blog/<slug>/. Write them in _posts/YYYY-MM-DD-slug.md.
+permalink: /blog/:title/
+timezone: Asia/Kolkata
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed     # RSS/Atom feed at /blog/feed.xml
+  - jekyll-seo-tag  # title, description, Open Graph, Twitter cards and JSON-LD on every post
+
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

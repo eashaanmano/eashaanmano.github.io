@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:28:23.718Z",
+  "generatedAt": "2027-01-01T20:30:14.072Z",
   "tags": {
     "building": "Building",
     "shipped": "Shipped",
@@ -47,9 +47,9 @@
       "source": "github",
       "title": "HireFlo",
       "url": "https://github.com/eashaanmano/HireFlo/commits",
-      "count": 7,
-      "hash": "265ecbadf4764639",
-      "text": "I updated the README, added a refresh demo data workflow, hosted the demo on Render and Neon, and integrated LangSmith tracing and Azure OpenAI calls.",
+      "count": 6,
+      "hash": "d6bd76050c0550a0",
+      "text": "I updated the README with fine-tuned details, added a workflow to refresh demo data daily, improved startup resilience, linked the live demo, and hosted it for free with OTP sign-in.",
       "by": "model",
       "via": "gpt-4.1-mini on Azure OpenAI"
     },

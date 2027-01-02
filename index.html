@@ -6205,7 +6205,7 @@ const CAST_ART=(function(){
         if(notes&&it.detail)notes.append(el('li',null,it.detail));
       }else if(newProject(it,i))added=true;
     });
-    if(added){const keep=current;build();if(!follow(location.hash,false))show(keep||arts[0].id);}
+    if(added){const was=open&&current,first=list[at];build();arts.forEach(a=>{a.hidden=a!==was;});recast({still:true,keep:was?was.id:first});if(was)show(was.id);}
   }).catch(()=>{});
 })();
 

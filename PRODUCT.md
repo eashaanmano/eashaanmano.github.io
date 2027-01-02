@@ -32,7 +32,7 @@ Every flagship project is demonstrated, not described: crash a live Raft leader 
 ## Capabilities and Constraints
 
 - Single hand-written `index.html`: semantic HTML, modern CSS, vanilla JS. No framework, no build step, no trackers (stated in README; preserve). The page reads `data/*.json` on load and keeps a baked copy for visitors without JavaScript.
-- All live demos stay: Raft cluster, ledger, order book, Proctor scanner, SafeMind threshold, scene pipeline, MRI/CT/PET fusion, RBF forecast (confirmed). Demo data is synthetic and labelled as such. Projects are browsed in an explorer: a rail by category, one project open at a time, with a summary column (confirmed).
+- All live demos stay: Raft cluster, ledger, order book, Proctor scanner, SafeMind threshold, scene pipeline, MRI/CT/PET fusion, RBF forecast (confirmed). Demo data is synthetic and labelled as such. Projects are cast by a sentence: a role and something to see choose which title cards play, and one project opens at a time (confirmed, Jan 2027). Role changes the order and never hides a match; when nothing fits, the page says so.
 - Light and dark themes, reduced-motion support, keyboard access throughout.
 - Fonts are self-hosted in `fonts/`; images are small local WebP thumbnails.
 

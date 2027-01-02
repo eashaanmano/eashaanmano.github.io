@@ -102,7 +102,6 @@ spacing:
   gutter: "20px"
   head: "64px"
   wrap: "1240px"
-  rail: "276px"
   section-top: "clamp(48px, 6vw, 88px)"
   section-bottom: "clamp(64px, 8vw, 112px)"
   act-top: "clamp(64px, 9vw, 128px)"
@@ -163,12 +162,12 @@ components:
     backgroundColor: "{colors.orange}"
     textColor: "{colors.ink}"
     padding: "22px 70px 18px 24px"
-  rail-link:
+  index-link:
     backgroundColor: "{colors.sheet}"
     textColor: "{colors.ink}"
     rounded: "{rounded.none}"
-    padding: "8px 10px 6px 30px"
-  rail-link-current:
+    padding: "9px 30px 7px 10px"
+  index-link-current:
     backgroundColor: "{colors.orange}"
     textColor: "{colors.ink}"
   demo-sheet:
@@ -226,12 +225,12 @@ A screen-printed poster palette: one burnt-orange signal on bone stock and ink, 
 - **Field Olive** (#5E5A3E): the Research act field. Carries bone type.
 
 ### Tertiary
-- **Ledger Rust** (#A63A12, dark #EE8150): the accent for links' underline, state tags, the projects rail's category heads and status marks, the top step of the heatmap, and the "down" or "rejected" state in demos. This is the orange family's text-safe voice on bone.
+- **Ledger Rust** (#A63A12, dark #EE8150): the accent for links' underline, state tags, the projects index's category heads and status marks, the top step of the heatmap, and the "down" or "rejected" state in demos. This is the orange family's text-safe voice on bone.
 - **Data Warm** (#C24E1C, dark #E8743F): the warm data series (asks, forecasts, presentations) against midnight's cool series.
 - **Platform slots** (LeetCode #D85A26, Codeforces #2A6A9C, CodeChef #B8860B, Other #6A6052; dark: Codeforces #3F7FB2, CodeChef #C27A1F, Other #A89C86): categorical colours for the competitive-programming block only, validated with the dataviz palette validator in both themes. "Other" folds into the neutral Ink Three. Each slot has a paired label colour (ink on LeetCode and CodeChef; bone on Codeforces and Other in light, ink in dark) so a figure printed inside a segment stays legible.
 
 ### Neutral
-- **Print Ink** (#141210): type on bone and on the orange and ochre fields, every structural rule, primary buttons, the current rail entry, chart tooltips, the Now and End Credits bands, the footer.
+- **Print Ink** (#141210): type on bone and on the orange and ochre fields, every structural rule, primary buttons, the current index entry, chart tooltips, the Now and End Credits bands, the footer.
 - **Bone Stock** (#EFE6D2; dark ground #151310): the page ground, the type colour on dark fields, and the stock of the cards pasted on the hero (map labels, the name tag) and the contact card, which stay bone in both themes.
 - **Sheet** (#F7F1E4; dark #1D1A16): the demo frame surface, one step off the ground.
 - **Ink Two** (#544C42; dark #BDB19C): secondary reading text, captions, spec labels, credit keys on the contact card.
@@ -258,12 +257,12 @@ A screen-printed poster palette: one burnt-orange signal on bone stock and ink, 
 - **Display** (400, clamp(5.2rem, 11vw, 9.6rem), 0.84): the name on the hero, in bone on orange. The second line is indented 0.32em and tilted -1.4deg. On the contact card it runs at clamp(3rem, 11vw, 4.5rem), 0.86.
 - **Act Title** (400, clamp(4.6rem, 13vw, 11rem), 0.82): the one word on each act field, with a smaller size for Experience to fit the longer word.
 - **Headline** (400, clamp(3.4rem, 10cqw, 5.6rem), 0.9): project title cards; role titles in Work run at clamp(3rem, 5vw, 4.2rem); quiet section heads at clamp(4rem, 10vw, 8.4rem); the competitive-programming head at clamp(2.3rem, 4vw, 3.1rem).
-- **Title** (400, 1.9 to 2.6rem, 0.9 to 1): demo heads, community and facet entries, in-the-works entries; rail entries at 1.4rem and prev/next steps at 1.65rem.
+- **Title** (400, 1.9 to 2.6rem, 0.9 to 1): demo heads, community and facet entries, in-the-works entries; index entries at 1.32rem and prev/next steps at 1.65rem.
 - **Role** (400, clamp(1.5rem, 2.4vw, 2.05rem), 1.08, 0.06em, uppercase): the role line under the hero name, one role per line. Repeated at 1.22rem on the contact card.
 - **Figure** (400, 2.1rem, 1, tabular): measured values in demos; the headline metric in a demo rises to 3.4rem, KPI figures run at clamp(2.4rem, 4vw, 3.2rem). Units drop to 0.55em.
 - **Body** (400, 1.0625rem, 1.6): reading text, held to 60 to 74ch. Project notes run to 66ch, with a semibold walkthrough and small cut-paper bullets.
 - **Lead** (500, 1.15 to 1.22rem, 1.45 to 1.55): the first paragraph of a section, the thesis, act subtitles (max 38ch).
-- **Label** (400, 0.86 to 1.3rem, letter-spacing 0.06 to 0.1em, uppercase): buttons, nav, segment options, stack lists, credit roles, status credits, dates, rail category heads and status marks, figure captions, table heads.
+- **Label** (400, 0.86 to 1.3rem, letter-spacing 0.06 to 0.1em, uppercase): buttons, nav, segment options, stack lists, credit roles, status credits, dates, index category heads and status marks, figure captions, table heads.
 - **Data** (400, 0.72 to 0.84rem, tabular): logs, ladders, tapes, timestamps, chart axes, legend values, keyboard hints, code.
 - **Signature** (400, clamp(2.7rem, 9vw, 3.7rem), 1.15): the name signed in ink over a 1px ink line at the foot of the contact card. Decorative and hidden from assistive tech.
 
@@ -282,7 +281,7 @@ A single 1240px column with a minimum 20px gutter (safe-area aware) inside full-
 
 Inside sections the grid is asymmetric two-column: the hero at 0.93fr / 1.07fr (introduction and map, or one column over the recruiter brief), the about band at 0.72fr / 1.28fr (intro and four linked focus areas), work at 200px / 1fr (date, then role; employment only, so the hackathon sits in the awards and teaching in Beyond code), credits at 0.8fr / 1.4fr (right-aligned role, then names). Every two-column grid collapses to one column between 720 and 980px; credit roles flip from right- to left-aligned when they stack. The header is a sticky 64px bar; section nav hides below 1060px.
 
-The projects explorer pairs a 276px sticky rail of title strips with one project at a time. The `stage` container sets the available width for each demo. The title, demo, README and previous/next links run in a single column. At a stage width of 760px the Raft cluster and its controls sit side by side. Below a viewport width of 900px, the rail folds into a sticky disclosure bar under the header.
+The projects section is a full-bleed title card over a film strip. The card, the sentence and the strip fit one laptop screen together. Opening a project folds the card away, and the strip becomes a sticky bar under the header. The `stage` container then takes the full text width: title, demo, README and previous/next links in a single column. At a stage width of 760px the Raft cluster and its controls sit side by side.
 
 The competitive-programming block opens on a 2px rule with a four-up KPI row between hairlines (two-up under 640px), then a two-column figure grid (1fr / 1.1fr) that stacks under 820px; the heatmap spans the full row.
 
@@ -348,9 +347,14 @@ The frame every live demo sits in: a sheet surface, 2px ink border, square corne
 **Field variant.** The Raft demo is an orange field sheet with grain and no border, sitting in the RaftKV project. Its head sits over a 2px ink rule, its status strip runs between two 2px ink rules in label caps, and it pins ink type and ink-on-bone buttons. At a stage of 760px and up it splits into two columns: the cluster on the left, status, controls and logs on the right.
 
 ### Projects Explorer
-- **Rail, a file of title strips:** sticky under the header with its own scroll. The count and key sit above a 2px rule. An outlined square marks work in progress. Only show the live demo key when some projects lack demos. Down the left runs an 18px midnight pocket with grain; every project is a paper strip tucked into it: sheet stock, a 2px ink border, a 1.32rem title-face name and any status mark, strips overlapping by their border so they read as a stack. Their right ends are staggered (0 to 16px, a fixed sequence) like slips in a folder. Category heads are ink divider tabs with ground-coloured caps. Hover slides a strip 9px out of the file; the current strip is pulled 28px out, on orange stock with ink type, shows its one-line kind, and carries the jittery line in ink. Strips outside the chosen lens drop their type to Ink Three. The strip glides out over 0.38s on cubic-bezier(.22,1,.36,1), its stock changing over 0.22s (the explorer's one exception to stepped motion, see below).
-- **Project switch (smooth, by request, Dec 2026):** the explorer is the one place the world eases instead of stepping. Picking a strip slides the new project in 22px from the side you travelled toward (right when moving down the list, left when moving up) while it fades up, part by part: heading first, then demo, README and prev/next, 45ms apart, each 0.44s on cubic-bezier(.22,1,.36,1). The stage eases from the old project's height to the new one's over the same 0.44s, clipped vertically only, so the page below glides instead of jumping. The first project on load does not animate, and nothing moves under reduced motion.
-- **Phone rail:** a 56px ink-outlined disclosure bar showing the current project and an "All projects" toggle with a triangle that flips 180deg; the same file of strips opens beneath it in the same outline, with the status marks written out as words.
+- **The sentence:** "I'm interested in [role] and I want to see [anything]", in Title caps at 2 to 3.5rem. The two blanks are solid blocks in the card's type colour with the card's field as their type. The second is a combobox with suggestions per role; results change as the visitor types, and a half-typed word waits before the page says nothing fits.
+- **Title cards:** each project owns a paint (orange, ink, midnight, olive, ochre or bone), a two-part cut-paper symbol on a 100 by 100 grid and one action that names its demo ("Crash a server"). All three live in `CAST_ART`. The name is set at up to 10.6rem, the symbol hangs at -5deg, and "Matched on" gives the reason when there is a query.
+- **The cut:** a new card wipes across on a slanted edge in 0.46s, alternating sides, while the symbol drops in over seven steps. Opening a project from a card runs the same cut across the whole window in that card's paint.
+- **Film strip:** one frame per project in the cut, on Print Ink in both themes, with the current frame wider. With eight or fewer matches the frames carry names. Ink frames get a hairline so they stay visible. Play all changes card every two seconds and stops on any input.
+- **No match:** an ink card says what wasn't found and offers three phrases that do work. Never fill the gap with weak matches.
+- **Project switch (smooth, by request, Dec 2026):** the explorer is the one place the world eases instead of stepping. Moving from one open project to another slides the new project in 22px from the side you travelled toward (right when moving forward along the strip, left when moving back) while it fades up, part by part: heading first, then demo, README and prev/next, 45ms apart, each 0.44s on cubic-bezier(.22,1,.36,1). The stage eases from the old project's height to the new one's over the same 0.44s, clipped vertically only, so the page below glides instead of jumping. A project opened by a direct link does not animate, and nothing moves under reduced motion.
+- **Index:** "List all" opens every project by category as sheet-stock strips with a 2px ink border; a punched hole marks a demo already tried. An outlined square marks work in progress.
+- **Phone:** the symbol sits above the name, a swipe changes the card, and an open project keeps only Back to titles and the strip.
 - **Step bar:** previous and next projects under a 2px rule, each a small Ink Two caption over a 1.65rem title-face name that turns rust on hover; next is right-aligned.
 - **Demo** — Give each project one behaviour the reader can try. Keep instructions close to the controls, show the result immediately and explain sample data in the footnote.
 - **README** — Describe what the software does in one sentence. Follow with a bold walkthrough and concrete feature bullets. Keep results in context and leave out repository activity, sync details and model credits.

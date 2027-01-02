@@ -10,7 +10,7 @@ A single hand-written HTML file: no framework, no build step, no trackers, fonts
 - **Research** — the list, the dot map and the preview sheet follow each other
 - **Toolkit** — search the list, or select an underlined tool to see where it was used
 - **Strum a raga** — eight strings tuned to Mohanam, Hamsadhwani, Kalyani or Hindolam, synthesised in the browser
-- **Projects explorer** — nineteen projects across four categories. Each has an interactive demo, a short walkthrough and a feature list.
+- **Projects explorer** — thirty-two projects across four categories. Each has an interactive demo, a short walkthrough and a feature list.
 - **RaftKV** — a live 5-node Raft cluster; crash the leader and watch a new one get elected
 - **LedgerFlow** — a double-entry ledger that refuses to double-charge, with webhook retries and a dead-letter queue
 - **HireFlo** — mark a student absent or let an interview overrun, then replan the schedule
@@ -25,6 +25,19 @@ A single hand-written HTML file: no framework, no build step, no trackers, fonts
 - **AXIOMSHIFT** — test a causal rule, then change the world and test it again
 - **Proctor** — scan a tool's output before an AI agent reads it: secrets masked, injected instructions withheld, every scan hash-chained
 - **HybridSearch** — balance keyword matching and topic similarity on a small set of passages
+- **Compensate** — run a trip that fails halfway and compare an agent alone with one that can undo its actions
+- **Vellam** — flood a crossing and see who gets sent where
+- **DejaBug** — record a bug in a tiny shop, replay it without the database and turn it into a test
+- **Twin** — connect sample accounts and see who it suggests building with
+- **Switchyard** — send ninety prompts at two models under three routing policies
+- **Faultline** — run a small trained transformer in FP32 and INT8 and repair the operation that flips its answer (the model is in `data/faultline.json`)
+- **FuzzNum** — hunt real rounding bugs in your browser’s own arithmetic
+- **InferOps** — judge a new LLM deployment through fresh noise each time
+- **Formica** — break a service and watch a colony look for it
+- **SceneSeek** — find a moment in a twelve-shot film
+- **TraceLM** — ask about a contract, then make the model forget a paragraph
+- **NeuroForge** — train a tiny specialist and see whether it earns its promotion
+- **OneCatalog** — match films across two fictional catalogs
 - **Mutiny** — find the test case that exposes a bug in a delivery fee calculation
 - **SafeMind, scene description, MRI/CT/PET fusion, load forecasting** — the ML work, each with its own interactive figure
 - **Recognition** — select an award to open the work behind it, or expand the certification list

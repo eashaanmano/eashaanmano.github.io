@@ -5650,6 +5650,108 @@ opened('demo-onecatalog',()=>{
 });
 })();
 
+/* ---------- casting: which projects answer "I'm interested in … and I want to see …" ---------- */
+const CAST=(function(){
+  "use strict";
+  /* what each project is about, in the words a visitor would type; the README text is searched too, at a lower weight */
+  const TAGS={
+    raftkv:'distributed systems, consensus, raft, replication, fault tolerance, leader election, failover, server crash, high availability, key-value store, database, storage, sharding, backend, infrastructure, concurrency, grpc',
+    ledgerflow:'payments, fintech, finance, banking, money, ledger, double entry, transactions, idempotency, webhooks, retry, database, backend, api, dashboard, consistency, full stack',
+    hireflo:'campus placement, hiring, recruitment, interviews, scheduling, optimization, constraint solver, web app, full stack, frontend, dashboard, college, users',
+    compensate:'ai agents, undo, rollback, saga, transactions, tool calls, agent safety, reliability, failure recovery, crash, distributed systems, backend, mcp, database',
+    vellam:'flood, disaster response, emergency, maps, geospatial, routing, dispatch, logistics, optimization, planning, social impact, public good, help people, tamil, multilingual, offline, full stack, human approval, chennai, simulation',
+    dejabug:'debugging, bugs, session replay, testing, regression tests, observability, monitoring, developer tools, web app, frontend, full stack, backend, database',
+    twin:'social network, professional profile, recommendation, finding collaborators, networking, graph, pagerank, authentication, passkeys, login, privacy, web app, full stack, frontend, product, startup',
+    pulsegate:'api gateway, routing, rate limiting, load balancing, circuit breaker, proxy, backend, infrastructure, microservices, networking',
+    orderbook:'trading, quant, finance, stock exchange, matching engine, low latency, high performance, performance, market data, c++, systems programming, lock free, speed, high frequency trading',
+    switchyard:'gateway, model routing, load balancing, scheduling, gpu, cpu, inference, llm serving, low latency, performance, c++, systems programming, cost, queue, circuit breaker, infrastructure, backend, ai infrastructure, heterogeneous computing',
+    tinyinfer:'inference engine, neural network, kernels, simd, quantization, int8, c++, performance, optimization, systems programming, digit recognition, cpu, low level, ai infrastructure, deep learning',
+    faultline:'quantization, int8, low precision, numerical error, debugging, inference, transformer, onnx, performance, model optimization, gpu, hardware, ai infrastructure, deep learning, developer tools',
+    fuzznum:'fuzzing, testing, floating point, numerical computing, math, precision, bugs, scientific computing, numpy, matlab, developer tools, reliability, verification',
+    servesim:'llm serving, scheduling, batching, simulation, inference, latency, throughput, gpu, performance, ai infrastructure, queue, kv cache',
+    inferops:'mlops, llmops, deployment, release testing, benchmarking, regression, inference, llm serving, statistics, monitoring, ci cd, devops, evaluation, quantization, dashboard, full stack, ai infrastructure, a/b testing',
+    ratchet:'evaluation, evals, release gate, ci cd, regression, ai assistants, llm, testing, devops, prompt changes, quality',
+    glassbox:'interpretability, explainability, logit lens, activations, steering, transformer, llm internals, attention, gpu, hardware profiling, visualization, research, deep learning, how a model thinks, inside a model’s head',
+    memshard:'memory, llm, fine tuning, lora, knowledge, continual learning, routing, retrieval, research, language model, deep learning',
+    tracelm:'memory, interpretability, unlearning, forget, privacy, language model, recurrent, attention, explainability, attribution, research, deep learning, train a model, pytorch, inside a model’s head',
+    issuebench:'evaluation, evals, ai agents, tickets, triage, replay, benchmark, support, testing, github issues',
+    formica:'multi agent, ai agents, swarm, root cause analysis, outage, incident response, sre, observability, monitoring, logs, metrics, devops, small models, local llm, microservices, server crash',
+    neuroforge:'ai agents, self improving, training, fine tuning, model routing, verification, continual learning, specialist models, runtime, orchestration, deep learning, train a model',
+    sceneseek:'video search, movies, films, multimodal, semantic search, vector search, embeddings, speech, audio, whisper, kafka, pgvector, retrieval, search engine, streaming, full stack, entertainment',
+    proctor:'ai safety, security, firewall, prompt injection, guardrails, ai agents, policy, human approval, audit, hacking, attack, tool calls, trust',
+    hybridsearch:'search engine, retrieval, rag, semantic search, vector search, bm25, embeddings, ranking, finance questions, nlp, information retrieval',
+    mutiny:'testing, mutation testing, multi agent, ai agents, code quality, test generation, developer tools, llm, bugs, automation',
+    safemind:'nlp, mental health, healthcare, text classification, chatbot, transformer, social impact, suicide prevention, deep learning, public good, help people, sentiment',
+    scene:'computer vision, accessibility, visually impaired, blind, help people, mobile app, image captioning, object detection, multimodal, social impact, real time, assistive technology, deep learning, camera, speech',
+    onecatalog:'recommendation, recommender system, entity resolution, deduplication, data matching, streaming, movies, data science, analytics, embeddings, vector search, machine learning, data engineering, ranking, entertainment, merge data',
+    mmsegnet:'medical imaging, healthcare, brain, mri, segmentation, computer vision, deep learning, hospital, research, image',
+    rbf:'forecasting, time series, energy, electricity, prediction, data science, analytics, neural network, machine learning, statistics',
+    axiomshift:'causal inference, bayesian, reasoning, research agents, world model, experiments, research, statistics, learning, belief, data science'
+  };
+  const ROLES={
+    any:['raftkv','vellam','compensate','tracelm','sceneseek','orderbook','faultline'],
+    sde:['raftkv','orderbook','ledgerflow','dejabug','switchyard','compensate','fuzznum','pulsegate','tinyinfer','hireflo','vellam'],
+    ai:['tracelm','faultline','inferops','neuroforge','glassbox','sceneseek','proctor','formica','ratchet','memshard','servesim','hybridsearch','switchyard','tinyinfer','onecatalog','issuebench','mutiny','safemind','scene','mmsegnet','axiomshift','rbf','compensate'],
+    full:['hireflo','vellam','twin','dejabug','ledgerflow','sceneseek','inferops','onecatalog','pulsegate','glassbox','proctor','compensate']
+  };
+  const SAME=[['payment','payments','pay','upi','paypal','stripe','money'],['bank','banking','fintech'],['trading','trade','stock','stocks','quant','hft','exchange'],['ai','llm'],['crash','crashes','failure','failures','fail','fails','outage','down','break','breaks','dies'],['fast','speed','performance','performant','quick','latency'],['movie','movies','film','films','cinema','video','videos'],
+    ['health','healthcare','medical','medicine','hospital','doctor','clinical'],['map','maps','geospatial','gis'],['recommend','recommendation','recommender','recommendations','suggestions'],['hire','hiring','recruitment','recruiting','jobs','placement'],['secure','security','safety','safe','hack','hacker','hacking','dangerous','unsafe','harmful','attack'],['netflix','streaming','hotstar'],['k8s','kubernetes'],['infrastructure','infra','cloud'],['interpretability','explainability','explainable','interpretable','xai'],
+    ['database','databases','db','sql'],['postgres','postgresql'],['eval','evals','evaluation','evaluate','benchmark','benchmarking'],['bug','bugs','debug','debugging','debugger'],['agent','agents','agentic'],['ui','frontend','react','interface'],['vision','image','images','cv','camera'],['forecast','forecasting','predict','prediction'],['quantization','quantisation','quantized','int8','int4'],['blind','disability','disabled','accessibility','accessible','impaired'],['disaster','emergency','flood','floods','rescue'],['train','training','trained','finetune','finetuning'],['cpp','c++'],['go','golang'],['js','javascript','typescript','node'],['distributed','consensus'],['cost','cheap','cheaper'],['rag','retrieval'],['deploy','deployment','release','devops','mlops','llmops'],['voice','speech','audio'],['talk','chat','chatbot']];
+  const STOP=new Set('a an the and or of in on at to for from with without by is are was be been being it its this that these those i me my you your we our he she they them something anything some inside any show see want wanted like interested looking look can could would do does did how what when where which who why work works working project projects thing things built build building make makes made one ones really very more most about into using use uses used based related kind type stuff good best cool nice great system systems model models app apps application software tool tools code data real machine computing computer design development science scientific under handle handles skills experience engineer engineering developer'.split(' '));
+  const words=s=>(String(s).toLowerCase().replace(/c\+\+/g,'cpp').replace(/[’']/g,'').match(/[a-z0-9]+/g)||[]);
+  const stem=w=>w==='profiling'?w:w.length<5?w.replace(/(?<=[a-z]{3})s$/,''):w.replace(/(ies)$/,'y').replace(/(ations|ation|ings|ing|ers|er|ed|es|s|ment|ments)$/,'');
+  const group=new Map();SAME.forEach(g=>g.forEach(w=>words(w).forEach(x=>{const k=stem(x);group.set(k,(group.get(k)||[]).concat(g.flatMap(words).map(stem)));})));
+  const near=(a,b)=>{ /* one slip in a word of five letters or more, two from nine */
+    const max=a.length>=9?2:a.length>=5?1:0;if(!max||Math.abs(a.length-b.length)>max||a[0]!==b[0])return false;
+    let p=null,r=Array.from({length:b.length+1},(_,i)=>i);
+    for(let i=1;i<=a.length;i++){const q=[i];for(let j=1;j<=b.length;j++){q[j]=Math.min(r[j]+1,q[j-1]+1,r[j-1]+(a[i-1]!==b[j-1]));if(p&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])q[j]=Math.min(q[j],p[j-2]+1);}p=r;r=q;}
+    return r[b.length]<=max;};
+  /* docs: [{id,name,kind,stack:[...],text}] */
+  function index(docs){
+    const spell=new Map(); /* every word as written, so a typo is compared with real words, not stems */
+    const D=docs.map(d=>{
+      const f=new Map(),shown=new Map(),put=(text,w)=>words(text).forEach(x=>{const k=stem(x);if(!f.has(k)||f.get(k)<w)f.set(k,w);spell.set(x,k);});
+      const tags=(TAGS[d.id]||'').split(',').map(t=>t.trim()).filter(Boolean);
+      put(d.text||'',.28);put(d.kind||'',.9);tags.forEach(t=>{put(t,1);words(t).forEach(x=>{const k=stem(x);if(!shown.has(k))shown.set(k,t);});});(d.stack||[]).forEach(s=>{put(s,1);words(s).forEach(x=>shown.set(stem(x),s));});put(d.name,2);put(d.id,2);
+      return{id:d.id,name:d.name,f,shown,tags,phrases:new Set([...tags,...(d.stack||[]),d.name,d.kind||''].map(t=>words(t).map(stem).join(' ')))};
+    });
+    const df=new Map();D.forEach(d=>d.f.forEach((w,k)=>{if(w>.5)df.set(k,(df.get(k)||0)+1);}));
+    const vocab=[...new Set(D.flatMap(d=>[...d.f.keys()]))],N=D.length,idf=k=>Math.log(1+N/(1+(df.get(k)||0)));
+    return{D,vocab,spell,idf,strong:k=>df.has(k)};
+  }
+  function search(ix,query,role){
+    const order=ROLES[role]||ROLES.any,rank=id=>{const i=order.indexOf(id);return i<0?99:i;};
+    const all=words(query),whole=all.map(stem).join(' ');
+    let raw=all.filter(w=>!STOP.has(w));
+    if(!raw.length&&ix.D.some(d=>d.phrases.has(whole)))raw=all; /* "developer tools" is made of common words but still means something */
+    if(!raw.length){const q=all.join(' ').trim();return{list:order.slice(0,7).map(id=>({id,why:[]})),empty:true,vague:!!q};}
+    /* each typed word becomes itself, its close meanings, and if nobody has used it, its nearest spelling */
+    const terms=raw.map((w,i)=>{
+      const k=stem(w),o=new Map([[k,1]]);(group.get(k)||[]).forEach(s=>{if(!o.has(s))o.set(s,.72);});
+      const known=[...o.keys()].some(s=>ix.vocab.includes(s));
+      if(!known)ix.spell.forEach((v,x)=>{if(w.length>=4&&x.startsWith(w))o.set(v,.8);else if(near(w,x)){o.set(v,.7);(group.get(v)||[]).forEach(s=>{if(!o.has(s))o.set(s,.5);});}});
+      return{w,o,idf:0};
+    });
+    const phrase=whole;
+    terms.forEach(t=>{t.idf=Math.max(...[...t.o].map(([k,s])=>ix.vocab.includes(k)?ix.idf(k)*(ix.strong(k)?1:.8):0),0);});
+    const ask=terms.reduce((a,t)=>a+(t.idf||2.2),0),hits=[];
+    for(const d of ix.D){
+      let s=0,cover=0;const why=[];
+      for(const t of terms){let best=0,key='';t.o.forEach((m,k)=>{const v=(d.f.get(k)||0)*m;if(v>best){best=v;key=k;}});
+        if(best){s+=Math.min(best,1.4)*t.idf;cover+=(t.idf||2.2)*Math.min(1,best>=.5?1:best*1.4);if(best>=.5){const y=d.shown.get(key)||(d.name.toLowerCase().includes(key)?d.name:'');if(y&&!why.includes(y))why.push(y);}}}
+      if(!s)continue;
+      let bonus=0;d.phrases.forEach(p=>{if(p&&p.includes(' ')&&(' '+phrase+' ').includes(' '+p+' '))bonus=Math.max(bonus,.55);else if(p===phrase)bonus=Math.max(bonus,.35);});
+      const c=cover/ask,r=rank(d.id);
+      hits.push({id:d.id,c,s:s*c*(1+bonus)*(role&&role!=='any'&&r<99?1.22-.004*r:1)-.0001*r,why});
+    }
+    hits.sort((a,b)=>b.s-a.s);
+    const top=hits[0];
+    if(!top||top.c<.3||!top.why.length)return{list:[],none:true};
+    return{list:hits.filter(h=>h.why.length&&h.s>=top.s*.5&&h.c>=Math.max(.34,top.c*.62)).slice(0,12)};
+  }
+  return{index,search,ROLES};
+})();
+
 /* ---------- projects explorer: every project on a rail by category, one open at a time ---------- */
 (function(){
   "use strict";

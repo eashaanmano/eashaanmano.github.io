@@ -5752,6 +5752,52 @@ const CAST=(function(){
   return{index,search,ROLES};
 })();
 
+/* ---------- title-card art: a paint, a symbol and one thing to do for each project ---------- */
+const CAST_ART=(function(){
+  const c = (x, y, r) => `M${x - r} ${y}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0Z`;
+  const r = (x, y, w, h) => `M${x} ${y}h${w}v${h}h${-w}Z`;
+  const INK = '#141210', BONE = '#EFE6D2', ORANGE = '#D85A26';
+  const PAINT = { o: [ORANGE, INK, BONE], k: [INK, BONE, ORANGE], m: ['#2E4A5C', BONE, ORANGE], v: ['#5E5A3E', BONE, '#E9A34A'], c: ['#C27A1F', INK, BONE], b: ['#F7F1E4', INK, '#C24E1C'] };
+  const L = [
+    ['raftkv', 'Crash a server', 'o', c(20, 42, 11) + c(80, 42, 11) + c(31, 78, 11) + c(69, 78, 11) + 'M48 30v22L35 65l3 3 12-12 12 12 3-3-13-13V30Z', c(50, 22, 15)],
+    ['ledgerflow', 'Retry a payment', 'm', r(14, 20, 32, 62) + r(54, 20, 32, 62), r(20, 32, 20, 6) + r(20, 46, 20, 6) + r(60, 60, 20, 6) + r(60, 46, 20, 6)],
+    ['hireflo', 'Run placement day', 'b', c(32, 30, 12) + 'M12 84q0-36 20-36t20 36Z', r(58, 26, 30, 42) + 'M68 18h10v8h-10Z'],
+    ['compensate', 'Undo a failed trip', 'k', 'M22 46a30 30 0 1 1 8 30l9-9a18 18 0 1 0-5-21Z', 'M8 30l34 4-18 28Z'],
+    ['vellam', 'Flood a street', 'm', 'M0 66q12-12 25 0t25 0 25 0 25 0v34H0Z', 'M26 58V34L50 14l24 20v24q-12-8-24 0t-24 0Z'],
+    ['dejabug', 'Replay a bug', 'o', 'M50 24q20 0 20 30t-20 32-20-32 20-30ZM10 40l20 8v5l-20-7ZM10 72l20-10v6L12 78ZM90 40l-20 8v5l20-7ZM90 72L70 62v6l18 10Z', c(41, 42, 5) + c(59, 42, 5) + r(48, 50, 4, 32)],
+    ['twin', 'Find a co-builder', 'c', 'M46 10Q12 14 14 48t32 42Z', 'M54 10q34 4 32 38T54 90Z'],
+    ['pulsegate', 'Route a request', 'k', 'M12 88V40a38 30 0 0 1 76 0v48H72V44a22 20 0 0 0-44 0v44Z', 'M0 62h36l6-16 10 34 8-18h40v6H64l-12 26-10-34-3 8H0Z'],
+    ['orderbook', 'Match an order', 'b', r(50, 14, 38, 11) + r(50, 30, 26, 11) + r(50, 46, 14, 11), r(36, 46, 14, 11) + r(24, 62, 26, 11) + r(12, 78, 38, 11)],
+    ['switchyard', 'Route 90 prompts', 'v', 'M44 94V60L16 20l10-7 24 34 24-34 10 7-28 40v34Z', c(21, 15, 11)],
+    ['tinyinfer', 'Draw a digit', 'o', r(24, 24, 52, 52) + [30, 46, 62].map(x => r(x, 10, 8, 14) + r(x, 76, 8, 14) + r(10, x, 14, 8) + r(76, x, 14, 8)).join(''), r(38, 38, 24, 24)],
+    ['faultline', 'Repair a model', 'k', 'M10 14h34L34 44l14 14-12 28H10ZM56 14h34v72H48l12-32-14-12Z', 'M48 8h6L42 42l14 14-14 38h-6l12-36-14-14Z'],
+    ['fuzznum', 'Hunt a rounding bug', 'm', 'M12 52l12-4 12 26L52 16h38v9H59L42 90h-9L19 58l-7 2Z', c(72, 62, 14)],
+    ['servesim', 'Schedule prompts', 'c', r(10, 18, 50, 13) + r(24, 37, 62, 13) + r(10, 56, 34, 13) + r(36, 75, 44, 13), r(64, 18, 24, 13) + r(50, 56, 38, 13)],
+    ['inferops', 'Gate a release', 'b', 'M50 10l36 14v26q0 28-36 42Q14 78 14 50V24Z', 'M30 48l9-9 9 10 20-22 9 9-29 32Z'],
+    ['ratchet', 'Judge a merge', 'm', 'M50 12l10 14 17-3-3 17 14 10-14 10 3 17-17-3-10 14-10-14-17 3 3-17-14-10 14-10-3-17 17 3Z', c(50, 50, 13)],
+    ['glassbox', 'Follow a token', 'k', 'M50 8l38 20v44L50 92 12 72V28Zm0 11L22 34v32l28 15 28-15V34Z', c(50, 50, 13)],
+    ['memshard', 'Swap its memory', 'o', 'M12 16h36v30L12 62ZM54 54l34-14v46H54Z', 'M54 16h34v16L54 46ZM12 70l36-16v32H12Z'],
+    ['tracelm', 'Make it forget', 'b', r(20, 10, 60, 14) + r(20, 30, 60, 10) + r(20, 66, 60, 10) + r(20, 82, 36, 8), 'M14 48l74-6 1 14-74 6Z'],
+    ['issuebench', 'Replay a decision', 'c', 'M10 26h80v16a9 9 0 0 0 0 18v16H10V60a9 9 0 0 0 0-18Z', r(34, 36, 32, 7) + r(34, 48, 32, 7) + r(34, 60, 18, 7)],
+    ['formica', 'Break a service', 'v', c(50, 20, 10) + c(50, 42, 9) + 'M50 52q17 4 17 22T50 92 33 74t17-22ZM12 24l30 14v5L10 30ZM88 24L58 38v5l32-13ZM10 50h32v5H10ZM58 50h32v5H58ZM12 84l20-20 4 4-20 20ZM88 84L68 64l-4 4 20 20Z', c(50, 74, 8)],
+    ['neuroforge', 'Train a specialist', 'o', 'M10 46h66q12 0 14-8v20q-14 8-26 8v10h12v12H26V76h12V66Q14 64 10 46Z', 'M40 8l34 14-6 15-34-14Z'],
+    ['sceneseek', 'Find a moment', 'm', 'M10 40h80v48H10ZM8 30l78-16 3 11L11 41Z', 'M40 52l26 13-26 13Z'],
+    ['proctor', 'Stop an attack', 'k', 'M4 50Q50 2 96 50 50 98 4 50Z', c(50, 50, 17)],
+    ['hybridsearch', 'Search the index', 'c', c(40, 40, 29) + 'M58 66l9-9 26 26-9 9Z', c(40, 40, 16)],
+    ['mutiny', 'Catch a mutant', 'b', r(22, 8, 8, 84) + 'M30 12h56L72 32l14 20H30Z', c(50, 32, 9)],
+    ['safemind', 'Set the threshold', 'm', 'M10 16h80v52H46L26 88V68H10Z', 'M50 58L32 40q0-14 11-12l7 6 7-6q11-2 11 12Z'],
+    ['scene', 'Describe a scene', 'o', 'M28 6h44v88H28Z', r(34, 16, 32, 60) + 'M78 34q12 16 0 32l-4-4q8-12 0-24ZM22 34q-12 16 0 32l4-4q-8-12 0-24Z'],
+    ['onecatalog', 'Match two films', 'v', 'M36 20a30 30 0 1 0 0 60q-16-30 0-60Z', 'M64 20a30 30 0 1 1 0 60q16-30 0-60ZM50 22q24 28 0 56-24-28 0-56Z'],
+    ['mmsegnet', 'Mix the scans', 'k', 'M47 12Q14 10 12 46t35 42ZM53 12q33-2 35 34T53 88Z', 'M62 34l16 6-2 18-16 4-8-14Z'],
+    ['rbf', 'Forecast the load', 'c', 'M6 88Q22 88 30 50t20-38 20 38 24 38Z', 'M46 30l14 0-6 18h12L42 82l6-26H36Z'],
+    ['axiomshift', 'Find the rule', 'b', 'M50 8L92 84H8Z', 'M50 40l20 36H30Z']
+  ];
+  const art={};L.forEach(([id,act,p,a,b])=>{art[id]={act,bg:PAINT[p][0],fg:PAINT[p][1],ac:PAINT[p][2],a,b};});
+  const spare=['m','c','v','b','o','k'];
+  /* a project the sync adds has no drawing of its own, so it gets a branch and the next paint */
+  return(id,i)=>{const p=PAINT[spare[i%spare.length]];return art[id]||{act:'Read about it',bg:p[0],fg:p[1],ac:p[2],a:c(28,22,13)+c(28,78,13)+r(24,30,8,42),b:c(74,40,13)+'M32 66q0-22 34-22v8q-26 0-26 14Z'};};
+})();
+
 /* ---------- projects explorer: every project on a rail by category, one open at a time ---------- */
 (function(){
   "use strict";

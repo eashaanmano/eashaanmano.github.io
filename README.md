@@ -10,7 +10,7 @@ A single hand-written HTML file: no framework, no build step, no trackers, fonts
 - **Research** — the list, the dot map and the preview sheet follow each other
 - **Toolkit** — search the list, or select an underlined tool to see where it was used
 - **Strum a raga** — eight strings tuned to Mohanam, Hamsadhwani, Kalyani or Hindolam, synthesised in the browser
-- **Projects explorer** — thirty-two projects across four categories. Each has an interactive demo, a short walkthrough and a feature list.
+- **Projects** — finish the sentence “I’m interested in … and I want to see …” and the title cards change to the projects that match. Open one to try its demo; thirty-two projects each have one. **List all** shows the plain index.
 - **RaftKV** — a live 5-node Raft cluster; crash the leader and watch a new one get elected
 - **LedgerFlow** — a double-entry ledger that refuses to double-charge, with webhook retries and a dead-letter queue
 - **HireFlo** — mark a student absent or let an interview overrun, then replan the schedule
@@ -62,7 +62,9 @@ A GitHub Action ([`.github/workflows/sync.yml`](.github/workflows/sync.yml)) run
 
 **Adding a certification.** Open [New issue → Add a certification](https://github.com/eashaanmano/eashaanmano.github.io/issues/new?template=cert.yml) and fill in the name, issuer and year. Paste the credential link if there is one (Coursera: *Share certificate* gives a `coursera.org/verify/…` link), or drag the certificate PDF or image from your computer into the file box, and GitHub uploads it. Anything dragged into an issue here is public. A few minutes after submitting, the certificate appears in the Certifications list, linked to the credential or the file. A plain issue titled `#cert Name – Issuer – 2026` works too. Close it as *not planned*, or label it `hide`, to take it down.
 
-**Adding a project.** Give the repo the `portfolio` topic. It shows up in the explorer on the next run. Pin a category with `portfolio-systems`, `portfolio-perf`, `portfolio-llm` or `portfolio-ml`. Demos are written by hand in `index.html`. For projects listed under `known` in [`scripts/sync/config.mjs`](scripts/sync/config.mjs), the sync preserves the page copy and can append one feature from a recent change.
+**Adding a project.** Give the repo the `portfolio` topic. It shows up among the titles on the next run, with a stand-in symbol until one is drawn in `CAST_ART`. Pin a category with `portfolio-systems`, `portfolio-perf`, `portfolio-llm` or `portfolio-ml`. Demos are written by hand in `index.html`. For projects listed under `known` in [`scripts/sync/config.mjs`](scripts/sync/config.mjs), the sync preserves the page copy and can append one feature from a recent change.
+
+**The project search.** Each project has a line of keywords in `TAGS`, inside `index.html`. Keep them true to the project, because the title card shows which one matched. Its README text is searched too, at a lower weight. After a change, run `node scripts/search/test.mjs`.
 
 **The model.** The model drafts a short description, a walkthrough and a feature list for each new project. Each feature needs a matching source excerpt that includes any numbers in the claim. For hand-written entries, only changes after `projectCopyThrough` qualify. Update that date after reviewing all entries together. Without a model, the job uses the repo description or README. Configure one or more providers using repository secrets. The job tries them in the order below.
 

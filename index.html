@@ -716,6 +716,242 @@ body[data-lens="sys"] .job li:not([data-t~="sys"]),body[data-lens="ml"] .job li:
   #policies button{padding:5px 6px;line-height:1.06}
 }
 
+/* ---------- demos for the newer projects: shared pieces first ---------- */
+.nx{display:grid;grid-template-columns:minmax(0,1fr);gap:18px 22px;align-items:start}
+@container stage (min-width:700px){.nx.two{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.nx.even{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nx>*{min-width:0}
+.demo .seg button{min-height:44px}
+.demo h5:not(:first-child){margin-top:18px}
+.nx-table{width:100%;border-collapse:collapse;font-size:.9rem;font-variant-numeric:tabular-nums}
+.nx-table th{font:400 1.1rem/1.15 var(--f-title);text-transform:uppercase;letter-spacing:.05em;text-align:left}
+.nx-table thead th{border-bottom:2px solid var(--fg);vertical-align:bottom}
+.nx-table :is(th,td){padding:8px 8px 7px 0;border-bottom:1px solid var(--line)}
+.nx-table :is(th,td):not(:first-child){text-align:right;padding-right:0;padding-left:8px}
+.nx-table td{white-space:nowrap}
+.nx-table tr.on th[scope=row]{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:.2em}
+.nx-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:0;border-top:2px solid var(--fg)}
+.nx-facts div{padding:8px 10px 6px 0;border-bottom:1px solid var(--line);min-width:0}
+.nx-facts dt{font-size:.82rem;color:var(--fg-2)}
+.nx-facts dd{margin:2px 0 0;font-family:var(--f-title);font-size:1.5rem;line-height:1.05;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.demo .bad{color:var(--down)}
+.nx-log{list-style:none;margin:10px 0 0;padding:0;font-family:var(--f-data);font-size:.76rem;line-height:1.5}
+.nx-log li{padding:3px 0;border-bottom:1px solid var(--line)}
+.nx-in{border:2px solid var(--fg);color:var(--fg);background:var(--ground);font:500 1rem/1.5 var(--f-text);width:100%;padding:9px 12px;border-radius:0}
+.nx-try{display:flex;gap:4px 14px;flex-wrap:wrap;margin:6px 0 12px}
+.nx-try button{background:none;border:0;color:var(--accent);cursor:pointer;font-weight:600;font-size:.87rem;text-decoration:underline;text-underline-offset:.22em;padding:6px 0;min-height:36px;text-align:left}
+.demo .length-control b{font:400 .82rem/1 var(--f-data)}
+#proj-list :is(.nx-svg){display:block;width:100%;height:auto;touch-action:manipulation}
+
+/* Compensate */
+.cp-side{border:2px solid var(--fg);background:var(--ground);padding:12px 12px 10px;min-height:100%}
+.cp-side ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-content:end;min-height:134px}
+.cp-side .down{align-content:start;min-height:134px}
+.cp-side p.ln2{display:flex;justify-content:space-between;gap:8px;font:400 .98rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.07em;border-top:4px solid var(--orange);margin:10px 0 8px;padding-top:7px;color:var(--fg-2)}
+.cp-side p.cap{font:400 .98rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.07em;color:var(--fg-2);margin-bottom:8px}
+.cp-side ul li{border:2px solid var(--fg);background:var(--fg);color:var(--ground);padding:7px 9px 6px;line-height:1.2;min-height:62px;display:grid;align-content:center}
+.cp-side ul li b{font:400 1.22rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.03em}
+.cp-side ul li span{font-size:.74rem;opacity:.8}
+.cp-side ul li i{font-style:normal;font-size:.8rem;font-weight:650}
+.cp-side .down li{background:transparent;color:var(--fg)}
+.cp-side ul li:is(.wait,.held){background:transparent;color:var(--fg);border-style:dashed}
+.cp-side ul li.busy{background:var(--orange);color:var(--ink);border-color:var(--ink)}
+.cp-side ul li.fee i{color:var(--down)}
+.cp-side ol{min-height:126px}
+.cp-sum{font-weight:650;font-size:.94rem;line-height:1.4;margin-top:8px;min-height:2.8em}
+
+/* Vellam */
+#vl-map line.dry{stroke:var(--fg);stroke-width:2;opacity:.45}
+#vl-map line.wet{stroke:var(--c1);stroke-width:13;stroke-linecap:round;opacity:.5}
+#vl-map .spot{cursor:pointer;outline:none}
+#vl-map .spot circle{fill:var(--sheet);stroke:var(--fg);stroke-width:1.5}
+#vl-map .spot.wet circle{fill:var(--c1);stroke:none}
+#vl-map .spot:hover circle{stroke:var(--orange);stroke-width:4}
+#vl-map .spot:focus-visible circle{stroke:var(--orange);stroke-width:5}
+#vl-map :is(.r0,.r1){fill:none;stroke-width:4;stroke-linejoin:round;pointer-events:none}
+#vl-map .r0{stroke:var(--c2)}
+#vl-map .r1{stroke:var(--fg);stroke-dasharray:8 5}
+#vl-map :is(.home,.inc,.veh,text){pointer-events:none}
+#vl-map text{font:400 17px/1 var(--f-title);text-anchor:middle;fill:var(--fg);text-transform:uppercase}
+#vl-map .home{fill:var(--sheet);stroke:var(--fg);stroke-width:2}
+#vl-map .inc{fill:var(--sheet);stroke:var(--fg);stroke-width:2}
+#vl-map :is(.p1,.p2){fill:var(--fg)}
+#vl-map text.hot{fill:var(--ground)}
+#vl-map .veh rect{fill:var(--c2);stroke:var(--fg);stroke-width:1.5}
+#vl-map .veh text{fill:#141210}
+#vl-map .veh.v1 rect{fill:#EFE6D2}
+.vl-who{list-style:none;margin:0;padding:0;font-size:.86rem;line-height:1.35}
+.vl-who li{display:grid;grid-template-columns:1.4em 1fr auto;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
+.vl-who b{font:400 1.15rem/1 var(--f-title)}
+.vl-who span:last-child{color:var(--fg-2);white-space:nowrap}
+
+/* DejaBug */
+.dj-time{border-top:2px solid var(--fg);min-height:178px}
+.dj-empty{padding:16px 0;font-size:.92rem;color:var(--fg-2)}
+.dj-lane{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:2px 10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.dj-lane b{font:400 1.08rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.05em;grid-row:1/3}
+.dj-lane span{position:relative;height:12px;background:var(--line)}
+.dj-lane i{position:absolute;top:0;bottom:0;background:var(--c1)}
+.dj-lane i.c{background:var(--fg)}.dj-lane i.q{background:var(--c2)}.dj-lane i.bad{background:var(--down)}
+.dj-lane small{font:400 .74rem/1.35 var(--f-data);overflow-wrap:anywhere}
+.dj-code{display:block;background:var(--midnight);color:var(--bone);padding:12px 14px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}
+.demo code.dj-code{font-size:.8rem}
+.nx-out{margin:14px 0 0;font-size:.95rem;line-height:1.45;min-height:5.2em;overflow-wrap:anywhere}
+.nx-out b{display:block;font:400 1.7rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.03em;margin-bottom:5px}
+
+/* Twin */
+.tw-chips{display:flex;flex-wrap:wrap;gap:6px}
+.demo .tw-chips .btn{font-size:1rem;min-height:44px;padding:.45em .7em .35em}
+.tw-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg);min-height:290px}
+.tw-list li{padding:11px 0 12px;border-bottom:1px solid var(--line)}
+.tw-h{display:flex;align-items:baseline;gap:10px}
+.tw-h b{font:400 1.6rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.02em}
+.tw-h span{font-size:.84rem;color:var(--fg-2)}
+.tw-h i{margin-left:auto;font:400 .82rem/1 var(--f-data)}
+.tw-list p{font-size:.92rem;line-height:1.4;margin:5px 0 8px}
+.tw-bar{display:flex;height:10px;background:var(--line)}
+.tw-bar .k0,.tw-key .k0{background:var(--orange)}.tw-bar .k1,.tw-key .k1{background:var(--c1)}.tw-bar .k2,.tw-key .k2{background:var(--ochre)}.tw-bar .k3,.tw-key .k3{background:var(--fg)}
+.tw-key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.8rem;color:var(--fg-2);margin-top:10px}
+.tw-key i{display:inline-block;width:10px;height:10px;margin-right:6px}
+.tw-skills{list-style:none;margin:0 0 4px;padding:0;font-size:.92rem}
+.tw-skills li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
+.tw-skills .self{color:var(--fg-2)}
+
+/* Switchyard */
+.sy-tier{border-top:2px solid var(--fg);padding:10px 0 12px;display:grid;grid-template-columns:4em minmax(0,1fr);gap:10px;align-items:center}
+.sy-tier b{font:400 1.7rem/1 var(--f-title);letter-spacing:.03em}
+.sy-tier.off{opacity:.4;text-decoration:line-through}
+.sy-slots{display:flex;gap:5px;flex-wrap:wrap}
+.sy-slots i{width:28px;height:28px;border:2px solid var(--fg)}
+.sy-slots i.q{border-style:dashed;width:20px;height:28px}
+.sy-slots i.easy{background:var(--c1)}.sy-slots i.hard{background:var(--orange)}
+.sy-key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.82rem;color:var(--fg-2)}
+.sy-key i{display:inline-block;width:11px;height:11px;margin-right:6px;border:1px solid var(--fg)}
+.sy-key .easy{background:var(--c1)}.sy-key .hard{background:var(--orange)}.sy-key .q{border:1.5px dashed var(--fg)}
+#sy-log{min-height:104px}
+
+/* Faultline */
+.fl-ops{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;grid-auto-flow:row}
+@container stage (min-width:440px){.fl-ops{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px}}
+.fl-ops button{display:grid;grid-template-columns:5.6em minmax(0,1fr) 3.2em;gap:8px;align-items:center;min-height:40px;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;padding:0 4px;text-align:left}
+.fl-ops b{font:400 1.12rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.04em}
+.fl-ops span{height:14px;background:var(--line);position:relative}
+.fl-ops i{position:absolute;inset:0 auto 0 0;background:var(--c2);transition:width .2s steps(4)}
+.fl-ops small{font:400 .76rem/1 var(--f-data);text-align:right}
+.fl-ops button[aria-pressed=true]{background:var(--fg);color:var(--ground)}
+.fl-ops button[aria-pressed=true] i{background:var(--c1)}
+.fl-ops button:hover:not([aria-pressed=true]){background:color-mix(in srgb,var(--fg) 8%,transparent)}
+.fl-p div{display:grid;grid-template-columns:8em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:.9rem;padding:3px 0}
+.fl-p b{font-weight:500}
+.fl-p .first b{font-weight:750}
+.fl-p span{height:14px;background:var(--line);position:relative}
+.fl-p i{position:absolute;inset:0 auto 0 0;background:var(--c1)}
+.fl-p .wrong{color:var(--down)}.fl-p .wrong i{background:var(--down)}
+.fl-p small{font:400 .76rem/1 var(--f-data);text-align:right}
+
+/* FuzzNum */
+#fz-plot{display:block;width:100%;height:210px;border-top:2px solid var(--fg);border-bottom:2px solid var(--fg);margin-top:12px}
+#fz-targets button{text-transform:none;font:500 .84rem/1 var(--f-data);letter-spacing:0}
+.fz-facts dd{font:600 .84rem/1.35 var(--f-data)}
+
+/* InferOps */
+.io-row{display:grid;grid-template-columns:8.6em minmax(0,1fr) 4.6em 6.4em;gap:4px 12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.io-row b{font-weight:600}
+.io-row small{font:400 .8rem/1 var(--f-data);text-align:right}
+.io-row strong{font:400 1.05rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.06em;text-align:right}
+.io-axis{position:relative;height:26px;background:color-mix(in srgb,var(--line) 45%,transparent)}
+.io-axis em{position:absolute;top:0;bottom:0;border-left:1px solid var(--fg)}
+.io-axis .lim{border-left:2px dashed var(--c2)}.io-axis .lim.c{border-left:2px solid var(--down)}
+.io-axis i{position:absolute;top:8px;height:10px;background:var(--c1)}.io-axis i.bad{background:var(--down)}
+.io-axis u{position:absolute;top:4px;height:18px;width:3px;margin-left:-1px;background:var(--fg)}
+@container stage (max-width:560px){.io-row{grid-template-columns:minmax(0,1fr) auto auto}.io-axis{grid-column:1/-1;grid-row:2}}
+.io-top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;border-top:2px solid var(--fg);border-bottom:2px solid var(--fg);padding:10px 0 8px;margin-top:12px}
+.io-v{font:400 3.2rem/.95 var(--f-title);text-transform:uppercase;letter-spacing:.02em}
+.io-v.l1{color:var(--c2)}.io-v.l2{color:var(--down)}
+.io-top .length-control{flex:1 1 260px;max-width:380px}
+
+/* SceneSeek */
+.sk-strip{position:relative;display:flex;gap:2px;border:2px solid var(--fg);background:var(--fg);margin:0 0 14px}
+.sk-strip button{border:0;padding:0;background:var(--ink);cursor:pointer;min-width:0;height:46px;overflow:hidden;opacity:.62}
+.sk-strip button svg{height:100%;width:auto;display:block;margin:0 auto;min-width:100%}
+.sk-strip button:is([aria-pressed=true],:hover){opacity:1}
+.sk-strip #sk-head{position:absolute;top:-7px;bottom:-7px;width:4px;background:var(--orange);outline:1px solid var(--ink);transition:left .25s steps(5);pointer-events:none}
+.sk-screen{border:2px solid var(--fg);background:var(--ink)}
+.sk-screen svg{display:block;width:100%;height:auto}
+.sk-cap{padding:9px 0 0;font-size:.93rem;line-height:1.45;min-height:4.4em}
+.sk-cap b{font:400 1.2rem/1 var(--f-title)}
+.sk-cap span{display:block;color:var(--fg-2);font-size:.84rem}
+.sk-hits{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
+.sk-hits button{display:grid;grid-template-columns:72px minmax(0,1fr);gap:11px;align-items:center;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:7px 0;cursor:pointer}
+.sk-hits button:hover{background:color-mix(in srgb,var(--fg) 7%,transparent)}
+.sk-hits svg{width:72px;display:block}
+.sk-hits b{font:400 1.14rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.04em;display:block}
+.sk-hits small{font-size:.82rem;color:var(--fg-2)}
+.sk-hits em{display:flex;height:7px;margin-top:4px;background:var(--line)}
+.sk-hits .visual,.sk-key .visual{background:var(--orange)}.sk-hits .dialogue,.sk-key .dialogue{background:var(--c1)}.sk-hits .sound,.sk-key .sound{background:var(--ochre)}
+.sk-hits .no{opacity:.6}.sk-hits .no b{text-decoration:line-through}
+
+/* TraceLM */
+.tl-doc{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
+.tl-doc li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:9px 0 10px 12px;border-bottom:1px solid var(--line);border-left:8px solid var(--tc)}
+.tl-doc .c0{--tc:var(--c2)}.tl-doc .c1{--tc:var(--c1)}.tl-doc .c2{--tc:var(--p-cc)}.tl-doc .c3{--tc:var(--fg-2)}
+.tl-doc p{font-size:.92rem;line-height:1.45}
+.tl-doc p span{opacity:.38}.tl-doc p span.read{opacity:1}
+.tl-doc .gone p{text-decoration:line-through;opacity:.5}
+.tl-doc .src p{font-weight:650}
+.tl-share{grid-column:1/-1;height:7px;background:var(--line)}
+.tl-share i{display:block;height:100%;width:0;background:var(--tc)}
+.demo .tl-doc .btn{grid-row:1;grid-column:2;font-size:1rem;min-height:44px;padding:.4em .7em .3em;min-width:5.4em}
+#tl-grid{width:100%;max-width:300px;aspect-ratio:1;display:block;border:2px solid var(--fg);background:var(--ground)}
+.tl-a{font:400 2.5rem/1 var(--f-title);margin:6px 0 2px;min-height:1em}
+
+/* NeuroForge */
+.nf-log{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg);min-height:196px}
+.nf-log li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid var(--line);font-size:.88rem;line-height:1.35}
+.nf-log span{font-family:var(--f-data);font-size:.78rem}
+.nf-log b{font-weight:650}
+
+/* Formica: the farm is a field sheet, like the Raft cluster */
+#demo-formica{background:var(--orange) var(--grain);color:var(--ink);border:0;--fg:#141210;--fg-2:#141210;--line:rgba(20,18,16,.28);--down:#141210;--ground:#EFE6D2}
+#demo-formica .demo-head{border-bottom:2px solid var(--ink)}
+#fm-farm{overflow:visible;max-width:540px;margin:0 auto}
+#fm-farm line{stroke:var(--ink);stroke-width:5;opacity:.32}
+#fm-farm .room{cursor:pointer;outline:none}
+#fm-farm .body{fill:var(--bone);stroke:var(--ink);stroke-width:2}
+#fm-farm .halo{fill:none;stroke:none}
+#fm-farm .broken .body{stroke-dasharray:6 4;stroke-width:3}
+#fm-farm .pick .halo{stroke:var(--bone);stroke-width:5}
+#fm-farm .room:hover .body{stroke-width:4}
+#fm-farm .room:focus-visible .halo{stroke:var(--ink);stroke-width:3}
+#fm-farm text{font:400 15px/1 var(--f-title);letter-spacing:.03em;text-anchor:middle;text-transform:uppercase;fill:var(--ink);pointer-events:none}
+#fm-farm .hot text{fill:var(--bone)}
+#fm-farm circle{fill:var(--ink);stroke:var(--orange);stroke-width:1;pointer-events:none;transition:transform .4s steps(5)}
+.fm-board{list-style:none;margin:0 0 14px;padding:0;border-top:2px solid var(--ink)}
+.fm-board li{display:grid;grid-template-columns:5.6em minmax(0,1fr) 2.6em;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.fm-board b{font:400 1.15rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.04em}
+.fm-board span{height:12px;background:var(--line)}
+.fm-board i{display:block;height:100%;background:var(--ink)}
+.fm-board small{font:400 .78rem/1 var(--f-data);text-align:right}
+#demo-formica .btn[aria-pressed=true]{background:var(--ink);color:var(--bone)}
+
+/* OneCatalog */
+.oc-list{display:grid;gap:0;border-top:2px solid var(--fg)}
+.oc-list button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 10px;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;padding:8px 8px 7px;min-height:50px}
+.oc-list b{font:400 1.14rem/1.05 var(--f-title);letter-spacing:.03em;text-transform:uppercase}
+.oc-list span{grid-row:2;font-size:.82rem;color:var(--fg-2)}
+.oc-list i{grid-column:2;grid-row:1/3;align-self:center;font:400 .95rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.06em}
+.oc-list button[aria-pressed=true]{background:var(--fg);color:var(--ground)}
+.oc-list button[aria-pressed=true] span{color:inherit;opacity:.8}
+.oc-list button:hover:not([aria-pressed=true]){background:color-mix(in srgb,var(--fg) 8%,transparent)}
+.oc-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-bottom:12px}
+.oc-pair>div{background:var(--midnight);color:var(--bone);padding:12px;display:grid;gap:3px;align-content:start;font-size:.84rem;line-height:1.35}
+.oc-pair>div+div{background:var(--ink)}
+.oc-pair b{font:400 1.5rem/1 var(--f-title);text-transform:uppercase;letter-spacing:.02em;overflow-wrap:anywhere}
+.oc-pair em{font-style:normal;font-weight:650;margin-top:4px}
+.oc-recs{list-style:none;margin:0;padding:0;font-size:.88rem}
+.oc-recs li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--line)}
+.oc-recs span{color:var(--fg-2)}
+.nx-facts.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+
 /* ledger */
 .lg-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1.15fr);gap:20px}
 @media (max-width:960px){.lg-grid{grid-template-columns:minmax(0,1fr)}}
@@ -1705,7 +1941,7 @@ html.iris-wipe::view-transition-new(root){animation:iris .62s cubic-bezier(.7,0,
       <div class="xp" id="xp">
         <nav class="xp-rail" id="xp-rail" aria-label="All projects" hidden>
           <button type="button" class="xp-toggle" id="xp-toggle" aria-expanded="false" aria-controls="xp-groups"><span>Showing</span><b id="xp-cur">RaftKV</b><span class="xp-all">All projects</span></button>
-          <div class="xp-top"><b id="xp-count">19 projects</b><span id="xp-cats">4 categories</span></div>
+          <div class="xp-top"><b id="xp-count">32 projects</b><span id="xp-cats">4 categories</span></div>
           <div class="xp-groups" id="xp-groups"></div>
         </nav>
         <div class="xp-stage projects" id="proj-list">
@@ -2478,6 +2714,360 @@ html.iris-wipe::view-transition-new(root){animation:iris .62s cubic-bezier(.7,0,
             </ul>
           </div>
         </article>
+
+        <article class="proj" data-t="sys ml" data-o="3.1" data-cat="systems" id="compensate" data-kind="Undo for AI agents’ real-world actions" data-brief="Nothing left unaccounted for in 330 failed runs">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>Compensate</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Go</li><li>PostgreSQL</li><li>MCP</li><li>React</li><li>TypeScript</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-compensate">
+            <div class="demo-head"><h4>The trip that fails halfway</h4><p>The same agent books the same trip twice and the last step fails. Add some bad luck first.</p></div>
+            <div class="demo-ctrl"><button class="btn primary" type="button" id="cp-run">Run the trip</button><button class="btn" type="button" id="cp-quiet" aria-pressed="true">Hotel never answers</button><button class="btn" type="button" id="cp-liar" aria-pressed="false">Refund lies</button><button class="btn" type="button" id="cp-crash" aria-pressed="false">Kill the undo worker</button><button class="btn" type="button" id="cp-fee" aria-pressed="false">Late cancellation fee</button></div><div class="nx even" style="margin-top:16px"><div class="cp-side"><h5>The agent alone</h5><p class="cap">Exists in the world</p><ul id="cp-up-alone"></ul><p class="ln2"><span>Gone</span></p><ul class="down" id="cp-down-alone"></ul><p class="cp-sum" id="cp-sum-alone" role="status"></p><ol class="nx-log" id="cp-log-alone"></ol></div><div class="cp-side"><h5>Through Compensate</h5><p class="cap">Exists in the world</p><ul id="cp-up-guard"></ul><p class="ln2"><span>Gone</span></p><ul class="down" id="cp-down-guard"></ul><p class="cp-sum" id="cp-sum-guard" role="status"></p><ol class="nx-log" id="cp-log-guard"></ol></div></div><p class="demo-foot">Invented airline, hotel and bank. The states and the legal moves between them come from the project’s state table.</p>
+          </div>
+          <div class="project-readme" id="readme-compensate">
+            <h4>README.md</h4>
+            <p class="desc">Compensate sits between an AI agent and its tools, takes back what the agent did when a task fails, and proves that it’s gone.</p>
+            <p class="workflow">Writes every action down before sending it, rolls back in reverse order, then reads the other system again to check each undo.</p>
+            <ul>
+              <li>Treats a timeout as unknown and goes looking, so a booking that never answered isn’t forgotten.</li>
+              <li>Holds emails until the agent commits, and asks a person before anything that can’t be undone.</li>
+              <li>Tests each undo rule against a practice copy of the service before relying on it.</li>
+              <li>Reports what stays behind, such as a cancellation fee, instead of claiming a clean result.</li>
+              <li>Left nothing unaccounted for across 330 runs with injected faults. The agent alone left 1,272 orphaned effects, and a careful hand-written undo left 468.</li>
+              <li>That costs about 7 ms per write at the median, and it asks a person for help more often than the hand-written version.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="sys ml" data-o="3.2" data-cat="systems" id="vellam" data-kind="Flood-response training for Chennai" data-brief="18 minutes less waiting than nearest-unit dispatch in simulation">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>Vellam</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>FastAPI</li><li>PostGIS</li><li>OR-Tools</li><li>React</li><li>MapLibre</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-vellam">
+            <div class="demo-head"><h4>Who goes where?</h4><p>Click a crossing to flood it or dry it out. Trucks need dry streets; the boat goes anywhere, slowly.</p></div>
+            <div id="vl-mode" class="seg small" role="group" aria-label="Dispatch rule"><button type="button" aria-pressed="true">Vellam’s plan</button><button type="button" aria-pressed="false">Nearest unit</button></div><div class="nx two"><svg class="nx-svg" id="vl-map" viewBox="0 0 482 292" role="group" aria-label="Street grid. Activate a crossing to flood it or dry it out."></svg><div><ul class="vl-who" aria-label="People waiting"><li><b>A</b><span>3 people, paati can’t walk</span><span>Priority 1</span></li><li><b>D</b><span>2 people, needs insulin</span><span>Priority 1</span></li><li><b>B</b><span>5 people, water at the door</span><span>Priority 2</span></li><li><b>C</b><span>4 people, ground floor wet</span><span>Priority 3</span></li><li><b>E</b><span>6 people, asking for a lift</span><span>Priority 4</span></li></ul></div></div><div style="margin-top:14px"><table class="nx-table" id="vl-table" aria-label="Both rules on this flood"><thead><tr><th scope="col">On this flood</th><th scope="col">Urgent wait</th><th scope="col">Last pickup</th><th scope="col">Left waiting</th></tr></thead><tbody></tbody></table></div><p class="sim-note" id="vl-note" role="status"></p><div class="demo-ctrl"><button class="btn primary" type="button" id="vl-go">Approve the plan</button><button class="btn" type="button" id="vl-plan">Replan</button><button class="btn ghost" type="button" id="vl-reset">Reset the flood</button></div><p class="demo-foot">A made-up grid, small enough to check every plan. The real one runs on 3,601 km of Chennai streets and uses OR-Tools. S and H are shelters. For training only: in an emergency in India, call 112.</p>
+          </div>
+          <div class="project-readme" id="readme-vellam">
+            <h4>README.md</h4>
+            <p class="desc">Vellam (Tamil for flood) is a control room where disaster teams practise a flood response on Chennai’s real streets.</p>
+            <p class="workflow">Reads messages in Tamil, English and Tanglish, sends unclear ones to a person, proposes who goes where and waits for approval.</p>
+            <ul>
+              <li>The language model only pulls out facts and must quote the words behind each one. It has no say in priority, routes or vehicles.</li>
+              <li>The planner proposes, and separate code checks every road, load and shelter before anyone sees the plan.</li>
+              <li>Stops an approval if the water has risen since the plan was made.</li>
+              <li>Crews get a phone app in Tamil or English that works offline and catches up later.</li>
+              <li>Urgent cases waited a median of 24 minutes against 43 for nearest-unit dispatch, over 120 held-out simulated floods. In light floods there was little difference.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="sys" data-o="3.3" data-cat="systems" id="dejabug" data-kind="Flight recorder for web apps">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>DejaBug</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>TypeScript</li><li>Express</li><li>PostgreSQL</li><li>Redis</li><li>React</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-dejabug">
+            <div class="demo-head"><h4>Record it once, replay it anywhere</h4><p>Break a small shop, then replay the exact failure without its database and turn it into a test.</p></div>
+            <div id="dj-bugs" class="seg small" role="group" aria-label="Planted bug"><button type="button" aria-pressed="true">Wrong total</button><button type="button" aria-pressed="false">Empty cart</button><button type="button" aria-pressed="false">Expired coupon</button></div><div class="nx two"><div><h5>What was recorded</h5><div class="dj-time" id="dj-time"></div></div><div><h5><span>The handler’s code right now</span></h5><code class="dj-code" id="dj-code"></code><p class="nx-out" id="dj-out" role="status"></p></div></div><div class="demo-ctrl"><button class="btn primary" type="button" id="dj-break">Be the unlucky visitor</button><button class="btn" type="button" id="dj-replay">Replay the recording</button><button class="btn" type="button" id="dj-live">Retry on the live shop</button><button class="btn" type="button" id="dj-test">Run the exported test</button></div><div class="demo-ctrl"><button class="btn" type="button" id="dj-fix" aria-pressed="false">Apply the fix</button><button class="btn" type="button" id="dj-extra" aria-pressed="false">Add a query nobody recorded</button></div><p class="demo-foot">The handlers are real JavaScript, cut down from the project’s demo shop. Queries are matched by their SQL and parameters, as in the full tool.</p>
+          </div>
+          <div class="project-readme" id="readme-dejabug">
+            <h4>README.md</h4>
+            <p class="desc">DejaBug records what a user clicked, the request it triggered and the database queries behind it, then replays the failure on your machine.</p>
+            <p class="workflow">Feeds the recorded query results, clock and random values back into your real handler, then exports a test that fails until the bug is fixed.</p>
+            <ul>
+              <li>Puts clicks, network calls, server work and SQL on one timeline beside a replay of the visitor’s screen.</li>
+              <li>Reports a replay as diverged if the code asks for something that was never recorded, even when the code catches the error.</li>
+              <li>Refuses to export a test that the buggy response would already pass.</li>
+              <li>Masks typed text in the browser and redacts secrets on your server before anything is sent.</li>
+              <li>Recording costs about 0.1 ms of CPU per request. If the collector goes down, the app keeps working.</li>
+              <li>Supports Express and PostgreSQL today. It can’t reproduce races between two requests.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="sys" data-o="3.4" data-cat="systems" id="twin" data-kind="A profile built from verified work">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>Twin</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Next.js</li><li>Fastify</li><li>PostgreSQL</li><li>Drizzle</li><li>Passkeys</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-twin">
+            <div class="demo-head"><h4>Who should you build with?</h4><p>Prove a skill by connecting an account, pick a goal, and see who Spark suggests and why.</p></div>
+            <div id="tw-goal" class="seg small" role="group" aria-label="What you’re looking for"><button type="button" aria-pressed="true">Build something</button><button type="button" aria-pressed="false">Contest partner</button><button type="button" aria-pressed="false">Find a mentor</button><button type="button" aria-pressed="false">Research</button></div><div class="nx two"><div><h5>This week’s picks</h5><ol class="tw-list" id="tw-list"></ol><p class="tw-key"><span><i class="k0"></i>Shared interests</span><span><i class="k1"></i>Skills that fit</span><span><i class="k2"></i>Near in the graph</span><span><i class="k3"></i>Level</span></p></div><div><h5>Your receipts</h5><div class="tw-chips"><button class="btn" type="button" id="tw-gh" aria-pressed="false">Connect GitHub</button><button class="btn" type="button" id="tw-cf" aria-pressed="false">Connect Codeforces</button><button class="btn" type="button" id="tw-typed" aria-pressed="false">Just type a skill</button></div><ul class="tw-skills" id="tw-skills" style="margin-top:10px"></ul><h5>You care about</h5><div class="tw-chips" id="tw-likes"></div></div></div><p class="sim-note" id="tw-note" role="status"></p><p class="demo-foot">Ten invented people, scored in this page with the same formula and weights as the app. Connecting an account here fills in sample receipts.</p>
+          </div>
+          <div class="project-readme" id="readme-twin">
+            <h4>README.md</h4>
+            <p class="desc">Twin turns the places your work already lives into one profile where every claim has a receipt.</p>
+            <p class="workflow">Checks that you own each account, imports the evidence, and suggests three people a week worth building with.</p>
+            <ul>
+              <li>Reads GitHub, LeetCode, Codeforces, CodeChef and ORCID. Anything you type yourself is labelled self-reported and never graded.</li>
+              <li>Ranks people with TF-IDF, complementary skills and personalised PageRank, and gives the reason for each pick in a sentence.</li>
+              <li>Both sides have to agree before a connection is made, and each one starts with a first task.</li>
+              <li>No feed, no followers and no public ranking. Every view of your profile is in your own access log.</li>
+              <li>Sign-in with email codes or passkeys, and one button each to export or delete everything.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="sys ml" data-o="5.5" data-cat="perf" id="switchyard" data-kind="Inference gateway for CPU and GPU models" data-brief="Routing p99 under 0.1 ms on a CPU and GPU pair">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>Switchyard</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>C++20</li><li>Boost.Asio</li><li>ONNX</li><li>Python</li><li>Prometheus</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-switchyard">
+            <div class="demo-head"><h4>Ninety prompts at once</h4><p>Send the same burst under each policy. Hard prompts need the bigger model on the GPU.</p></div>
+            <div id="sy-policy" class="seg small" role="group" aria-label="Routing policy"><button type="button" aria-pressed="true">Telemetry-aware</button><button type="button" aria-pressed="false">GPU only</button><button type="button" aria-pressed="false">Round robin</button></div><div class="nx two"><div><div class="sy-tier"><b>CPU</b><div class="sy-slots" id="sy-cpu"></div></div><div class="sy-tier"><b>GPU</b><div class="sy-slots" id="sy-gpu"></div></div><p class="sy-key"><span><i class="easy"></i>Easy prompt</span><span><i class="hard"></i>Hard prompt</span><span><i class="q"></i>Waiting</span></p></div><div><h5>Decisions <span id="sy-live"></span></h5><ol class="nx-log" id="sy-log" aria-hidden="true"></ol></div></div><div style="margin-top:14px"><table class="nx-table" id="sy-table" aria-label="Results by policy"><thead><tr><th scope="col">Policy</th><th scope="col">Answered</th><th scope="col">p95</th><th scope="col">GPU per answer</th><th scope="col">Hard on CPU</th></tr></thead><tbody></tbody></table></div><p class="sim-note" id="sy-note" role="status">Pick a policy and send the burst.</p><div class="demo-ctrl"><button class="btn primary" type="button" id="sy-burst">Send the burst</button><button class="btn" type="button" id="sy-kill" aria-pressed="false">Take the GPU down</button></div><p class="demo-foot">Simulated workers with fewer slots than the project’s defaults. The scoring rule is the gateway’s own, including the reasons it logs.</p>
+          </div>
+          <div class="project-readme" id="readme-switchyard">
+            <h4>README.md</h4>
+            <p class="desc">Switchyard is an OpenAI-compatible gateway that decides, for each prompt, whether a small CPU model or a larger GPU model should answer it.</p>
+            <p class="workflow">A small classifier scores how demanding a prompt is, and the C++ gateway weighs that against queue depth, expected latency and GPU cost.</p>
+            <ul>
+              <li>Keeps Python out of the request path. The controller publishes a snapshot and the gateway swaps it in atomically.</li>
+              <li>Turns requests away with a 429 when they would miss the latency budget, instead of letting the queue grow.</li>
+              <li>Opens a circuit after three failures in a row and sends one probe to test recovery.</li>
+              <li>On a laptop with real Qwen models it completed 80 of 105 requests in a burst test, against 38 when everything went to the GPU.</li>
+              <li>The gateway’s own routing took 0.092 ms at p99 in that test.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml sys" data-o="6.1" data-cat="perf" id="faultline" data-kind="Debugger for low-precision inference" data-brief="Finds the operation that flips an INT8 prediction">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>Faultline</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>NumPy</li><li>C++20</li><li>ONNX Runtime</li><li>React</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-faultline">
+            <div class="demo-head"><h4>Which operation broke the answer?</h4><p>This is the project’s trained model running in your browser, in FP32 and in INT8. Narrow the INT8 range and watch it slip.</p></div>
+            <label class="sr" for="fl-text">Incident report</label><input class="nx-in" id="fl-text" maxlength="160" autocomplete="off" spellcheck="false"><div style="margin-top:10px"><label class="length-control" for="fl-range">INT8 range <input id="fl-range" type="range" min="20" max="100" value="25" step="5"><output id="fl-scale">25%</output></label></div><div class="nx two" style="margin-top:12px"><div><h5>Error after each operation <span>select one to run it in FP32</span></h5><div class="fl-ops" id="fl-ops"></div></div><div><h5>FP32 says</h5><div class="fl-p" id="fl-ref"></div><h5>INT8 says</h5><div class="fl-p" id="fl-low"></div><h5>Weights</h5><p id="fl-size" style="font-size:.92rem"></p></div></div><p class="sim-note" id="fl-note" role="status"></p><div class="demo-ctrl"><button class="btn primary" type="button" id="fl-find" disabled>Find the repair</button><button class="btn" type="button" id="fl-next" disabled>Next report</button><button class="btn ghost" type="button" id="fl-reset" disabled>Undo repairs</button></div><p class="demo-foot">A small transformer with 120 words of vocabulary that reads an accelerator error and names the next action. Its weights are stored here at half precision (61 KB).</p>
+          </div>
+          <div class="project-readme" id="readme-faultline">
+            <h4>README.md</h4>
+            <p class="desc">Faultline is a debugger for numerical errors in transformer inference. It shows where low precision goes wrong and which operation changes the answer.</p>
+            <p class="workflow">Runs the same input at two precisions, compares all 32 operations, and replays from any checkpoint with a single operation repaired.</p>
+            <ul>
+              <li>Sets breakpoints on error, clipping or outliers and steps through the graph like a program.</li>
+              <li>Separates an operation’s own rounding error from error it inherited upstream.</li>
+              <li>Searches for the few operations worth keeping in FP32 under a byte budget, then exports a mixed-precision ONNX model.</li>
+              <li>On a deliberately clipped INT8 model, four repairs took accuracy from 71% to 95% at 56% of the FP32 size. Properly calibrated INT8 stayed at 100%.</li>
+              <li>Works on its own small model for now, not on arbitrary LLMs.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="sys ml" data-o="6.2" data-cat="perf" id="fuzznum" data-kind="Fuzzer for floating-point bugs" data-brief="All seeded numerical bugs found, no false alarms">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>FuzzNum</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>Hypothesis</li><li>mpmath</li><li>NumPy</li><li>pytest</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-fuzznum">
+            <div class="demo-head"><h4>Hunt a rounding bug</h4><p>Pick a formula and search for an input that breaks it. Each result is checked against a 1,500-bit reference.</p></div>
+            <div id="fz-targets" class="seg small" role="group" aria-label="Formula"><button type="button" aria-pressed="true">log(1 + x)</button><button type="button" aria-pressed="false">exp(x) − 1</button><button type="button" aria-pressed="false">√(x² + y²)</button><button type="button" aria-pressed="false">1 − cos x</button><button type="button" aria-pressed="false">√(x+1) − √x</button></div><code class="dj-code" id="fz-code"></code><canvas id="fz-plot" role="img" aria-label="Error of every tested input. The results are written out below."></canvas><p class="demo-foot" style="margin-top:6px">Each mark is one input: its size left to right, its error in ULPs upwards. Above the dashed line counts as a bug.</p><dl class="nx-facts fz-facts" id="fz-facts" style="margin-top:12px"></dl><p class="sim-note" id="fz-note" role="status">Press Hunt for bugs.</p><div class="demo-ctrl"><button class="btn primary" type="button" id="fz-run">Hunt for bugs</button><button class="btn" type="button" id="fz-fix" aria-pressed="false">Use the stable rewrite</button></div><p class="demo-foot">The bugs are real and so are the numbers: your browser’s own arithmetic is being tested. The full tool also checks whether a problem is ill-conditioned before blaming the code.</p>
+          </div>
+          <div class="project-readme" id="readme-fuzznum">
+            <h4>README.md</h4>
+            <p class="desc">FuzzNum searches for inputs that make numerical code lose precision, overflow or return NaN, then suggests a stable rewrite and tests that too.</p>
+            <p class="workflow">Runs your own function again in 50 to 1,000 digits as the reference, climbs towards the worst error and shrinks it to a simple input.</p>
+            <ul>
+              <li>Separates a bad algorithm from a badly conditioned problem, so code that’s doing its best isn’t flagged.</li>
+              <li>Lets a language model propose properties to test, but checks each one at 50 digits first. It rejected all 144 made-up ones and kept all 258 true ones.</li>
+              <li>Found all 22 seeded bugs in each of three runs of its benchmark, with no false alarms.</li>
+              <li>Found inputs where NumPy’s norm and mean overflow even though the true answer fits.</li>
+              <li>Works as a pytest plugin and a GitHub Action, and tests MATLAB files through Octave.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml sys" data-o="7.05" data-cat="llm" id="inferops" data-kind="Release testing for LLM deployments" data-brief="Separates real regressions from benchmark noise">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>InferOps</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>React</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-inferops">
+            <div class="demo-head"><h4>Is the new deployment safe?</h4><p>Compare a candidate with the current version. The noise is new every time, so run it more than once.</p></div>
+            <div id="io-pick" class="seg small" role="group" aria-label="What changed"><button type="button" aria-pressed="true">Nothing</button><button type="button" aria-pressed="false">INT4 weights</button><button type="button" aria-pressed="false">Fewer slots</button></div><div class="io-top"><p class="io-v" id="io-verdict" role="status"></p><label class="length-control" for="io-reps">Repeat <input id="io-reps" type="range" min="3" max="8" value="4"><output id="io-n">4 runs each</output></label></div><div id="io-rows"></div><p class="sim-note" id="io-note" role="status"></p><div class="demo-ctrl"><button class="btn primary" type="button" id="io-run">Run it again</button><button class="btn" type="button" id="io-many">Compare identical builds 60 times</button></div><p class="demo-foot">Bars are 95% intervals. Dashed lines are warning limits and solid ones are critical. Simulated timings, judged with the project’s methods: a bootstrap over whole runs, a Welch interval, a paired test on answers and a Holm correction.</p>
+          </div>
+          <div class="project-readme" id="readme-inferops">
+            <h4>README.md</h4>
+            <p class="desc">InferOps tests a change to an LLM deployment, such as a new model, engine or quantisation, before it reaches users.</p>
+            <p class="workflow">Sends the same traffic to both versions, times every token, checks the answers and ends with Pass, Warning or Blocked.</p>
+            <ul>
+              <li>Works with llama.cpp, vLLM, Hugging Face, OpenAI-compatible APIs and custom HTTP servers.</li>
+              <li>Repeats and alternates the runs, and labels a change inconclusive when it could be noise.</li>
+              <li>Explains a regression from independent signals, such as a late first token together with a growing queue.</li>
+              <li>Charts link back to the prompt, response and token timeline of each request.</li>
+              <li>Runs the same gate from the command line and fails the CI job when a policy is broken.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml sys" data-o="7.5" data-cat="llm" id="formica" data-kind="An ant colony that finds outage causes">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>Formica</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>llama.cpp</li><li>vLLM</li><li>pandas</li></ul>
+            </div>
+          </div>
+          <div class="demo field on-field" id="demo-formica">
+            <div class="demo-head"><h4>Break a service</h4><p>Click any chamber. Eight ants each read one scrap of evidence at a time and leave a scent for the others.</p></div>
+            <div class="nx two"><svg class="nx-svg" id="fm-farm" viewBox="0 0 448 318" role="group" aria-label="Map of fifteen services. Activate one to break it."></svg><div><h5>Suspects</h5><ol class="fm-board" id="fm-board"></ol><dl class="nx-facts" id="fm-stats"></dl><p class="sim-note" id="fm-note" role="status"></p></div></div><div class="demo-ctrl"><button class="btn primary" type="button" id="fm-start">Break a random service</button><button class="btn" type="button" id="fm-trail" aria-pressed="false">Switch off the scent</button><button class="btn" type="button" id="fm-many">Run 400 silent hunts</button></div><p class="demo-foot">Dashed outline: the one you broke. Darker chamber: stronger scent. Pale ring: the colony’s verdict. Simple arithmetic stands in for the language model here and misreads one scrap in ten.</p>
+          </div>
+          <div class="project-readme" id="readme-formica">
+            <h4>README.md</h4>
+            <p class="desc">Formica sends a colony of tiny language-model agents through metrics, logs and traces to find the service where an outage began.</p>
+            <p class="workflow">Each ant reads one small patch and marks the service. Scent draws others in, false trails fade, and the top suspects are compared head to head.</p>
+            <ul>
+              <li>Every ant shares one small open model on your own machine, so no telemetry leaves it.</li>
+              <li>Keeps two memories: a trail that fades and only steers, and a ledger of evidence that decides the verdict.</li>
+              <li>Counts each patch once, so a pile of metrics can’t outvote metrics, logs and traces that agree.</li>
+              <li>Saves any hunt as a web page you can replay.</li>
+              <li>Comes with a benchmark that tries to prove a simpler method is better. Whether the colony wins on real outages is still an open question.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml sys" data-o="7.6" data-cat="llm" id="sceneseek" data-kind="Search inside films by describing a moment" data-brief="Right moment first for 80% of held-out queries">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>SceneSeek</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>FastAPI</li><li>Kafka</li><li>pgvector</li><li>SigLIP2</li><li>Whisper</li><li>LangGraph</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-sceneseek">
+            <div class="demo-head"><h4>Find the moment</h4><p>Describe what happens, what someone says or what you hear. This film has twelve shots.</p></div>
+            <label class="sr" for="sk-q">Describe a moment</label><input class="nx-in" id="sk-q" value="a girl alone in a boat" maxlength="120" autocomplete="off"><div class="nx-try" id="sk-try"><button type="button">someone says the light never went out</button><button type="button">the sound of thunder</button><button type="button">a dog near the end</button><button type="button">a dragon in the kitchen</button></div><div class="sk-strip" id="sk-strip" role="group" aria-label="Film timeline"></div><div class="nx even"><div><div class="sk-screen" id="sk-frame"></div><p class="sk-cap" id="sk-cap"></p></div><div><h5>Closest shots</h5><ol class="sk-hits" id="sk-hits"></ol><p class="tw-key sk-key"><span><i class="visual"></i>Picture</span><span><i class="dialogue"></i>Dialogue</span><span><i class="sound"></i>Sound</span></p></div></div><p class="sim-note" id="sk-note" role="status"></p><div class="demo-ctrl"><button class="btn primary" type="button" id="sk-look">Look at the top five</button></div><p class="demo-foot">A paper film I made up, with word matching in place of the vision, speech and sound models. The fusion formula and its tuned weights are the project’s.</p>
+          </div>
+          <div class="project-readme" id="readme-sceneseek">
+            <h4>README.md</h4>
+            <p class="desc">SceneSeek finds a moment in a library of films from a plain-English description and starts the player at that second.</p>
+            <p class="workflow">Searches pictures, dialogue and sound together, then has a vision model look at the top five and say so when none of them fits.</p>
+            <ul>
+              <li>Changes the weights with the wording, so “she says” leans on dialogue and “the sound of” leans on audio.</li>
+              <li>An agent handles questions with several parts and cites only timestamps it has checked.</li>
+              <li>Indexes new films through Kafka and carries on where it stopped if the worker is killed.</li>
+              <li>Runs every model on one laptop with a 4 GB GPU.</li>
+              <li>Put the right moment first for 80% of 74 held-out queries after the second look. I wrote the labels myself and nobody has reviewed them yet.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml" data-o="7.35" data-cat="llm" id="tracelm" data-kind="A language model with readable memory" data-brief="Shows which paragraph wrote each part of memory">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>TraceLM</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>PyTorch</li><li>FastAPI</li><li>WebSockets</li><li>React</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-tracelm">
+            <div class="demo-head"><h4>Make it forget a paragraph</h4><p>The model reads a contract once. Ask a question, see which paragraph answered, then subtract that paragraph from its memory.</p></div>
+            <div class="nx two"><div><ol class="tl-doc" id="tl-doc"></ol></div><div><h5>Ask</h5><div id="tl-ask" class="seg small" role="group" aria-label="Question"><button type="button" aria-pressed="true">How long?</button><button type="button" aria-pressed="false">Which court?</button><button type="button" aria-pressed="false">How much notice?</button><button type="button" aria-pressed="false">Who to contact?</button></div><p class="tl-a" id="tl-answer" role="status"></p><h5>Memory <span>coloured by the paragraph that wrote it</span></h5><canvas id="tl-grid" role="img" aria-label="The model’s memory, each cell coloured by its source paragraph"></canvas></div></div><p class="sim-note" id="tl-note" role="status"></p><div class="demo-ctrl"><button class="btn primary" type="button" id="tl-go">Read it again</button></div><p class="demo-foot">Read <b id="tl-read"></b>. Largest gap between the four paragraph buffers added up and the real memory: <b id="tl-err"></b>. This is the project’s memory update at a small size, with keys and values set by hand instead of trained.</p>
+          </div>
+          <div class="project-readme" id="readme-tracelm">
+            <h4>README.md</h4>
+            <p class="desc">TraceLM is a hybrid language model that can show which paragraph wrote each part of its memory, and forget that paragraph on request.</p>
+            <p class="workflow">Keeps the recurrent state as one buffer per paragraph. The buffers add up to the real state, so removing one removes that paragraph’s writes.</p>
+            <ul>
+              <li>The split is exact within each recurrent layer: the largest error over 180 held-out documents was 6 × 10⁻⁷.</li>
+              <li>Forgetting the traced paragraph changed the answer 95% of the time. Forgetting a random one changed it 1% of the time.</li>
+              <li>Tracing leaves the answers as they were but makes each step about 2.2 times slower.</li>
+              <li>In this 3.1M-parameter model the attention layers did most of the retrieval. Tracing an answer through the whole model is approximate, and the app marks it that way.</li>
+              <li>Adapters trace Falcon-H1 and Qwen3.5 layers as well.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml sys" data-o="7.55" data-cat="llm" id="neuroforge" data-kind="An agent runtime that trains its own specialists">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>NeuroForge</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>Python</li><li>PyTorch</li><li>FastAPI</li><li>SQLite</li><li>React</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-neuroforge">
+            <div class="demo-head"><h4>Earn the promotion</h4><p>Each task is a broken formula to repair. Run a batch, train a small model on the verified answers and see if it’s good enough.</p></div>
+            <div class="nx two"><div><h5>Latest tasks</h5><ol class="nf-log" id="nf-log"></ol></div><div><dl class="nx-facts" id="nf-stats"></dl><div style="margin-top:14px"><table class="nx-table" id="nf-exam" aria-label="Held-out exam"><thead><tr><th scope="col">Held-out exam</th><th scope="col">Current</th><th scope="col">Candidate</th></tr></thead><tbody></tbody></table></div></div></div><p class="sim-note" id="nf-note" role="status"></p><div class="demo-ctrl"><button class="btn primary" type="button" id="nf-run">Run 12 tasks</button><button class="btn" type="button" id="nf-train">Train a candidate</button><button class="btn" type="button" id="nf-back">Roll back</button><button class="btn ghost" type="button" id="nf-reset">Start over</button></div><p class="demo-foot">The specialist really trains in your browser: 55 weights, learned from the answers you collected. The teacher is scripted to be right 85% of the time.</p>
+          </div>
+          <div class="project-readme" id="readme-neuroforge">
+            <h4>README.md</h4>
+            <p class="desc">NeuroForge is an agent runtime that checks its own work and trains small specialist models on the answers that pass.</p>
+            <p class="workflow">Splits an objective into tasks, routes each to the cheapest model likely to get it right, and verifies every answer independently.</p>
+            <ul>
+              <li>Sends a task to another model when its check fails, and records why each route was chosen.</li>
+              <li>Promotes a candidate only if it holds up on held-out tasks. Old versions stay available for rollback.</li>
+              <li>A 208,736-parameter specialist solved 48 of 48 held-out expression repairs, where a 0.5B general model solved 3.</li>
+              <li>That result covers one narrow task. Continual training added nothing further in a small pilot, and the runtime rejected both new candidates.</li>
+              <li>Runs on a CPU, with adapters for Ollama, llama.cpp and Hugging Face models.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="proj" data-t="ml" data-o="12.5" data-cat="ml" id="onecatalog" data-kind="Merging two streaming catalogs">
+          <div class="proj-info">
+            <div class="project-title">
+              <h3>OneCatalog</h3>
+            </div>
+            <div class="project-tools">
+              <ul class="stack"><li>PyTorch</li><li>LightGBM</li><li>PostgreSQL</li><li>pgvector</li><li>FastAPI</li><li>React</li></ul>
+            </div>
+          </div>
+          <div class="demo" id="demo-onecatalog">
+            <div class="demo-head"><h4>Same film or not?</h4><p>Two streaming services are merging. Decide which records are one film and watch the audience and suggestions change.</p></div>
+            <div class="nx two" style="--r:1"><div><div class="oc-pair" id="oc-pair"></div><dl class="nx-facts three" id="oc-facts"></dl><p class="sim-note" id="oc-note" role="status"></p><div class="demo-ctrl"><button class="btn primary" type="button" id="oc-merge">Same film</button><button class="btn" type="button" id="oc-reject">Different films</button><button class="btn" type="button" id="oc-undo">Undo last merge</button><button class="btn ghost" type="button" id="oc-key">Check my answers</button></div><h5>People who watched it also watched <span id="oc-who"></span></h5><ol class="oc-recs" id="oc-recs"></ol></div><div><h5>To review</h5><div class="oc-list" id="oc-list" role="group" aria-label="Candidate pairs"></div><ol class="nx-log" id="oc-audit" aria-label="Decision history"></ol></div></div><p class="demo-foot">Fictional films and viewers. The records, match scores and watch histories are from the project’s demo data. Suggestions here use shared viewers only; the full version trains a two-tower model.</p>
+          </div>
+          <div class="project-readme" id="readme-onecatalog">
+            <h4>README.md</h4>
+            <p class="desc">OneCatalog works out which titles in two streaming catalogs are the same film, then measures what that does to recommendations.</p>
+            <p class="workflow">Shortlists likely pairs, scores them with LightGBM, sends unclear ones to a reviewer and links records without changing the originals.</p>
+            <ul>
+              <li>Matches translated titles that share no words by comparing the story, genres, year and runtime.</li>
+              <li>Blocks a merge that would link one film to two records on the same service, and can undo any decision.</li>
+              <li>Trains a two-tower recommender with a ranking model, so new films with no viewers can still be suggested.</li>
+              <li>On its synthetic test set, matching raised recall at 10 from 0.23 to 0.32. Perfect matching reached 0.34.</li>
+              <li>Includes experiments that add wrong and missing links on purpose. It hasn’t been tested on a real service’s catalog.</li>
+            </ul>
+          </div>
+        </article>
+
         </div>
       </div>
 
@@ -2982,6 +3572,19 @@ const CMDS=[
   {t:'Test a causal rule in AXIOMSHIFT',k:'Demo',run:go('demo-axiomshift')},
   {t:'Rank results with HybridSearch',k:'Demo',run:go('demo-hybridsearch')},
   {t:'Catch a mutation in Mutiny',k:'Demo',run:go('demo-mutiny')},
+  {t:'Undo a failed trip with Compensate',k:'Demo',run:go('demo-compensate')},
+  {t:'Plan a flood response in Vellam',k:'Demo',run:go('demo-vellam')},
+  {t:'Replay a bug with DejaBug',k:'Demo',run:go('demo-dejabug')},
+  {t:'Find someone to build with in Twin',k:'Demo',run:go('demo-twin')},
+  {t:'Route a burst of prompts with Switchyard',k:'Demo',run:go('demo-switchyard')},
+  {t:'Repair an INT8 model in Faultline',k:'Demo',run:go('demo-faultline')},
+  {t:'Hunt a floating-point bug with FuzzNum',k:'Demo',run:go('demo-fuzznum')},
+  {t:'Gate an LLM release with InferOps',k:'Demo',run:go('demo-inferops')},
+  {t:'Break a service in Formica',k:'Demo',run:go('demo-formica')},
+  {t:'Find a film moment with SceneSeek',k:'Demo',run:go('demo-sceneseek')},
+  {t:'Make TraceLM forget a paragraph',k:'Demo',run:go('demo-tracelm')},
+  {t:'Train a specialist in NeuroForge',k:'Demo',run:go('demo-neuroforge')},
+  {t:'Match films in OneCatalog',k:'Demo',run:go('demo-onecatalog')},
   {t:'Compare campus load forecasts',k:'Demo',run:go('demo-fc')},
   {t:'Try the live ledger',k:'Demo',run:go('demo-ledger')},
   {t:'Scan tool output with Proctor',k:'Demo',run:go('demo-proctor')},
@@ -4134,6 +4737,917 @@ function iconColor(hex){const r=parseInt(hex.slice(0,2),16)/255,g=parseInt(hex.s
     const pool=pins.filter(p=>p!==last);
     pool[Math.floor(Math.random()*pool.length)].click();
   });
+})();
+
+/* ---------- demos for the newer projects: each one sets itself up the first time its project is opened ---------- */
+(function(){
+"use strict";
+const id=s=>document.getElementById(s);
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const wait=ms=>new Promise(r=>setTimeout(r,RM?0:ms));
+const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+function H(tag,props,...kids){
+  const e=document.createElement(tag);
+  for(const k in props||{}){const v=props[k];if(v==null||v===false)continue;
+    if(k==='class')e.className=v;else if(k==='style')e.style.cssText=v;else if(k.startsWith('on'))e[k]=v;else e.setAttribute(k,v===true?'':v);}
+  e.append(...kids.filter(x=>x!=null));return e;
+}
+function S(tag,attrs,...kids){
+  const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const k in attrs||{})if(attrs[k]!=null)e.setAttribute(k,attrs[k]);
+  e.append(...kids);return e;
+}
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function normal(r){let u=0;while(!u)u=r();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*r());}
+/* segmented control: returns a function that reads the chosen index */
+function seg(group,select){
+  const all=[...id(group).children];let at=Math.max(0,all.findIndex(b=>b.getAttribute('aria-pressed')==='true'));
+  all.forEach((b,i)=>b.onclick=()=>{at=i;all.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));select&&select(i);});
+  return()=>at;
+}
+function flip(button,change){const b=id(button);b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));change&&change(on);};return()=>b.getAttribute('aria-pressed')==='true';}
+function opened(root,setup){
+  const el=id(root);if(!el)return;
+  const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();setup(el);}},{rootMargin:'300px'});io.observe(el);
+}
+const facts=(where,rows)=>id(where).replaceChildren(...rows.map(([k,v,bad])=>H('div',null,H('dt',null,k),H('dd',{class:bad?'bad':null},String(v)))));
+
+/* ================= COMPENSATE: one trip, one run of bad luck, two ways to live with it ================= */
+opened('demo-compensate',()=>{
+  const THINGS=[['flight','Flight','Chennai to Tokyo'],['card','Card charge','₹48,200'],['hotel','Hotel','three nights'],['mail','Email','itinerary to the client']];
+  /* legal moves, from internal/state/state.go */
+  const EDGES={PLANNED:['DISPATCHED','FAILED'],DISPATCHED:['SUCCEEDED','FAILED','UNKNOWN'],UNKNOWN:['SUCCEEDED','FAILED','NEEDS_HUMAN'],SUCCEEDED:['COMPENSATING','NEEDS_HUMAN'],
+    COMPENSATING:['COMPENSATED','COMPENSATED_WITH_RESIDUE','NEEDS_HUMAN'],HELD:['RELEASING','DISCARDED'],RELEASING:['RELEASED']};
+  const LABEL={COMPENSATED:'Undone, checked',COMPENSATED_WITH_RESIDUE:'Undone, fee kept',DISCARDED:'Never sent',SUCCEEDED:'Done',DISPATCHED:'Sending',COMPENSATING:'Undoing',UNKNOWN:'No answer',HELD:'Queued',PLANNED:'Written down',FAILED:'Failed'};
+  const quiet=flip('cp-quiet'),liar=flip('cp-liar'),crash=flip('cp-crash'),fee=flip('cp-fee');
+  let run=0;
+  function side(name){
+    const up=id('cp-up-'+name),down=id('cp-down-'+name),log=id('cp-log-'+name),chips={};
+    up.replaceChildren();down.replaceChildren();log.replaceChildren();id('cp-sum-'+name).textContent='';
+    return{
+      world:{flight:false,card:false,hotel:false,mail:false},
+      say(t){log.append(H('li',null,t));while(log.children.length>5)log.firstChild.remove();},
+      /* a chip sits above the line exactly when the thing exists in the outside world */
+      show(k,label,tone){
+        const t=THINGS.find(x=>x[0]===k);let c=chips[k];
+        if(!c)c=chips[k]=H('li',null,H('b',null,t[1]),H('span',null,t[2]),H('i'));
+        c.lastChild.textContent=label;c.className=tone||'';
+        const home=this.world[k]?up:tone==='held'||tone==='wait'?up:down;
+        if(c.parentNode!==home)home.append(c);
+      }
+    };
+  }
+  async function alone(s,my){
+    const step=async()=>{await wait(430);return my===run;};
+    for(const [k,name] of THINGS){
+      if(!await step())return;
+      s.world[k]=true;
+      if(k==='hotel'&&quiet()){s.show(k,'Booked, no reply','wait');s.say('Hotel timed out. The agent assumes it failed.');}
+      else{s.show(k,'Done');s.say(name+': OK');}
+    }
+    if(!await step())return;
+    s.say('Calendar: failed. The agent gives up.');
+    const left=THINGS.filter(t=>s.world[t[0]]).length;
+    id('cp-sum-alone').textContent=left+' things still exist'+(quiet()?', and the agent doesn’t know about the hotel.':'.');
+  }
+  async function guarded(s,my){
+    const st={};let residue='',looked=0,lies=liar()?1:0,crashes=crash()?1:0;
+    const move=(k,to)=>{const from=st[k];if(from&&!(EDGES[from]||[]).includes(to))throw Error('illegal move '+from+' to '+to);st[k]=to;
+      s.show(k,LABEL[to],{UNKNOWN:'wait',HELD:'held',PLANNED:'wait',DISPATCHED:'wait',COMPENSATING:'busy',COMPENSATED_WITH_RESIDUE:'fee'}[to]);};
+    const step=async(ms)=>{await wait(ms||430);return my===run;};
+    for(const [k,name] of THINGS){
+      if(!await step())return;
+      if(k==='mail'){move(k,'HELD');s.say('Email can’t be recalled, so it waits for commit.');continue;}
+      move(k,'PLANNED');move(k,'DISPATCHED');s.world[k]=true;
+      if(k==='hotel'&&quiet()){move(k,'UNKNOWN');s.say('Hotel timed out. Silence isn’t failure: marked unknown.');}
+      else{move(k,'SUCCEEDED');s.say(name+': OK');}
+    }
+    if(!await step())return;
+    s.say('Calendar: failed. Rolling back, newest first.');
+    if(!await step())return;
+    move('mail','DISCARDED');
+    for(const k of ['hotel','card','flight']){
+      const name=THINGS.find(t=>t[0]===k)[1];
+      if(st[k]==='UNKNOWN'){
+        if(!await step(600))return;
+        move(k,s.world[k]?'SUCCEEDED':'FAILED');s.say('Looked the hotel up by its request key: the booking is there.');
+      }
+      if(!await step())return;
+      move(k,'COMPENSATING');
+      for(;;){
+        if(!await step())return;
+        if(k==='card'&&lies){lies--;}else s.world[k]=false; /* a lying refund answers OK and changes nothing */
+        if(crashes){crashes--;s.say('Worker killed after sending the undo.');if(!await step(700))return;s.say('New worker reads '+name.toLowerCase()+' first: already cancelled.');}
+        looked++;
+        if(!s.world[k])break;
+        s.say('Refund said OK, but the charge is still there. Again.');
+      }
+      if(k==='hotel'&&fee()){residue='₹4,200 cancellation fee';move(k,'COMPENSATED_WITH_RESIDUE');}else move(k,'COMPENSATED');
+    }
+    const left=THINGS.filter(t=>s.world[t[0]]).length;
+    id('cp-sum-guard').textContent=left+' things still exist. '+looked+' checks read back. '+(residue?'Left over: '+residue+'.':'Nothing left over.');
+  }
+  id('cp-run').onclick=()=>{const my=++run;alone(side('alone'),my);guarded(side('guard'),my);};
+  side('alone');side('guard');
+  id('cp-sum-alone').textContent=id('cp-sum-guard').textContent='Run the trip to compare.';
+});
+
+/* ================= VELLAM: an exact search over a small flooded street grid ================= */
+opened('demo-vellam',()=>{
+  const W=8,Ht=5,PX=58,X=x=>38+x*PX,Y=y=>34+y*56,key=(x,y)=>y*W+x;
+  const INC=[{n:'A',at:key(4,1),people:3,p:1,say:'paati can’t walk'},{n:'B',at:key(6,0),people:5,p:2,say:'water at the door'},{n:'C',at:key(2,4),people:4,p:3,say:'ground floor wet'},{n:'D',at:key(5,3),people:2,p:1,say:'needs insulin'},{n:'E',at:key(0,4),people:6,p:4,say:'asking for a lift'}];
+  const VEH=[{n:'Truck',at:key(1,1),cap:8,wet:false,min:2},{n:'Boat',at:key(3,0),cap:5,wet:true,min:3}];
+  const SHE=[{n:'School',at:key(7,4),room:9},{n:'Hall',at:key(0,2),room:12}];
+  const WEIGHT={1:60,2:25,3:5,4:1},START=[key(3,2),key(4,2),key(4,1),key(5,2),key(5,3),key(4,3)];
+  let flood,mode=0,plan,stale,out=false,frame=0;
+  const wetEdge=(a,b)=>flood.has(a)||flood.has(b);
+  /* Dijkstra for one vehicle: trucks stay on dry streets, boats cross anything */
+  function roads(v,from){
+    const d=Array(W*Ht).fill(Infinity),prev=Array(W*Ht).fill(-1),open=new Set([from]);d[from]=0;
+    while(open.size){
+      let u=-1;for(const c of open)if(u<0||d[c]<d[u])u=c;open.delete(u);
+      const x=u%W,y=u/W|0;
+      for(const [nx,ny] of [[x+1,y],[x-1,y],[x,y+1],[x,y-1]]){
+        if(nx<0||ny<0||nx>=W||ny>=Ht)continue;const n=key(nx,ny);
+        if(!v.wet&&wetEdge(u,n))continue;
+        if(d[u]+v.min<d[n]){d[n]=d[u]+v.min;prev[n]=u;open.add(n);}
+      }
+    }
+    return{d,to(n){const p=[n];while(n!==from&&prev[n]>=0){n=prev[n];p.unshift(n);}return p;}};
+  }
+  const maps=()=>VEH.map(v=>{const m=new Map();return n=>{if(!m.has(n))m.set(n,roads(v,n));return m.get(n);};});
+  /* walk a plan from raw facts; used to score plans and, separately, to check one before approval */
+  function walk(trips,map){
+    const room=SHE.map(s=>s.room),wait={},legs=[[],[]];
+    for(let v=0;v<2;v++){let at=VEH[v].at,t=0;
+      for(const [i,s] of trips[v]){
+        const a=map[v](at).d[INC[i].at],b=map[v](INC[i].at).d[SHE[s].at];
+        if(INC[i].people>VEH[v].cap||a+b===Infinity||(room[s]-=INC[i].people)<0)return null;
+        legs[v].push([at,INC[i].at,t],[INC[i].at,SHE[s].at,t+a+1]);
+        wait[i]=t+a;t+=a+b+2;at=SHE[s].at;
+      }}
+    return{wait,legs,room};
+  }
+  function cost(w,trips){let c=0;INC.forEach((x,i)=>{c+=i in w.wait?WEIGHT[x.p]*w.wait[i]:WEIGHT[x.p]*x.people*1e4;});return c;}
+  function search(){
+    const map=maps();let best=null,tried=0;
+    (function place(i,trips){
+      if(i===INC.length){tried++;const w=walk(trips,map);if(w){const c=cost(w);if(!best||c<best.c)best={c,trips:trips.map(t=>t.slice()),w};}return;}
+      for(let v=0;v<2;v++)if(INC[i].people<=VEH[v].cap)for(let s=0;s<2;s++)for(let k=0;k<=trips[v].length;k++){trips[v].splice(k,0,[i,s]);place(i+1,trips);trips[v].splice(k,1);}
+      if(!VEH.some((v,k)=>INC[i].people<=v.cap&&map[k](v.at).d[INC[i].at]<Infinity))place(i+1,trips); /* nobody can reach them */
+    })(0,[[],[]]);
+    return Object.assign(best,{tried});
+  }
+  /* the rule Vellam is compared with: by priority, send whoever gets there first, to the nearest shelter */
+  function nearest(){
+    const map=maps(),trips=[[],[]],at=VEH.map(v=>v.at),now=[0,0],room=SHE.map(s=>s.room);
+    INC.map((x,i)=>i).sort((a,b)=>INC[a].p-INC[b].p||a-b).forEach(i=>{
+      const o=[];
+      VEH.forEach((v,k)=>{if(INC[i].people>v.cap)return;const a=map[k](at[k]).d[INC[i].at];if(a===Infinity)return;
+        const s=[0,1].filter(s=>room[s]>=INC[i].people&&map[k](INC[i].at).d[SHE[s].at]<Infinity).sort((p,q)=>map[k](INC[i].at).d[SHE[p].at]-map[k](INC[i].at).d[SHE[q].at])[0];
+        if(s!=null)o.push([now[k]+a,k,s]);});
+      if(!o.length)return;o.sort((p,q)=>p[0]-q[0]);const [t,k,s]=o[0];
+      trips[k].push([i,s]);room[s]-=INC[i].people;now[k]=t+2+map[k](INC[i].at).d[SHE[s].at];at[k]=SHE[s].at;
+    });
+    return{trips,w:walk(trips,map)};
+  }
+  const svg=id('vl-map'),pt=n=>[X(n%W),Y(n/W|0)];
+  function draw(){
+    const map=maps(),streets=S('g'),routes=S('g'),spots=S('g'),pins=S('g');
+    for(let y=0;y<Ht;y++)for(let x=0;x<W;x++)for(const [a,b] of [[1,0],[0,1]]){
+      if(x+a>=W||y+b>=Ht)continue;const p=key(x,y),q=key(x+a,y+b);
+      streets.append(S('line',{x1:X(x),y1:Y(y),x2:X(x+a),y2:Y(y+b),class:wetEdge(p,q)?'wet':'dry'}));}
+    if(plan)plan.w.legs.forEach((legs,v)=>legs.forEach(([a,b])=>{
+      const path=plan.paths[v+':'+a+':'+b]||(plan.paths[v+':'+a+':'+b]=map[v](a).to(b)),off=v?3.5:-3.5;
+      routes.append(S('polyline',{points:path.map(n=>{const[x,y]=pt(n);return(x+off)+','+(y+off);}).join(' '),class:'r'+v}));}));
+    for(let n=0;n<W*Ht;n++){const[x,y]=pt(n),w=flood.has(n);
+      const g=S('g',{class:'spot'+(w?' wet':''),tabindex:0,role:'button','aria-pressed':String(w),'aria-label':'Crossing '+'ABCDEFGH'[n%W]+(1+(n/W|0))+(w?', flooded':', dry')},S('rect',{x:x-22,y:y-22,width:44,height:44,fill:'transparent'}),S('circle',{cx:x,cy:y,r:w?9:5}));
+      const hit=()=>{if(out)return;w?flood.delete(n):flood.add(n);stale=true;draw();say(w?'That crossing is dry again. The plan was made before this.':'The water reached '+'ABCDEFGH'[n%W]+(1+(n/W|0))+'. The plan was made before this.');const again=svg.querySelectorAll('.spot')[n];again.focus({preventScroll:true});};
+      g.onclick=hit;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();hit();}};spots.append(g);}
+    SHE.forEach(s=>{const[x,y]=pt(s.at);pins.append(S('path',{d:`M${x-15} ${y+11}V${y-5}L${x} ${y-16}L${x+15} ${y-5}V${y+11}Z`,class:'home'}),S('text',{x,y:y+7},s.n[0]));});
+    INC.forEach(i=>{const[x,y]=pt(i.at);pins.append(S('rect',{x:x-12,y:y-12,width:24,height:24,class:'inc p'+i.p}),S('text',{x,y:y+6,class:i.p<3?'hot':''},i.n));});
+    VEH.forEach((v,k)=>{const[x,y]=pt(v.at);pins.append(S('g',{class:'veh v'+k,transform:`translate(${x} ${y})`},S('rect',{x:-21,y:-10,width:42,height:20}),S('text',{y:6},v.n)));});
+    svg.replaceChildren(streets,routes,spots,pins);
+  }
+  const say=t=>id('vl-note').textContent=t;
+  function table(){
+    const both=[['Vellam',search()],['Nearest unit',nearest()]];
+    id('vl-table').tBodies[0].replaceChildren(...both.map(([n,p],k)=>{
+      const urgent=INC.map((x,i)=>x.p<3?(p.w.wait[i]??240):null).filter(x=>x!=null),left=INC.reduce((a,x,i)=>a+(i in p.w.wait?0:x.people),0);
+      return H('tr',{class:k===mode?'on':null},H('th',{scope:'row'},n),H('td',null,(urgent.reduce((a,b)=>a+b,0)/urgent.length).toFixed(1)+' min'),H('td',null,Math.max(...Object.values(p.w.wait))+' min'),H('td',null,String(left)));}));
+    return both;
+  }
+  function propose(){
+    cancelAnimationFrame(frame);out=false;
+    const both=table(),p=both[mode][1];plan={w:p.w,trips:p.trips,paths:{}};stale=false;draw();
+    const text=VEH.map((v,k)=>v.n+': '+(p.trips[k].map(([i,s])=>INC[i].n+' to '+SHE[s].n).join(', ')||'stays put')).join('. ')+'.';
+    say((mode?'':p.tried.toLocaleString('en-IN')+' plans checked. ')+text+' Waiting for approval.');
+    id('vl-go').disabled=false;
+  }
+  function approve(){
+    const w=stale?walk(plan.trips,maps()):plan.w,same=w&&JSON.stringify(w.wait)===JSON.stringify(plan.w.wait);
+    const cut=stale&&VEH.some((v,k)=>!v.wet&&plan.w.legs[k].some(([a,b])=>plan.paths[k+':'+a+':'+b].some((n,i,p)=>i&&wetEdge(n,p[i-1]))));
+    if(!same||cut){say('Stopped. The checker walked every leg again and the plan no longer holds. Replan first.');return;}
+    out=true;id('vl-go').disabled=true;say('Approved. Crews are on the way.');
+    const cars=[...svg.querySelectorAll('.veh')],end=Math.max(...plan.w.legs.flat().map(l=>l[2]),0)+30,t0=performance.now();
+    const where=(v,t)=>{let spot=pt(VEH[v].at);for(const [a,b,s] of plan.w.legs[v]){const path=plan.paths[v+':'+a+':'+b],k=(t-s)/VEH[v].min;if(k<0)break;
+      const i=Math.min(path.length-1,Math.floor(k)),f=i<path.length-1?k-i:0,p=pt(path[i]),q=pt(path[Math.min(i+1,path.length-1)]);spot=[p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f];}return spot;};
+    (function tick(now){const t=RM?end:(now-t0)/95;cars.forEach((c,v)=>{const[x,y]=where(v,t);c.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);});
+      if(t<end&&out)frame=requestAnimationFrame(tick);else if(out)say('Everyone the crews could reach is in a shelter. Flood another crossing and replan.');if(t>=end)out=false;})(t0);
+  }
+  seg('vl-mode',i=>{mode=i;propose();});
+  id('vl-plan').onclick=propose;id('vl-go').onclick=approve;
+  id('vl-reset').onclick=()=>{flood=new Set(START);propose();};
+  flood=new Set(START);propose();
+});
+
+/* ================= DEJABUG: real handlers, recorded against a tiny shop and replayed without it ================= */
+opened('demo-dejabug',()=>{
+  class HttpError extends Error{constructor(status,code){super(code);this.status=status;this.code=code;}}
+  const CART='SELECT name, quantity, line_total FROM cart_items WHERE user_id = $1';
+  const COUPON='SELECT percent_off, expires_at FROM coupons WHERE code = $1';
+  const STOCK='SELECT count(*) FROM stock WHERE user_id = $1';
+  const NOON=Date.UTC(2026,11,31,12);
+  const BUGS=[
+    {click:'View cart',route:'GET /cart/total',want:{status:200,json:{total:'1348.00'}},
+     code:['rows.reduce((sum, line) => sum + line.line_total, 0)','rows.reduce((sum, line) => sum + Number(line.line_total), 0).toFixed(2)'],
+     why:'PostgreSQL returns numeric columns as text, so + joins them.',
+     run:async({pool,fixed})=>{const{rows}=await pool.query(CART,[7]);return{total:fixed?rows.reduce((s,l)=>s+Number(l.line_total),0).toFixed(2):rows.reduce((s,l)=>s+l.line_total,0)};}},
+    {click:'Estimate shipping',route:'POST /cart/shipping-estimate',want:{status:400,json:{error:'empty_cart'}},empty:true,
+     code:['rows.reduce((a, b) => a.quantity >= b.quantity ? a : b)','if (rows.length === 0) throw new HttpError(400, "empty_cart")'],
+     why:'reduce with no starting value throws on an empty cart.',
+     run:async({pool,fixed})=>{const{rows}=await pool.query(CART,[7]);if(fixed&&!rows.length)throw new HttpError(400,'empty_cart');const big=rows.reduce((a,b)=>a.quantity>=b.quantity?a:b);return{parcels:Math.ceil(big.quantity/5)};}},
+    {click:'Apply NEWYEAR',route:'POST /cart/coupon',want:{status:400,json:{error:'coupon_expired'}},
+     code:['const expired = now > coupon.expires_at','const expired = now >= coupon.expires_at'],
+     why:'The click landed on the exact millisecond the coupon expired. Only a recorded clock can repeat that.',
+     run:async({pool,now,fixed})=>{const{rows}=await pool.query(COUPON,['NEWYEAR']),t=now();if(fixed?t>=rows[0].expires_at:t>rows[0].expires_at)throw new HttpError(400,'coupon_expired');return{percentOff:rows[0].percent_off};}}
+  ];
+  let bug=0,tape=null;
+  const fixed=flip('dj-fix',()=>paint()),extra=flip('dj-extra');
+  function shop(empty,later){ /* the live database; it has moved on by the time anyone looks */
+    return async(sql,args)=>({rows:sql===CART?(empty&&!later?[]:later?[{name:'Mug',quantity:1,line_total:'249.00'}]:[{name:'Lamp',quantity:1,line_total:'1099.00'},{name:'Mug',quantity:1,line_total:'249.00'}]):sql===COUPON?[{percent_off:20,expires_at:NOON}]:[{count:3}]});
+  }
+  async function serve(b,pool,now,more){
+    try{if(more)await pool.query(STOCK,[7]);return{status:200,json:await b.run({pool,now,fixed:fixed()})};}
+    catch(e){if(e instanceof HttpError)return{status:e.status,json:{error:e.code}};return{status:500,json:{error:e.message}};}
+  }
+  async function hash(text){try{const d=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));return[...new Uint8Array(d)].slice(0,4).map(x=>x.toString(16).padStart(2,'0')).join('');}catch(e){return 'recorded';}}
+  const keyOf=(sql,args)=>sql.trim()+JSON.stringify(args);
+  async function record(){
+    const b=BUGS[bug],live=shop(b.empty,false),effects=[];
+    const pool={query:async(sql,args)=>{const r=await live(sql,args);effects.push({kind:'db',key:keyOf(sql,args),sql,rows:JSON.stringify(r.rows)});return r;}};
+    const now=()=>{effects.push({kind:'now',value:NOON});return NOON;};
+    const response=await serve(b,pool,now,false);
+    for(const e of effects)if(e.kind==='db')e.hash=await hash(e.key);
+    return{b,effects,response};
+  }
+  async function replay(){
+    const queue=new Map(),clock=tape.effects.filter(e=>e.kind==='now').map(e=>e.value),gone=[];
+    tape.effects.filter(e=>e.kind==='db').forEach(e=>queue.set(e.key,[...(queue.get(e.key)||[]),e]));
+    /* a divergence is written down before it is thrown, so a handler that catches it can't hide it */
+    const miss=m=>{gone.push(m);return new Error(m);};
+    const pool={query:async(sql,args)=>{const e=(queue.get(keyOf(sql,args))||[]).shift();if(!e)throw miss('Unrecorded query: '+sql);return{rows:JSON.parse(e.rows)};}};
+    const response=await serve(tape.b,pool,()=>{if(!clock.length)throw miss('Unrecorded clock read');return clock.shift();},extra());
+    return{response,gone,outcome:gone.length?'diverged':JSON.stringify(response)===JSON.stringify(tape.response)?'reproduced':'not reproduced'};
+  }
+  const show=r=>r.status+' '+JSON.stringify(r.json);
+  function paint(){const b=BUGS[bug];id('dj-code').textContent=b.code[fixed()?1:0];}
+  function lane(label,text,from,width,tone){return H('div',{class:'dj-lane'},H('b',null,label),H('span',null,H('i',{class:tone,style:`left:${from}%;width:${width}%`})),H('small',null,text));}
+  function timeline(){
+    const b=tape.b,bad=JSON.stringify(tape.response)!==JSON.stringify(b.want),rows=[lane('Click','“'+b.click+'”',2,3,'c'),lane('Request',b.route+' → '+tape.response.status,7,88,bad?'bad':''),lane('Handler','your Express code',18,68,'')];
+    tape.effects.forEach((e,i)=>rows.push(e.kind==='db'?lane('Query','#'+e.hash+' '+JSON.parse(e.rows).length+' rows',28+i*12,30,'q'):lane('Clock',new Date(e.value).toISOString().slice(11,23),66,3,'c')));
+    id('dj-time').replaceChildren(...rows);
+  }
+  const say=(head,text,bad)=>{id('dj-out').replaceChildren(H('b',{class:bad?'bad':null},head),text);};
+  async function crash(){
+    tape=await record();timeline();
+    say('Recorded','The visitor saw '+show(tape.response)+'. '+tape.b.why);
+    ['dj-replay','dj-live','dj-test'].forEach(x=>id(x).disabled=false);
+  }
+  function clear(){tape=null;id('dj-time').replaceChildren(H('p',{class:'dj-empty'},'Nothing recorded yet. Press the first button to be the unlucky visitor.'));say('Waiting','Break the shop first.');['dj-replay','dj-live','dj-test'].forEach(x=>id(x).disabled=true);paint();}
+  seg('dj-bugs',i=>{bug=i;clear();});
+  id('dj-break').onclick=crash;
+  id('dj-replay').onclick=async()=>{const r=await replay();say(r.outcome[0].toUpperCase()+r.outcome.slice(1),r.gone.length?r.gone[0]+'. DejaBug won’t invent an answer.':'Replay returned '+show(r.response)+(r.outcome==='reproduced'?', the same as the visitor got. No database was used.':'. Your fix changed the result.'),r.outcome==='diverged');};
+  id('dj-live').onclick=async()=>{const r=await serve(tape.b,{query:shop(tape.b.empty,true)},()=>NOON+61e3,false),same=JSON.stringify(r)===JSON.stringify(tape.response);say(same?'Same':'Can’t reproduce','A minute later the live shop returns '+show(r)+'. The data behind the bug has changed.',!same);};
+  id('dj-test').onclick=async()=>{const r=await replay(),ok=!r.gone.length&&JSON.stringify(r.response)===JSON.stringify(tape.b.want);say(ok?'Test passes':'Test fails','Expected '+show(tape.b.want)+(r.gone.length?', but the replay diverged.':', got '+show(r.response)+'.')+(ok?' Commit it and the bug can’t come back quietly.':''),!ok);};
+  clear();
+});
+
+/* ================= TWIN: the Spark scorer, on ten invented people ================= */
+opened('demo-twin',()=>{
+  const AREA={Python:'lang','C++':'lang',Go:'lang',React:'front',PyTorch:'ml',SQL:'data',Kubernetes:'cloud',Algorithms:'algo',Figma:'design',Rust:'lang'};
+  const INT={'Distributed systems':['lang','cloud','data'],'Language models':['ml','lang'],'Contest programming':['algo','lang'],'Product design':['design','front'],'Open source':['lang','cloud'],'Accessibility':['front','design','ml']};
+  const P=(n,org,ints,skills,cf,repos,links,days,wants)=>({n,org,ints:new Set(ints),skills:new Map(Object.entries(skills)),cf,repos:new Set(repos),links:new Set(links),days,wants:new Set(wants)});
+  const PEOPLE=[
+    P('Meera','IIT Madras',['Language models','Open source'],{PyTorch:2.6,Python:2.4},0,['acme/tokenkit'],['Kabir'],2,['build','research']),
+    P('Kabir','NIT Calicut',['Distributed systems','Open source'],{Go:2.8,Kubernetes:2.1},0,['acme/raftlib'],['Meera','Tara'],5,['build']),
+    P('Tara','VIT Chennai',['Contest programming'],{'C++':2.9,Algorithms:2.7},1980,[],['Kabir','Ravi'],1,['contest','mentor']),
+    P('Dev','NIT Calicut',['Contest programming','Distributed systems'],{'C++':1.6,Algorithms:1.5},1290,[],['Tara'],9,['contest','build']),
+    P('Zoya','NID',['Product design','Accessibility'],{Figma:2.8,React:1.9},0,[],[],3,['build']),
+    P('Ishaan','IIT Madras',['Language models','Distributed systems'],{PyTorch:1.8,Rust:1.7},0,['acme/tokenkit'],['Meera'],20,['build','research']),
+    P('Lena','TU Delft',['Distributed systems','Language models'],{Rust:2.9,Go:2.6,SQL:2.2},0,['acme/raftlib'],['Kabir','Ravi'],4,['mentor','research']),
+    P('Ravi','NIT Calicut',['Open source'],{Go:1.2},0,[],['Tara','Lena'],8,['build']),
+    P('Arjun','BITS Pilani',['Accessibility','Language models'],{Python:1.4,React:1.6},0,[],['Zoya'],60,['build','research']),
+    P('Noor','IISc',['Contest programming','Language models'],{Algorithms:1.8,Python:2.1},1310,[],[],6,['contest','research'])];
+  const GOALS=['build','contest','mentee','research'],NEEDS={build:'build',contest:'contest',mentee:'mentor',research:'research'};
+  /* interest, complement, graph, level: the weights in spark/engine.ts */
+  const WEIGHTS={build:[.3,.3,.2,.2],contest:[.25,0,.2,.55],mentee:[.3,0,.15,.55],research:[.45,.15,.2,.2]};
+  let goal=0;const likes=new Set(['Distributed systems','Language models']);
+  const gh=flip('tw-gh',()=>rank()),cf=flip('tw-cf',()=>rank()),typed=flip('tw-typed',()=>rank());
+  function you(){
+    const skills=new Map();
+    if(gh()){skills.set('Go',2.2);skills.set('Python',1.9);}
+    if(cf()){skills.set('C++',1.7);skills.set('Algorithms',1.4);}
+    return{n:'You',org:'NIT Calicut',ints:likes,skills,cf:cf()?1241:0,repos:new Set(gh()?['acme/raftlib']:[]),links:new Set(['Ravi']),days:0};
+  }
+  const tokens=t=>{const v=new Map();t.ints.forEach(i=>v.set('i:'+i,1));t.skills.forEach((s,k)=>{if(s>=.3)v.set('s:'+k,Math.min(1,s/3));});t.repos.forEach(r=>v.set('r:'+r,1));v.set('o:'+t.org,.5);return v;};
+  const cosine=(a,b)=>{let d=0,x=0,y=0;a.forEach((w,k)=>{x+=w*w;if(b.has(k))d+=w*b.get(k);});b.forEach(w=>y+=w*w);return x&&y?d/Math.sqrt(x*y):0;};
+  function pagerank(edges,from){
+    let rank=new Map([[from,1]]);
+    for(let i=0;i<30;i++){const next=new Map([[from,.15]]);
+      rank.forEach((r,n)=>{const e=edges.get(n);let sum=0;e&&e.forEach(w=>sum+=w);if(!sum){next.set(from,(next.get(from)||0)+.85*r);return;}e.forEach((w,to)=>next.set(to,(next.get(to)||0)+.85*r*w/sum));});
+      rank=next;}
+    return rank;
+  }
+  function rank(){
+    const u=you(),all=[u,...PEOPLE],raw=new Map(all.map(t=>[t,tokens(t)])),df=new Map();
+    raw.forEach(v=>v.forEach((_,k)=>df.set(k,(df.get(k)||0)+1)));
+    const idf=k=>Math.log((all.length+1)/((df.get(k)||0)+1))+1,vec=new Map(all.map(t=>[t,new Map([...raw.get(t)].map(([k,w])=>[k,w*idf(k)]))]));
+    const edges=new Map(),link=(a,b,w)=>{if(!edges.has(a))edges.set(a,new Map());edges.get(a).set(b,w);};
+    all.forEach(t=>{raw.get(t).forEach((w,k)=>{link('T:'+t.n,k,w);link(k,'T:'+t.n,w);});t.links.forEach(c=>link('T:'+t.n,'T:'+c,1));});
+    const pr=pagerank(edges,'T:You'),pool=PEOPLE.filter(v=>!u.links.has(v.n)),top=Math.max(...pool.map(v=>pr.get('T:'+v.n)||0),1e-9);
+    const areas=new Set([...u.ints].flatMap(i=>INT[i])),out=[];
+    for(const v of pool){
+      if(!v.wants.has(NEEDS[GOALS[goal]]))continue;
+      const interest=cosine(vec.get(u),vec.get(v)),graph=(pr.get('T:'+v.n)||0)/top,dom=new Set([...areas,...[...v.ints].flatMap(i=>INT[i])]);
+      const gap=(a,b)=>{let sum=0,best=null,top=0;a.skills.forEach((s,k)=>{if(s<1||!dom.has(AREA[k])||(b.skills.get(k)||0)>=.5)return;sum+=Math.min(1,s/3);if(s>top){top=s;best=k;}});return{sum,best};};
+      const theirs=gap(v,u),mine=gap(u,v),comp=Math.min(1,(theirs.sum+mine.sum)/4);
+      let level,ahead=null;const sum=t=>[...t.skills.values()].reduce((a,b)=>a+b,0);
+      if(goal===1)level=u.cf&&v.cf?Math.exp(-(((u.cf-v.cf)/300)**2)):.2;
+      else if(goal===2){let g=0,best=0;v.skills.forEach((s,k)=>{if(!areas.has(AREA[k]))return;const d=Math.max(0,s-(u.skills.get(k)||0));g+=d;if(d>best){best=d;ahead=k;}});level=Math.min(1,g/4+(u.cf&&v.cf>=u.cf+300?.3:0));}
+      else level=Math.max(0,1-Math.abs(Math.log((sum(u)+1)/(sum(v)+1)))/2.5);
+      const w=WEIGHTS[GOALS[goal]],mutual=[...u.links].filter(c=>v.links.has(c)).length;
+      const tie=(mutual===0?.95:1.1)*(u.org!==v.org?1.1:1),fresh=Math.max(.35,.5**(v.days/30));
+      const score=(w[0]*interest+w[1]*comp+w[2]*graph+w[3]*level)*tie*fresh;
+      const why=[],shared=[...v.ints].filter(i=>u.ints.has(i)),repo=[...v.repos].find(r=>u.repos.has(r));
+      if(repo)why.push('you’ve both had work merged into '+repo);
+      if(goal===1&&u.cf&&v.cf&&level>.5)why.push('you’re both rated around '+Math.round((u.cf+v.cf)/100)*50+' on Codeforces');
+      if(goal===2&&ahead)why.push(v.n+' is ahead in '+ahead);
+      if(shared.length)why.push('you both care about '+shared.join(' and ').toLowerCase());
+      if(theirs.best&&mine.best)why.push(v.n+' brings '+theirs.best+' where you bring '+mine.best);else if(theirs.best)why.push(v.n+' brings '+theirs.best);
+      const text=why.slice(0,2).join('; ');
+      out.push({v,score,parts:[interest,comp,graph,level].map((x,i)=>x*w[i]),why:text?text[0].toUpperCase()+text.slice(1)+'.':'A friend of a friend.'});
+    }
+    out.sort((a,b)=>b.score-a.score);
+    /* MMR keeps the three picks from being copies of each other */
+    const best=[],max=out.length?out[0].score:1;
+    while(best.length<3&&out.length){let at=0,hi=-9;out.forEach((c,i)=>{const near=Math.max(0,...best.map(b=>cosine(vec.get(b.v),vec.get(c.v)))),x=.7*c.score/max-.3*near;if(near<.9&&x>hi){hi=x;at=i;}});best.push(out.splice(at,1)[0]);}
+    const names=['Shared interests','Skills that fit','Near in the graph','Level'];
+    id('tw-list').replaceChildren(...best.map(b=>H('li',null,H('div',{class:'tw-h'},H('b',null,b.v.n),H('span',null,b.v.org),H('i',null,b.score.toFixed(2))),H('p',null,b.why),H('div',{class:'tw-bar','aria-hidden':'true'},...b.parts.map((x,i)=>H('i',{class:'k'+i,style:`width:${(100*x/.8).toFixed(1)}%`,title:names[i]}))))));
+    const got=[...u.skills].map(([k,s])=>H('li',null,H('b',null,k),H('span',{class:'hs ok'},s>=2?'Strong':'Solid')));
+    if(typed())got.push(H('li',{class:'self'},H('b',null,'Kubernetes'),H('span',{class:'hs retry'},'Self-reported')));
+    id('tw-skills').replaceChildren(...(got.length?got:[H('li',{class:'self'},'No receipts yet, so no skills are claimed.')]));
+    id('tw-note').textContent=typed()?'The typed skill shows on the profile but moves no score. No receipt, no claim.':u.skills.size?'Every skill here comes from an account you proved is yours.':'Connect an account and watch the picks change.';
+  }
+  id('tw-likes').replaceChildren(...Object.keys(INT).map(i=>H('button',{type:'button',class:'btn','aria-pressed':String(likes.has(i)),onclick:e=>{const b=e.currentTarget;likes.has(i)?likes.delete(i):likes.add(i);b.setAttribute('aria-pressed',String(likes.has(i)));rank();}},i)));
+  seg('tw-goal',i=>{goal=i;rank();});rank();
+});
+
+/* ================= SWITCHYARD: the gateway's scoring rule, fed the same burst under three policies ================= */
+opened('demo-switchyard',()=>{
+  const SLA=250,COST=35,QUEUE=3,CAP=[6,4],SERVICE=[34,43],POL=['adaptive','gpu_only','round_robin'],NAME=['Telemetry-aware','GPU only','Round robin'];
+  const R=rng(7),TRACE=Array.from({length:90},(_,i)=>{const hard=R()<.28;return{id:i+1,t:i*3.1+R()*2,hard,score:hard?.62+R()*.35:.04+R()*.34,tokens:hard?120+R()*300:20+R()*60,bytes:hard?900+R()*2600:80+R()*300,wobble:.85+R()*.3};});
+  let gpu=true,policy=0,frame=0;const done=[null,null,null];
+  function simulate(mode){
+    const busy=[0,0],wait=[[],[]],work=[0,0],log=[],out=[],tail=[];let sent=0,shed=0,wrong=0,rr=0,ok=0,lat=[];
+    const ev=TRACE.map(r=>({t:r.t,r})),push=e=>{let i=ev.length;while(i&&ev[i-1].t>e.t)i--;ev.splice(i,0,e);};
+    const snap=(t,line)=>log.push({t,busy:busy.slice(),wait:wait.map(w=>w.map(r=>r.hard)),on:[out.filter(o=>o.k===0&&!o.end).map(o=>o.r.hard),out.filter(o=>o.k===1&&!o.end).map(o=>o.r.hard)],ok,shed,line});
+    const start=(k,r,t)=>{busy[k]++;const d=SERVICE[k]*size(r)*r.wobble,o={k,r,end:0};out.push(o);work[k]+=d;push({t:t+d,end:o,at:r.at});};
+    const size=r=>.72+Math.min(2,r.tokens/256)*.28+Math.min(1.5,r.bytes/4000)*.4;
+    /* State::plan from gateway/state.hpp */
+    function plan(r){
+      const need=r.score>=.5,c=[0,1].map(k=>{
+        const load=busy[k]+wait[k].length,waves=Math.max(0,load+1-CAP[k])/CAP[k],eta=SERVICE[k]*(size(r)+waves);
+        let goal=eta+(k?COST:r.score*Math.min(SLA*.25,COST*1.5)),block='';
+        if(k&&!need)goal+=Math.max(0,(tail.length?Math.max(...tail.slice(-20)):0)-SLA*.7)*.4;
+        if(k&&!gpu)block='unhealthy';else if(mode===1&&!k)block='gpu_only_policy';else if(mode===0&&!k&&need)block='quality_floor';
+        else if(load>=CAP[k]+QUEUE)block='queue_full';else if(mode===0&&eta>SLA)block='latency_budget';
+        return{goal,block};});
+      let k=-1;
+      if(mode===2){for(const i of [rr,1-rr])if(!c[i].block){k=i;break;}rr=1-rr;}
+      else [0,1].forEach(i=>{if(!c[i].block&&(k<0||c[i].goal<c[k].goal))k=i;});
+      const full=c.some(x=>x.block==='queue_full'||x.block==='latency_budget');
+      return{k,why:k<0?(full?'capacity_exhausted':'eligible_worker_unavailable'):mode===1?'gpu_only':mode===2?'round_robin':need?'quality_floor':k?'gpu_spillover':'cpu_preferred'};
+    }
+    while(ev.length){
+      const e=ev.shift();
+      if(e.r){const r=Object.assign({},e.r,{at:e.t});sent++;const p=plan(r);
+        if(p.k<0){shed++;snap(e.t,`#${r.id} ${r.hard?'hard':'easy'} → ${p.why==='capacity_exhausted'?429:503} ${p.why}`);}
+        else{if(r.hard&&!p.k)wrong++;busy[p.k]<CAP[p.k]?start(p.k,r,e.t):wait[p.k].push(r);snap(e.t,`#${r.id} ${r.hard?'hard':'easy'} → ${p.k?'GPU':'CPU'} ${p.why}`);}
+      }else{const o=e.end;o.end=1;busy[o.k]--;ok++;lat.push(e.t-e.at);if(o.k)tail.push(e.t-e.at);if(wait[o.k].length)start(o.k,wait[o.k].shift(),e.t);snap(e.t);}
+    }
+    lat.sort((a,b)=>a-b);
+    return{log,ok,shed,wrong,p95:lat[Math.floor(lat.length*.95)]||0,gpu:work[1],each:ok?work[1]/ok:0};
+  }
+  const slot=(hard,wait)=>H('i',{class:(hard==null?'':hard?'hard':'easy')+(wait?' q':'')});
+  function paint(s){
+    [0,1].forEach(k=>{const box=id(k?'sy-gpu':'sy-cpu');box.replaceChildren(...Array.from({length:CAP[k]},(_,i)=>slot(s.on[k][i])),...Array.from({length:QUEUE},(_,i)=>slot(s.wait[k][i],true)));box.parentNode.classList.toggle('off',k===1&&!gpu);});
+  }
+  const idle={on:[[],[]],wait:[[],[]],ok:0,shed:0};
+  function table(){id('sy-table').tBodies[0].replaceChildren(...NAME.map((n,i)=>{const d=done[i];return H('tr',{class:i===policy?'on':null},H('th',{scope:'row'},n),...(d?[d.ok+' / 90',Math.round(d.p95)+' ms',d.each.toFixed(1)+' ms',String(d.wrong)]:['–','–','–','–']).map(x=>H('td',null,x)));}));}
+  function burst(){
+    cancelAnimationFrame(frame);const r=simulate(policy),t0=performance.now(),mine=policy;let at=0;const lines=[];
+    id('sy-note').textContent='90 requests in 0.3 seconds, slowed down 14 times.';
+    (function tick(now){const t=RM?1e9:(now-t0)/14;let s;
+      while(at<r.log.length&&r.log[at].t<=t){s=r.log[at++];if(s.line)lines.push(s.line);}
+      if(s){paint(s);id('sy-live').textContent=s.ok+' answered, '+s.shed+' turned away';id('sy-log').replaceChildren(...lines.slice(-4).reverse().map(l=>H('li',null,l)));}
+      if(at<r.log.length)frame=requestAnimationFrame(tick);
+      else{done[mine]=r;table();id('sy-note').textContent=r.ok+' of 90 answered. '+(r.wrong?r.wrong+' hard prompts went to the small CPU model.':'No hard prompt was sent to the small CPU model.')+(done.every(Boolean)?' Compare the three rows.':' Now try another policy on the same burst.');}
+    })(t0);
+  }
+  seg('sy-policy',i=>{policy=i;table();});
+  id('sy-burst').onclick=burst;
+  flip('sy-kill',on=>{gpu=!on;done.fill(null);table();paint(idle);id('sy-note').textContent=on?'GPU worker is down. Hard prompts now get a 503 instead of a weaker answer. Send the burst.':'GPU worker is back.';});
+  paint(idle);table();
+});
+
+/* ================= FAULTLINE: the repo's own trained transformer, run in FP32 and INT8 side by side ================= */
+opened('demo-faultline',()=>{
+  const note=t=>id('fl-note').textContent=t;
+  note('Loading the 32K-parameter model.');
+  fetch('data/faultline.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(start).catch(()=>note('The model file didn’t load. Reload the page to try again.'));
+  function start(M){
+    const {n:N,d:D}=M,w={},raw=Uint8Array.from(atob(M.f16),c=>c.charCodeAt(0)),dv=new DataView(raw.buffer);let at=0;
+    const half=h=>{const s=h>>15?-1:1,e=h>>10&31,f=h&1023;return s*(e?2**(e-15)*(1+f/1024):2**-14*f/1024);};
+    for(const [name,shape] of M.tensors){const len=shape.reduce((a,b)=>a*b),x=new Float32Array(len);for(let i=0;i<len;i++,at+=2)x[i]=half(dv.getUint16(at,true));w[name]=x;}
+    const G=[['embed','embedding']];let x='embed';
+    for(const b of ['b0.','b1.']){const add=(n,op,...i)=>{G.push([b+n,op,...i]);return b+n;};
+      const h=add('norm1','norm',x),[q,k,v]=['q','k','v'].map(t=>add(t,'linear',h)),s=add('scores','scores',q,k),a=add('attention','softmax',s),c=add('context','matmul',a,v),y=add('out','linear',c),z=add('skip','add',x,y),h2=add('norm2','norm',z),u=add('up','linear',h2),r=add('relu','relu',u),d=add('down','linear',r);x=add('residual','add',z,d);}
+    G.push(['norm','norm',x],['last','last','norm'],['head','linear','last']);
+    const LIN=G.filter(g=>g[1]==='linear').map(g=>g[0]);
+    const rint=v=>{const f=Math.floor(v),r=v-f;return r<.5?f:r>.5?f+1:f%2?f+1:f;}; /* round half to even, as NumPy does */
+    const q8=(v,s)=>clamp(rint(v/s),-127,127),Q={};
+    for(const n of LIN){const W=w[n+'.weight'],cols=n.endsWith('down')?64:D,rows=W.length/cols,sc=new Float64Array(rows),I=new Int8Array(W.length);
+      for(let r=0;r<rows;r++){let m=0;for(let c=0;c<cols;c++)m=Math.max(m,Math.abs(W[r*cols+c]));sc[r]=Math.max(m/127,1e-9);for(let c=0;c<cols;c++)I[r*cols+c]=q8(W[r*cols+c],sc[r]);}
+      Q[n]={I,sc,rows,cols};}
+    /* one forward pass; `low` decides which linear operations run in INT8 */
+    function forward(ids,low,scale){
+      const st={};
+      for(const [name,op,a,b] of G){
+        const A=st[a],B=st[b];let o;
+        if(op==='embedding'){o=new Float32Array(N*D);ids.forEach((t,i)=>{for(let c=0;c<D;c++)o[i*D+c]=w['token.weight'][t*D+c]+w.pos[i*D+c];});}
+        else if(op==='norm'){o=new Float32Array(A.length);const W=w[name+'.weight'],b0=w[name+'.bias'];
+          for(let i=0;i<A.length;i+=D){let m=0,s=0;for(let c=0;c<D;c++)m+=A[i+c]/D;for(let c=0;c<D;c++)s+=(A[i+c]-m)**2/D;s=Math.sqrt(s+1e-5);for(let c=0;c<D;c++)o[i+c]=(A[i+c]-m)/s*W[c]+b0[c];}}
+        else if(op==='linear'){const {I,sc,rows,cols}=Q[name],W=w[name+'.weight'],b0=w[name+'.bias'],T=A.length/cols;o=new Float32Array(T*rows);
+          if(low(name)){const step=Math.max(1e-9,M.ranges[name]*scale/127),X=Int8Array.from(A,v=>q8(v,step));for(let t=0;t<T;t++)for(let r=0;r<rows;r++){let s=0;for(let c=0;c<cols;c++)s+=X[t*cols+c]*I[r*cols+c];o[t*rows+r]=s*sc[r]*step+b0[r];}}
+          else for(let t=0;t<T;t++)for(let r=0;r<rows;r++){let s=0;for(let c=0;c<cols;c++)s+=A[t*cols+c]*W[r*cols+c];o[t*rows+r]=s+b0[r];}}
+        else if(op==='scores'){o=new Float32Array(N*N);for(let i=0;i<N;i++)for(let j=0;j<N;j++){let s=0;for(let c=0;c<D;c++)s+=A[i*D+c]*B[j*D+c];o[i*N+j]=s/Math.sqrt(D);}}
+        else if(op==='softmax'){o=new Float32Array(N*N);for(let i=0;i<N;i++){let m=-1e9,s=0;for(let j=0;j<=i;j++)m=Math.max(m,A[i*N+j]);for(let j=0;j<=i;j++)s+=Math.exp(A[i*N+j]-m);for(let j=0;j<=i;j++)o[i*N+j]=Math.exp(A[i*N+j]-m)/s;}}
+        else if(op==='matmul'){o=new Float32Array(N*D);for(let i=0;i<N;i++)for(let j=0;j<=i;j++)for(let c=0;c<D;c++)o[i*D+c]+=A[i*N+j]*B[j*D+c];}
+        else if(op==='add')o=A.map((v,i)=>v+B[i]);
+        else if(op==='relu')o=A.map(v=>Math.max(v,0));
+        else o=A.slice((N-1)*D);
+        st[name]=o;
+      }
+      return st;
+    }
+    const vocab=new Map(M.vocab.map((t,i)=>[t,i])),top=l=>l.indexOf(Math.max(...l)),soft=l=>{const m=Math.max(...l),e=[...l].map(v=>Math.exp(v-m)),s=e.reduce((a,b)=>a+b);return e.map(v=>v/s);};
+    const encode=t=>{const terms=[...(t.toLowerCase().match(/[a-z0-9]+/g)||[]).slice(1-N),'<next>'];return[...Array(N-terms.length).fill('<pad>'),...terms].map(t=>vocab.get(t)??1);};
+    const margin=(l,i)=>l[i]-Math.max(...[...l].filter((_,k)=>k!==i));
+    const bytes=f=>Object.entries(w).reduce((a,[k,v])=>{const n=k.replace('.weight','');return a+(k.endsWith('.weight')&&LIN.includes(n)&&!f.has(n)?v.length+4*(1+Q[n].rows):v.length*4);},0);
+    const input=id('fl-text'),range=id('fl-range'),fixed=new Set();let pick=0;
+    const LONG={q:'query',k:'key',v:'value',out:'output',up:'expand',down:'shrink',head:'answer'};
+    function bars(where,l,good){const p=soft(l),o=[...p.keys()].sort((a,b)=>p[b]-p[a]).slice(0,3);
+      id(where).replaceChildren(...o.map((k,i)=>H('div',{class:i?'':'first'+(k===good?'':' wrong')},H('b',null,M.labels[k]),H('span',null,H('i',{style:`width:${(p[k]*100).toFixed(1)}%`})),H('small',null,Math.round(p[k]*100)+'%'))));return o[0];}
+    function update(text){
+      const ids=encode(input.value),scale=range.value/100,ref=forward(ids,()=>false,1),low=forward(ids,n=>!fixed.has(n),scale);
+      const a=bars('fl-ref',ref.head,top(ref.head)),b=bars('fl-low',low.head,a);
+      const err=Object.fromEntries(LIN.map(n=>{let d=0,s=0;ref[n].forEach((v,i)=>{d+=(low[n][i]-v)**2;s+=v*v;});return[n,Math.sqrt(d/s)];}));
+      id('fl-ops').replaceChildren(...LIN.map(n=>{const[blk,op]=n==='head'?['','head']:n.split('.');
+        return H('button',{type:'button','data-op':n,'aria-pressed':String(fixed.has(n)),'aria-label':(blk?'Block '+(+blk[1]+1)+' ':'')+LONG[op]+', error '+Math.round(err[n]*100)+' percent, '+(fixed.has(n)?'FP32':'INT8'),
+          onclick:()=>{fixed.has(n)?fixed.delete(n):fixed.add(n);update();id('fl-ops').querySelector(`[data-op="${n}"]`).focus({preventScroll:true});}},
+          H('b',null,(blk?'B'+(+blk[1]+1)+' ':'')+LONG[op]),H('span',null,H('i',{style:`width:${clamp(err[n]*100,1,100)}%`})),H('small',null,fixed.has(n)?'FP32':Math.round(err[n]*100)+'%'));}));
+      id('fl-scale').textContent=range.value+'%';
+      id('fl-size').textContent=(bytes(fixed)/1024).toFixed(1)+' KB against '+(bytes(new Set(LIN))/1024).toFixed(1)+' KB in FP32';
+      const unk=ids.filter(i=>i===1).length;
+      note(text||(a===b?'INT8 agrees with FP32: '+M.labels[a]+'.':'INT8 changed the answer from '+M.labels[a]+' to '+M.labels[b]+'. Which operation did it?')+(unk?' '+unk+(unk>1?' words are':' word is')+' outside the model’s 120-word vocabulary.':''));
+      return{ids,scale,a,b,low};
+    }
+    id('fl-find').onclick=()=>{
+      const s=update();if(s.a===s.b){note('Nothing to repair: both versions say '+M.labels[s.a]+'. Lower the calibration range to break it.');return;}
+      const t=s.a,base=margin(s.low.head,t),ranked=LIN.filter(n=>!fixed.has(n)).map(n=>{const l=forward(s.ids,m=>m!==n&&!fixed.has(m),s.scale).head;return{n,gain:margin(l,t)-base,ok:top(l)===t};}).sort((p,q)=>q.gain-p.gain),b=ranked[0];
+      fixed.add(b.n);update('Tried '+ranked.length+' single repairs. Running only '+b.n+' in FP32 moves the margin by '+(b.gain>0?'+':'')+b.gain.toFixed(2)+(b.ok?' and brings '+M.labels[t]+' back.':', which helps but isn’t enough yet. Find another.'));
+    };
+    id('fl-next').onclick=()=>{pick=(pick+1)%M.cases.length;input.value=M.cases[pick];fixed.clear();update();};
+    id('fl-reset').onclick=()=>{fixed.clear();range.value=25;update();};
+    input.oninput=()=>update();range.oninput=()=>update();input.value=M.cases[0];update();
+    ['fl-find','fl-next','fl-reset'].forEach(b=>id(b).disabled=false);
+  }
+});
+
+/* ================= FUZZNUM: hunt for floating-point bugs against a 1,500-bit reference ================= */
+opened('demo-fuzznum',()=>{
+  const P=1500n,ONE=1n<<P,f64=new Float64Array(1),u64=new BigUint64Array(f64.buffer);
+  const parts=x=>{f64[0]=x;const b=u64[0],e=Number(b>>52n&2047n),m=b&0xfffffffffffffn;return{s:b>>63n?-1n:1n,m:e?m|1n<<52n:m,e:(e||1)-1075};};
+  const fx=x=>{const{s,m,e}=parts(x),k=P+BigInt(e);return s*(k>=0n?m<<k:m>>-k);}; /* a double as an exact fixed-point integer */
+  const mul=(a,b)=>a*b>>P,div=(a,b)=>(a<<P)/b,abs=a=>a<0n?-a:a;
+  const size=a=>{const h=abs(a).toString(16);return(h.length-1)*4+(32-Math.clz32(parseInt(h[0],16)));};
+  const out=a=>{if(!a)return 0;const n=size(a),sh=n-64,m=sh>0?abs(a)>>BigInt(sh):abs(a),e=(sh>0?sh:0)-Number(P);let v=Number(m);for(let k=e;k;){const s=clamp(k,-1000,1000);v*=2**s;k-=s;}return a<0n?-v:v;};
+  function sqrt(a){if(!a)return 0n;let n=a<<P,x=1n<<BigInt((size(n)>>1)+1);for(;;){const y=x+n/x>>1n;if(y>=x)return x;x=y;}}
+  function atanh2(z){let t=z,s=0n;const q=mul(z,z);for(let k=1n;t;k+=2n){s+=t/k;t=mul(t,q);}return 2n*s;}
+  const LN2=atanh2(ONE/3n);
+  const ln=y=>{const k=size(y)-1-Number(P),m=k>=0?y>>BigInt(k):y<<BigInt(-k);return BigInt(k)*LN2+atanh2(div(m-ONE,m+ONE));};
+  const exp=x=>{let t=ONE,s=0n;const r=x>>16n;for(let k=1n;t;k++){s+=t;t=mul(t,r)/k;}for(let i=0;i<16;i++)s=mul(s,s);return s;};
+  const sin=x=>{let t=x,s=0n;const q=mul(x,x);for(let k=1n;abs(t)>1n;k+=2n){s+=t;t=-mul(t,q)/((k+1n)*(k+2n));}return s;};
+  const F=[
+    {code:['Math.log(1 + x)','Math.log1p(x)'],cause:'1 + x rounds away the small digits of x before the log sees them.',lo:-200,hi:6,f:x=>Math.log(1+x),g:Math.log1p,ref:x=>Math.abs(x)<1e-9?atanh2(div(fx(x),2n*ONE+fx(x))):ln(ONE+fx(x))},
+    {code:['Math.exp(x) - 1','Math.expm1(x)'],cause:'exp(x) is so close to 1 that subtracting 1 leaves only rounding noise.',lo:-200,hi:1.4,f:x=>Math.exp(x)-1,g:Math.expm1,ref:x=>exp(fx(x))-ONE},
+    {code:['Math.sqrt(x*x + y*y)','Math.hypot(x, y)'],cause:'The squares overflow or underflow even though the answer fits.',lo:-200,hi:200,two:true,f:(x,y)=>Math.sqrt(x*x+y*y),g:Math.hypot,ref:(x,y)=>sqrt(mul(fx(x),fx(x))+mul(fx(y),fx(y)))},
+    {code:['1 - Math.cos(x)','2 * Math.sin(x / 2) ** 2'],cause:'cos(x) rounds to 1, so the difference is lost.',lo:-150,hi:.45,f:x=>1-Math.cos(x),g:x=>2*Math.sin(x/2)**2,ref:x=>{const s=sin(fx(x)>>1n);return 2n*mul(s,s);}},
+    {code:['Math.sqrt(x + 1) - Math.sqrt(x)','1 / (Math.sqrt(x + 1) + Math.sqrt(x))'],cause:'Two nearly equal square roots cancel.',lo:-3,hi:18,f:x=>Math.sqrt(x+1)-Math.sqrt(x),g:x=>1/(Math.sqrt(x+1)+Math.sqrt(x)),ref:x=>sqrt(fx(x)+ONE)-sqrt(fx(x))}
+  ];
+  const LIMIT=32,canvas=id('fz-plot');let target=0,fix=false,run=0,dots=[];
+  /* error in units in the last place, measured against the exact value */
+  function ulps(t,args){const r=t.ref(...args),y=(fix?t.g:t.f)(...args);if(!Number.isFinite(y))return{e:Infinity,y,r};if(!r)return{e:0,y,r};const gap=abs(fx(y)-r),u=BigInt(Math.max(0,size(r)-53));return{e:gap>>u>(1n<<60n)?1e18:Number(gap*1024n>>u)/1024,y,r};}
+  function plot(){
+    const t=F[target],c=canvas.getContext('2d'),dpr=Math.min(2,devicePixelRatio||1),W=canvas.clientWidth,Ht=210,css=getComputedStyle(canvas),col=n=>css.getPropertyValue(n).trim();
+    canvas.width=W*dpr;canvas.height=Ht*dpr;c.scale(dpr,dpr);
+    const X=v=>44+(v-t.lo)/(t.hi-t.lo)*(W-58),Y=e=>Ht-30-Math.min(17,Math.log10(1+e))/17*(Ht-48);
+    c.font='11px "JetBrains Mono",monospace';c.fillStyle=col('--fg-2');c.strokeStyle=col('--line');c.lineWidth=1;
+    for(const e of [0,4,8,12,16]){const y=Y(10**e-(e?0:1));c.beginPath();c.moveTo(44,y);c.lineTo(W-10,y);c.stroke();c.fillText(e?'1e'+e:'0',8,y+4);}
+    for(let i=0;i<=4;i+=W<460?2:1){const v=t.lo+(t.hi-t.lo)*i/4;c.textAlign=i===4?'right':i?'center':'left';c.fillText('1e'+Math.round(v),X(v),Ht-10);}c.textAlign='left';
+    c.setLineDash([5,4]);c.strokeStyle=col('--fg');c.beginPath();c.moveTo(44,Y(LIMIT));c.lineTo(W-10,Y(LIMIT));c.stroke();c.setLineDash([]);
+    for(const d of dots){c.fillStyle=d.e>LIMIT?col('--c2'):col('--c1');const s=d.best?9:4,y=Y(d.e);if(d.e===Infinity){c.fillRect(X(d.v)-2,y-6,4,10);}else c.fillRect(X(d.v)-s/2,y-s/2,s,s);}
+  }
+  const show=x=>{const s=String(x);return s.length>20?x.toPrecision(17):s;};
+  async function hunt(){
+    const my=++run,t=F[target],R=rng(20+target*7+my);dots=[];
+    const draw=()=>{const a=[10**(t.lo+R()*(t.hi-t.lo))];if(t.two)a.push(a[0]*(R()<.3?0:R()));return a;};
+    const fits=a=>a[0]>=10**t.lo&&a[0]<=10**t.hi;
+    let best=null,tested=0;
+    const test=a=>{const u=ulps(t,a);tested++;const d={v:Math.log10(a[0]),e:u.e,a,u};dots.push(d);if(!best||u.e>best.e)best=d;return d;};
+    id('fz-run').disabled=true;id('fz-note').textContent='Searching.';
+    for(let i=0;i<40;i++){if(my!==run)return;for(let k=0;k<5;k++){
+        /* first spread out, then climb from the worst input found so far */
+        let a=draw();if(i>=16&&best.e!==Infinity){a=best.a.map(x=>x*(R()<.5?2**Math.round(normal(R)*3):1+normal(R)*1e-3));if(!fits(a))a=draw();}test(a);}
+      if(!RM){plot();await wait(24);}}
+    if(my!==run)return;
+    let found=best;
+    if(best.e>LIMIT){ /* shrink: the plainest input that still fails */
+      for(const s of [1,2,3]){const a=best.a.map(x=>Number(x.toPrecision(s)));if(a.every((x,i)=>x||!best.a[i])&&ulps(t,a).e>Math.min(best.e,1e3)/4){found=test(a);break;}}
+      found.best=true;
+    }
+    plot();
+    const u=ulps(t,found.a),bad=u.e>LIMIT;
+    id('fz-facts').replaceChildren(...[['Input',found.a.map((x,i)=>'xy'[i]+' = '+show(x)).join(', ')],['Returned',show(u.y)],['Exact',show(out(u.r))],['Error',u.e===Infinity?'not a finite number':u.e<100?u.e.toFixed(2)+' ULP':u.e.toExponential(2)+' ULP']].map(([k,v],i)=>H('div',null,H('dt',null,k),H('dd',{class:bad&&(i===1||i===3)?'bad':null},v))));
+    id('fz-note').textContent=bad?'Bug found in '+tested+' tries. '+t.cause:(fix?'Rewrite accepted: ':'Clean: ')+tested+' inputs, and the worst is '+(u.e<100?u.e.toFixed(2):u.e.toExponential(1))+' ULP off.';
+    id('fz-run').disabled=false;id('fz-fix').disabled=!bad&&!fix;
+  }
+  function choose(){run++;dots=[];const t=F[target];id('fz-code').textContent=t.code[fix?1:0];id('fz-fix').setAttribute('aria-pressed',String(fix));id('fz-run').disabled=false;plot();
+    id('fz-facts').replaceChildren(...['Input','Returned','Exact','Error'].map(k=>H('div',null,H('dt',null,k),H('dd',null,'–'))));}
+  seg('fz-targets',i=>{target=i;fix=false;choose();id('fz-fix').disabled=true;id('fz-note').textContent='Press Hunt for bugs.';});
+  id('fz-run').onclick=hunt;id('fz-fix').onclick=()=>{fix=!fix;choose();hunt();};
+  addEventListener('resize',()=>canvas.clientWidth&&plot());new MutationObserver(plot).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  choose();id('fz-fix').disabled=true;
+});
+
+/* ================= INFEROPS: a release gate with the repo's statistics, on freshly simulated noise ================= */
+opened('demo-inferops',()=>{
+  const B=300,CASES=40,PER=24;
+  const METRICS=[['ttft','First token, p95',25,60,1],['lat','Latency, p95',15,30,1],['tps','Output speed',10,25,-1],['ok','Correct answers',1,2,-1]];
+  /* what really changed in each scenario: multipliers, and test cases that flip to wrong */
+  const TRUTH=[{ttft:1,lat:1,tps:1,lost:0,name:'Nothing really changed'},{ttft:.85,lat:.74,tps:1.34,lost:6,name:'INT4 is faster but got 6 of 40 answers wrong'},{ttft:2.3,lat:1.42,tps:.97,lost:0,name:'Requests now wait for a free slot'}];
+  let pick=0,seed=11;
+  const lgam=x=>{const c=[76.18009172947146,-86.50532032941677,24.01409824083091,-1.231739572450155,.001208650973866179,-5.395239384953e-6];let y=x,t=x+5.5,s=1.000000000190015;t-=(x+.5)*Math.log(t);for(const k of c)s+=k/++y;return-t+Math.log(2.5066282746310005*s/x);};
+  function beta(x,a,b){if(x<=0)return 0;if(x>=1)return 1;if(x>(a+1)/(a+b+2))return 1-beta(1-x,b,a);
+    let c=1,d=1-(a+b)*x/(a+1);d=1/(Math.abs(d)<1e-300?1e-300:d);let h=d;
+    for(let m=1;m<200;m++){let n=m*(b-m)*x/((a+2*m-1)*(a+2*m));d=1/(1+n*d);c=1+n/c;h*=d*c;n=-(a+m)*(a+b+m)*x/((a+2*m)*(a+2*m+1));d=1/(1+n*d);c=1+n/c;h*=d*c;if(Math.abs(d*c-1)<1e-12)break;}
+    return Math.exp(a*Math.log(x)+b*Math.log(1-x)+lgam(a+b)-lgam(a)-lgam(b))/a*h;}
+  const tcdf=(t,v)=>{const p=.5*beta(v/(v+t*t),v/2,.5);return t>0?1-p:p;},solve=(f,p,lo,hi)=>{for(let i=0;i<70;i++){const m=(lo+hi)/2;f(m)<p?lo=m:hi=m;}return lo;},tppf=(p,v)=>solve(t=>tcdf(t,v),p,-200,200),ncdf=z=>tcdf(z,1e7);
+  const quant=(a,q)=>{const s=Float64Array.from(a).sort(),k=(s.length-1)*q,f=Math.floor(k);return s[f]+(s[Math.min(f+1,s.length-1)]-s[f])*(k-f);};
+  const mean=a=>a.reduce((x,y)=>x+y,0)/a.length;
+  function measure(R,truth,reps){ /* runs share a server, so each run also drifts as a whole */
+    const side=k=>Array.from({length:reps},()=>{const d=normal(R)*.07,r={ttft:[],lat:[]};for(let i=0;i<PER;i++){r.ttft.push(180*(k?truth.ttft:1)*Math.exp(d*1.4+normal(R)*.28));r.lat.push(1900*(k?truth.lat:1)*Math.exp(d+normal(R)*.2));}r.tps=42*(k?truth.tps:1)*Math.exp(-d+normal(R)*.03);return r;});
+    const order=[...Array(CASES).keys()].sort(()=>R()-.5),pass=k=>order.map((_,i)=>i<CASES-2&&!(k&&i<truth.lost));
+    return{a:side(0),b:side(1),pa:pass(0),pb:pass(1)};
+  }
+  /* hierarchical bootstrap: resample runs first, then requests inside each run */
+  function boot(a,b,R){
+    const k=a.length,re=s=>{const o=[];for(let i=0;i<k;i++){const r=s[R()*k|0];for(let j=0;j<r.length;j++)o.push(r[R()*r.length|0]);}return quant(o,.95);};
+    const eff=Math.log(quant(b.flat(),.95)/quant(a.flat(),.95)),d=Array.from({length:B},()=>Math.log(re(b)/re(a))),df=2*k-2,inf=Math.sqrt(k/(k-1)),tail=ncdf(-inf*tppf(.975,df)),m=mean(d),se=Math.sqrt(d.reduce((s,x)=>s+(x-m)**2,0)/(B-1))*inf;
+    return{eff,lo:quant(d,tail),hi:quant(d,1-tail),p:1-tcdf(eff/se,df)};
+  }
+  function welch(a,b){const x=a.map(Math.log),y=b.map(Math.log),v=s=>{const m=mean(s);return s.reduce((t,q)=>t+(q-m)**2,0)/(s.length-1)/s.length;},va=v(x),vb=v(y),eff=mean(y)-mean(x),se=Math.sqrt(va+vb),df=(va+vb)**2/((va**2+vb**2)/(a.length-1)),h=tppf(.975,df)*se;return{eff,lo:eff-h,hi:eff+h,p:1-tcdf(-eff/se,df)};}
+  function paired(pa,pb,R){const n=pa.length,d=pa.map((x,i)=>pb[i]-x),worse=d.filter(x=>x<0).length,ch=d.filter(x=>x).length,eff=mean(d);let p=1;
+    if(ch){p=0;let c=1;for(let i=0;i<=ch;i++){if(i>=worse)p+=c;c=c*(ch-i)/(i+1);}p/=2**ch;const s=Array.from({length:B},()=>{let t=0;for(let i=0;i<n;i++)t+=d[R()*n|0];return t/n;}),tail=ncdf(-Math.sqrt(n/(n-1))*tppf(.975,n-1));return{eff,lo:quant(s,tail),hi:quant(s,1-tail),p};}
+    const b=1-.025**(1/n);return{eff,lo:-b,hi:b,p};}
+  function gate(truth,reps,R){
+    const d=measure(R,truth,reps),e=[boot(d.a.map(r=>r.ttft),d.b.map(r=>r.ttft),R),boot(d.a.map(r=>r.lat),d.b.map(r=>r.lat),R),welch(d.a.map(r=>r.tps),d.b.map(r=>r.tps)),paired(d.pa,d.pb,R)];
+    /* Holm correction inside the performance family */
+    const perf=[0,1,2].sort((i,j)=>e[i].p-e[j].p);let run=0;perf.forEach((i,k)=>{run=Math.max(run,Math.min(1,e[i].p*(3-k)));e[i].adj=run;});e[3].adj=e[3].p;
+    let level=0;const rows=METRICS.map(([,label,warn,crit,dir],i)=>{const pct=x=>i===3?x*100:(Math.exp(x)-1)*100,x={label,warn,crit,dir,v:pct(e[i].eff),lo:pct(e[i].lo),hi:pct(e[i].hi)},harm=dir*x.v,sure=e[i].adj<.05&&(dir>0?x.lo:-x.hi)>0;
+      x.state=harm>warn?(sure?(harm>crit?'Critical':'Warning'):'Inconclusive'):(-harm>warn&&(dir>0?x.hi<0:x.lo>0)?'Better':'OK');level=Math.max(level,{Critical:2,Warning:1,Inconclusive:1}[x.state]||0);return x;});
+    const naive=Math.abs(mean(d.b.map(r=>quant(r.lat,.95)))/mean(d.a.map(r=>quant(r.lat,.95)))-1);
+    return{rows,level,naive:mean(d.b.map(r=>quant(r.lat,.95)))/mean(d.a.map(r=>quant(r.lat,.95)))-1>.15,drift:naive};
+  }
+  const LO=-60,HI=160,at=v=>clamp((v-LO)/(HI-LO)*100,0,100);
+  function draw(g){
+    id('io-rows').replaceChildren(...g.rows.map(x=>H('div',{class:'io-row'},H('b',null,x.label),H('span',{class:'io-axis','aria-hidden':'true'},H('em',{style:`left:${at(0)}%`}),H('em',{class:'lim',style:`left:${at(x.dir*x.warn)}%`}),H('em',{class:'lim c',style:`left:${at(x.dir*x.crit)}%`}),H('i',{class:x.state==='Critical'||x.state==='Warning'?'bad':'',style:`left:${at(x.lo)}%;width:${Math.max(.6,at(x.hi)-at(x.lo))}%`}),H('u',{style:`left:${at(x.v)}%`})),H('small',null,(x.v>=0?'+':'')+x.v.toFixed(1)+(x.label[0]==='C'?' pts':'%')),H('strong',{class:/Crit|Warn/.test(x.state)?'bad':''},x.state))));
+    const v=id('io-verdict');v.textContent=['Pass','Warning','Blocked'][g.level];v.className='io-v l'+g.level;
+  }
+  const reps=id('io-reps');reps.oninput=()=>id('io-n').textContent=reps.value+' runs each';
+  id('io-run').onclick=()=>{const g=gate(TRUTH[pick],+reps.value,rng(seed+=17));draw(g);id('io-note').textContent='The truth in this simulation: '+TRUTH[pick].name.toLowerCase().replace('int4','INT4')+'.'+(g.rows.some(r=>r.state==='Inconclusive')?' One change crosses a limit but could be noise, so the gate asks for more runs.':'');};
+  id('io-many').onclick=async e=>{const b=e.currentTarget;b.disabled=true;let naive=0,held=0;const N=60,r=+reps.value;
+    for(let i=0;i<N;i++){const g=gate(TRUTH[0],r,rng(900+i+seed));naive+=g.naive;held+=g.level===2;if(i%4===3){id('io-note').textContent='Comparing identical builds: '+(i+1)+' of '+N+'.';await new Promise(r=>setTimeout(r,0));}}
+    seed+=61;id('io-note').textContent=N+' comparisons of two identical builds, '+r+' runs each. Comparing average p95 raised '+naive+' false '+(naive===1?'alarm':'alarms')+'. The gate blocked '+held+'.';b.disabled=false;};
+  seg('io-pick',i=>{pick=i;id('io-run').click();});id('io-run').click();
+});
+
+/* ================= SCENESEEK: three signals, rank fusion and a second look, over a twelve-shot film ================= */
+opened('demo-sceneseek',()=>{
+  /* [seconds, what the frame shows, line of dialogue, what you hear, backdrop, shapes] */
+  const SHOTS=[
+    [0,9,'lighthouse night sea','','wave wind','midnight',['moon','sea','tower']],
+    [9,17,'keeper man lamp stairs','The light has never gone out. Not once.','footstep','ink',['man','lamp']],
+    [17,26,'girl boat sea','Is anyone out there?','wave','midnight',['sea','boat','girl']],
+    [26,38,'storm lightning sea boat','','thunder wind wave','ink',['bolt','sea','boat']],
+    [38,47,'keeper man window','Something is wrong with the water.','thunder','olive',['man','window']],
+    [47,58,'girl boat rock wreck','','scream crash wave','midnight',['sea','rock','boat']],
+    [58,66,'keeper man door storm','Hold on to the rope!','wind shout','ochre',['door','man']],
+    [66,77,'girl man rope beach','You came back for me.','wave','ochre',['girl','man','sea']],
+    [77,88,'fire kitchen girl blanket','I left my brother on the boat.','fire crackle','orange',['fire','girl']],
+    [88,97,'letter table lamp','','silence clock','olive',['letter','lamp']],
+    [97,109,'dog beach morning','','bark wave','bone',['sun','sea','dog']],
+    [109,120,'lighthouse morning girl man','The light never went out.','music bird','bone',['sun','tower','girl','man']]];
+  const WORDS={woman:'girl',child:'girl',kid:'girl',she:'girl',ship:'boat',ocean:'sea',water:'sea',waves:'wave',keeper:'keeper',he:'man',storms:'storm',lightning:'storm',thunderstorm:'storm',dogs:'dog',puppy:'dog',barks:'bark',barking:'bark',burning:'fire',flames:'fire',fireplace:'fire',note:'letter',tower:'lighthouse',stormy:'storm',sunrise:'morning',dawn:'morning',shore:'beach',screaming:'scream',screams:'scream',shipwreck:'wreck',lights:'light',thunder:'thunder',crashes:'crash',dragon:'dragon',sibling:'brother',returned:'back',saved:'back',lamps:'lamp',music:'music'};
+  const STOP=new Set('a an the of in on at is are was were to and with by from that when where someone somebody says said say hear hears sound sounds scene near end beginning start film movie first last time it its this i my me you for out something anyone one not has have no never once about during alone'.split(' '));
+  const terms=s=>[...new Set((s.toLowerCase().match(/[a-z]+/g)||[]).filter(t=>!STOP.has(t)).map(t=>WORDS[t]||t))];
+  const DOC=SHOTS.map(s=>({v:terms(s[2]),d:terms(s[3]),s:terms(s[4])}));
+  /* weights, calibration and rank constant tuned in the repo: backend/sceneseek/tuned.json */
+  const PROFILE={base:{visual:1,dialogue:.2,sound:.25},dialogue:{visual:.35,dialogue:1,sound:.1},sound:{visual:1,dialogue:.15,sound:1},mixed:{visual:.7,dialogue:.8,sound:.7}};
+  const CAL={visual:[.115,60,.2],dialogue:[.68,45,.02],sound:[.28,20,.2]},LIST={visual:1,dialogue:.8,sound:1},K=150,FLOOR=.2,NOMATCH=.54,LEN=120;
+  const strength=(n,x)=>1/(1+Math.exp(-CAL[n][1]*(x-CAL[n][0])));
+  const SIM={visual:c=>.05+.2*c,dialogue:c=>.56+.25*c,sound:c=>.1+.5*c};
+  const NAMES={visual:'Picture',dialogue:'Dialogue',sound:'Sound'};
+  const cos=(q,d)=>q.length&&d.length?q.filter(t=>d.includes(t)).length/Math.sqrt(q.length*d.length):0;
+  function parse(raw){
+    let t=raw.trim(),zone=null;
+    for(const [re,z] of [[/\b(near|at|towards?)?\s*the\s+(beginning|start)\b/i,[0,.34]],[/\b(near|at|towards?)?\s*the\s+(very\s+)?end\b/i,[.7,1]]])if(re.test(t)){zone=z;t=t.replace(re,'');}
+    const say=/["“”]|\b(says?|said|asks?|tells?|talks? about|line)\b/i.test(t),line=/\b(i|you|my|your|we)\b/i.test(t),snd=/\b(sounds?|hear|noise|thunder|scream\w*|bark\w*|music|crackl\w*)\b/i.test(t);
+    return{terms:terms(t),zone,cue:say&&snd?'mixed':say||line&&!snd?'dialogue':snd?'sound':'base'};
+  }
+  const pic={moon:'<circle cx="74" cy="13" r="7" fill="#EFE6D2"/>',sun:'<circle cx="74" cy="16" r="9" fill="#D85A26"/>',sea:'<path d="M0 42q8-6 16 0t16 0 16 0 16 0 16 0 16 0V54H0Z" fill="#2E4A5C" stroke="#EFE6D2" stroke-width="1.5"/>',tower:'<path d="M20 46l4-30h10l4 30Z" fill="#D85A26"/><path d="M22 16h14l-3-7h-8Z" fill="#141210"/>',man:'<circle cx="58" cy="20" r="6" fill="#C27A1F" stroke="#141210"/><path d="M48 54q0-26 10-26t10 26Z" fill="#5E5A3E" stroke="#EFE6D2"/>',girl:'<circle cx="40" cy="27" r="5" fill="#EFE6D2" stroke="#141210"/><path d="M31 54l9-21 9 21Z" fill="#D85A26" stroke="#141210"/>',boat:'<path d="M26 38h38l-7 10H33Z" fill="#141210" stroke="#EFE6D2"/><path d="M45 37V16l14 19Z" fill="#EFE6D2"/>',bolt:'<path d="M62 0L48 22h9L50 40l20-24H60L70 0Z" fill="#C27A1F"/>',lamp:'<path d="M22 54V30M14 30h16l-4-13h-8Z" stroke="#EFE6D2" stroke-width="2" fill="#C27A1F"/>',window:'<path d="M12 8h24v28H12ZM24 8v28M12 22h24" fill="#2E4A5C" stroke="#EFE6D2" stroke-width="2"/>',rock:'<path d="M60 48l10-24 10 8 10 16Z" fill="#5E5A3E" stroke="#EFE6D2"/>',door:'<path d="M14 8h24v46H14Z" fill="#141210"/><circle cx="33" cy="32" r="2" fill="#EFE6D2"/>',fire:'<path d="M60 52q-16-12-4-26 1 7 6 8 0-12 8-20-1 12 6 20t-4 18Z" fill="#EFE6D2" stroke="#141210"/>',letter:'<path d="M46 22h32v22H46Zl16 13 16-13" fill="#EFE6D2" stroke="#141210" stroke-width="1.5"/>',dog:'<path d="M34 46V34h22l6-8 8 4-3 5v11h-5v-7H40v7Z" fill="#141210"/>'};
+  const BACK={midnight:'#2E4A5C',ink:'#141210',olive:'#5E5A3E',ochre:'#C27A1F',orange:'#D85A26',bone:'#EFE6D2'};
+  const frame=i=>{const s=S('svg',{viewBox:'0 0 96 54','aria-hidden':'true'});s.innerHTML=`<rect width="96" height="54" fill="${BACK[SHOTS[i][5]]}"/>`+SHOTS[i][6].map(k=>pic[k]).join('');return s;};
+  const clock=s=>'0'+(s/60|0)+':'+String(s%60).padStart(2,'0');
+  let looked=false,result=null;
+  function play(i){
+    const s=SHOTS[i];id('sk-head').style.left=(s[0]+.6)/LEN*100+'%';id('sk-frame').replaceChildren(frame(i));
+    id('sk-cap').replaceChildren(H('b',null,clock(s[0])),s[3]?' “'+s[3]+'”':' No dialogue.',H('span',null,'You hear: '+s[4].split(' ').join(', ')+'.'));
+    [...id('sk-strip').children].forEach((b,k)=>k<12&&b.setAttribute('aria-pressed',String(k===i)));
+  }
+  function search(){
+    looked=false;const q=parse(id('sk-q').value),w={...PROFILE[q.cue]},score=SHOTS.map(()=>({visual:0,dialogue:0,sound:0}));let trust=0;
+    const top=Math.max(...Object.values(w));
+    for(const n of ['visual','dialogue','sound']){
+      const hits=SHOTS.map((s,i)=>({i,x:SIM[n](cos(q.terms,DOC[i][n[0]]))})).filter(h=>!q.zone||(SHOTS[h.i][0]/LEN>=q.zone[0]&&SHOTS[h.i][1]/LEN<=q.zone[1]+.01)).sort((a,b)=>b.x-a.x||a.i-b.i);
+      if(!hits.length)continue;
+      trust=Math.max(trust,w[n]/top*strength(n,hits[0].x));
+      hits.forEach((h,r)=>{score[h.i][n]=w[n]*LIST[n]*(FLOOR+(1-FLOOR)*strength(n,h.x)*Math.exp((h.x-hits[0].x)/CAL[n][2]))/(K+r+1);});
+    }
+    const max=Object.keys(w).reduce((a,n)=>a+w[n]*LIST[n],0)/(K+1);
+    result={q,trust,none:!q.terms.length||trust<NOMATCH,best:score.map((p,i)=>({i,p,s:(p.visual+p.dialogue+p.sound)/max})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,5)};
+    paint();
+  }
+  function paint(){
+    const r=result;
+    id('sk-hits').replaceChildren(...r.best.slice(0,looked?5:4).map(h=>{const s=SHOTS[h.i],sum=h.p.visual+h.p.dialogue+h.p.sound;
+      return H('li',null,H('button',{type:'button',class:looked?(h.ok?'yes':'no'):'',onclick:()=>play(h.i)},frame(h.i),H('span',null,H('b',null,clock(s[0])+(looked?(h.ok?' · confirmed':' · rejected'):'')),H('small',null,looked&&!h.ok?'Missing: '+h.miss.join(', '):'Found by '+NAMES[Object.keys(h.p).sort((a,b)=>h.p[b]-h.p[a])[0]].toLowerCase()),H('em',{'aria-hidden':'true'},...['visual','dialogue','sound'].map(n=>H('i',{class:n,style:`width:${(h.p[n]/sum*100).toFixed(0)}%`}))))));}));
+    const [a]=r.best,good=looked?a&&a.ok:!r.none;
+    if(good)play(a.i);
+    id('sk-note').textContent=looked?(good?r.best.filter(h=>h.ok).length+' of 5 hold up. The player starts at '+clock(SHOTS[a.i][0])+'.':'None of the five holds up, so the answer is: it isn’t in this film.'):r.none?'Nothing matches well enough to claim a hit. These are only the closest shots.':'Read as a '+({base:'picture',dialogue:'dialogue',sound:'sound',mixed:'mixed'})[r.q.cue]+' question'+(r.q.zone?', limited to that part of the film':'')+'. Best match at '+clock(SHOTS[a.i][0])+'.';
+    id('sk-look').disabled=looked||!r.best.length;
+  }
+  id('sk-look').onclick=()=>{ /* stands in for the vision model: everything asked for has to be there, in the signal the question is about */
+    result.best.forEach(h=>{const d=DOC[h.i],all={base:d.v,dialogue:d.d,sound:[...d.s,...d.v],mixed:[...d.v,...d.d,...d.s]}[result.q.cue];h.miss=result.q.terms.filter(t=>!all.includes(t));h.ok=!h.miss.length&&result.q.terms.length>0;});
+    result.best.sort((a,b)=>b.ok-a.ok||b.s-a.s);looked=true;paint();};
+  id('sk-strip').replaceChildren(...SHOTS.map((s,i)=>H('button',{type:'button',style:`flex:${s[1]-s[0]}`,'aria-label':'Shot '+(i+1)+', '+clock(s[0])+', '+s[2],'aria-pressed':'false',onclick:()=>play(i)},frame(i))),H('i',{id:'sk-head'}));
+  id('sk-try').querySelectorAll('button').forEach(b=>b.onclick=()=>{id('sk-q').value=b.textContent;search();});
+  id('sk-q').oninput=search;search();
+});
+
+/* ================= TRACELM: a gated linear recurrence whose state is kept as one buffer per paragraph ================= */
+opened('demo-tracelm',()=>{
+  const D=48;
+  const DOC=[
+    ['The agreement with Borealis Systems lasts 18 months.',[['term','18 months']],'The monthly fee is ₹4,00,000.',[['fee','₹4,00,000']]],
+    ['Either side may leave with 60 days of notice.',[['notice','60 days']],'Disputes are heard in Chennai.',[['court','Chennai']]],
+    ['Uptime is measured weekly and must reach 99.5%.',[['uptime','99.5%']],'The contact is Priya Raman.',[['contact','Priya Raman']]],
+    ['Amendment 1 extends the term to 24 months.',[['term','24 months']],'It also moves disputes to Singapore.',[['court','Singapore']]]];
+  const ASK=[['How long does it last?','term'],['Where are disputes heard?','court'],['How much notice?','notice'],['Who is the contact?','contact']];
+  const unit=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);const r=rng(h),v=Float32Array.from({length:D},()=>normal(r)),n=Math.hypot(...v);return v.map(x=>x/n);};
+  const words=DOC.flatMap((p,c)=>[[p[0],p[1]],[p[2],p[3]]].flatMap(([line,f])=>{const w=line.split(' ');return w.map((t,i)=>({t,c,fact:i===w.length-1?f[0]:null}));}));
+  const values=[...new Set(DOC.flatMap(p=>[p[1][0][1],p[3][0][1]]))].map(v=>[v,unit('v:'+v)]);
+  let S1,B,err,read=0,ask=0,run=0;const gone=new Set();
+  function reset(){S1=new Float32Array(D*D);B=DOC.map(()=>new Float32Array(D*D));read=0;err=0;}
+  /* S = a * S + k'v, and the same update on every paragraph's own buffer */
+  function token(w){
+    const g=unit('a:'+w.t),a=g.map(x=>.985+.012*Math.tanh(x*6));let k,v,gain;
+    if(w.fact){k=unit('k:'+w.fact[0]);v=values.find(x=>x[0]===w.fact[1])[1];gain=1;}else{k=unit('n:'+w.t);v=unit('m:'+w.t);gain=.12;}
+    for(let i=0;i<D;i++)for(let j=0;j<D;j++){const n=i*D+j,add=gain*k[i]*v[j];S1[n]=a[i]*S1[n]+add;B.forEach((b,c)=>{b[n]=a[i]*b[n]+(c===w.c?add:0);});}
+    let m=0;for(let n=0;n<D*D;n++){let s=0;for(const b of B)s+=b[n];m=Math.max(m,Math.abs(s-S1[n]));}err=Math.max(err,m);read++;
+  }
+  const query=(M,key)=>{const q=unit('k:'+key),o=new Float32Array(D);for(let i=0;i<D;i++)for(let j=0;j<D;j++)o[j]+=q[i]*M[i*D+j];return o;};
+  const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+  const canvas=id('tl-grid');
+  function grid(){ /* each cell is a 2 by 2 block of the state, coloured by the paragraph that holds most of it */
+    const c=canvas.getContext('2d'),n=D/2,css=getComputedStyle(canvas),col=['--c2','--c1','--p-cc','--fg-2'].map(k=>css.getPropertyValue(k).trim());canvas.width=canvas.height=n*12;
+    for(let y=0;y<n;y++)for(let x=0;x<n;x++){const m=B.map((b,k)=>{if(gone.has(k))return 0;let s=0;for(const [dy,dx] of [[0,0],[0,1],[1,0],[1,1]])s+=Math.abs(b[(y*2+dy)*D+x*2+dx]);return s;}),hi=Math.max(...m),k=m.indexOf(hi);c.globalAlpha=clamp(hi*14,0,1);c.fillStyle=col[k];c.fillRect(x*12,y*12,11,11);}
+  }
+  function answer(){
+    const key=ASK[ask][1],M=Float32Array.from(S1,(x,n)=>{let s=x;gone.forEach(c=>s-=B[c][n]);return s;}),o=query(M,key),ranked=values.map(([v,e])=>[v,dot(o,e),e]).sort((a,b)=>b[1]-a[1]),[v,score,e]=ranked[0],known=score>.3;
+    const share=B.map((b,c)=>gone.has(c)?0:Math.max(0,dot(query(b,key),e))),sum=share.reduce((a,b)=>a+b,0)||1;
+    id('tl-answer').textContent=read<words.length?'…':known?v:'Not in memory';
+    const first=(()=>{const f=query(S1,key);return values.map(([v,e])=>[v,dot(f,e)]).sort((a,b)=>b[1]-a[1])[0][0];})();
+    id('tl-doc').querySelectorAll('li').forEach((li,c)=>{const p=known?share[c]/sum:0;li.classList.toggle('src',p>.5&&read===words.length);li.classList.toggle('gone',gone.has(c));li.querySelector('.tl-share i').style.width=(read<words.length?0:p*100)+'%';const b=li.querySelector('button');b.setAttribute('aria-pressed',String(gone.has(c)));b.textContent=gone.has(c)?'Put back':'Forget';b.disabled=read<words.length;});
+    if(read<words.length)return;
+    const top=share.indexOf(Math.max(...share));
+    id('tl-note').textContent=!known?'Every paragraph that held this is gone, and the model has nothing to guess from.':gone.size&&v!==first?'The answer changed from '+first+' to '+v+'. The older paragraph was still in memory underneath.':'Paragraph '+(top+1)+' wrote '+Math.round(share[top]/sum*100)+'% of this answer.'+(gone.size?' Forgetting the others didn’t change it.':' Forget it and ask again.');
+  }
+  function stats(){id('tl-err').textContent=err?err.toExponential(1):'0';id('tl-read').textContent=read+' of '+words.length+' words';}
+  id('tl-doc').replaceChildren(...DOC.map((p,c)=>H('li',{class:'c'+c},H('p',null,H('b',null,'¶'+(c+1)),' ',...[p[0],p[2]].flatMap(l=>l.split(' ')).map(t=>H('span',null,t+' '))),H('div',{class:'tl-share','aria-hidden':'true'},H('i')),H('button',{type:'button',class:'btn','aria-label':'Forget paragraph '+(c+1),onclick:()=>{gone.has(c)?gone.delete(c):gone.add(c);grid();answer();}},'Forget'))));
+  const spans=[...id('tl-doc').querySelectorAll('p span')];
+  async function go(){
+    const my=++run;gone.clear();reset();spans.forEach(s=>s.classList.remove('read'));answer();id('tl-note').textContent='Reading.';
+    for(const [i,w] of words.entries()){token(w);spans[i].classList.add('read');if(!RM&&i%2){grid();stats();await wait(55);if(my!==run)return;}}
+    grid();stats();answer();
+  }
+  seg('tl-ask',i=>{ask=i;if(read===words.length)answer();});id('tl-go').onclick=go;
+  new MutationObserver(grid).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});go();
+});
+
+/* ================= NEUROFORGE: route, verify, train a real (tiny) model, and promote it only if it earns it ================= */
+opened('demo-neuroforge',()=>{
+  const OPS=[['addition','+',(a,b)=>a+b],['subtraction','-',(a,b)=>a-b],['multiplication','*',(a,b)=>a*b],['modulo','%',(a,b)=>((a%b)+b)%b],['maximum','max',Math.max]],N=OPS.length;
+  const text=o=>OPS[o][1]==='max'?'max(a, b)':'a '+OPS[o][1]+' b',MIN_RECORDS=8,MIN_ACC=.8,MAX_DROP=.2;
+  const verify=(want,got,R)=>{for(let i=0;i<4;i++){const a=7+i*5+(R()*9|0),b=2+i*2+(R()*3|0);if(OPS[want][2](a,b)!==OPS[got][2](a,b))return false;}return true;};
+  let R,live,past,hist,exp,log,tasks,calls,name,run=0;
+  /* softmax regression on two one-hot inputs: the broken operator and the wanted one */
+  const blank=()=>({v:0,w:Array.from({length:N},()=>Float64Array.from({length:2*N+1},()=>normal(R)*.3))});
+  const feed=(m,bug,want)=>{const z=m.w.map(r=>r[bug]+r[N+want]+r[2*N]),t=Math.max(...z),e=z.map(x=>Math.exp(x-t)),s=e.reduce((a,b)=>a+b);return e.map(x=>x/s);};
+  const say=(m,bug,want)=>{const p=feed(m,bug,want);return p.indexOf(Math.max(...p));};
+  function fit(rows,v){const m={v,w:blank().w};for(let ep=0;ep<160;ep++)for(const[bug,want]of rows){const p=feed(m,bug,want);for(let k=0;k<N;k++){const g=.25*(p[k]-(k===want?1:0));m.w[k][bug]-=g;m.w[k][N+want]-=g;m.w[k][2*N]-=g;}}return m;}
+  const HELD=OPS.flatMap((_,want)=>OPS.map((_,bug)=>[bug,want]).filter(([b,w])=>b!==w));
+  const exam=m=>{const r=rng(99),f=Array(N).fill(0);HELD.forEach(([b,w])=>{if(verify(w,say(m,b,w),r))f[w]++;});return{acc:f.reduce((a,b)=>a+b)/HELD.length,f:f.map(x=>x/(N-1))};};
+  /* the "pareto" strategy in neuroforge/router.py */
+  function route(out){
+    return[['specialist',1.2,.02,.08],['teacher',1.6,4,-.07]].filter(m=>!out.includes(m[0])).map(([m,prior,lat,bonus])=>{const h=hist.filter(x=>x.m===m&&(m==='teacher'||x.v===live.v)),n=h.length,p=(h.filter(x=>x.ok).length+prior)/(n+2);return{m,p,score:p-.055*Math.log1p(lat)+bonus};}).sort((a,b)=>b.score-a.score)[0];
+  }
+  const teacher=want=>R()<.85?want:(want+1+(R()*(N-1)|0))%N;
+  async function batch(){
+    const my=++run;id('nf-run').disabled=id('nf-train').disabled=id('nf-back').disabled=true;
+    for(let i=0;i<12;i++){
+      await wait(170);if(my!==run)return;
+      const want=exp.length<12&&tasks<12?R()*3|0:R()*N|0,bug=(want+1+(R()*(N-1)|0))%N;let tried=[],ok=false,got;tasks++;
+      while(!ok&&tried.length<2){const r=route(tried);got=r.m==='teacher'?teacher(want):say(live,bug,want);ok=verify(want,got,R);hist.push({m:r.m,v:live.v,ok});calls[r.m]++;tried.push(r.m);}
+      if(ok&&!exp.some(e=>e[0]===bug&&e[1]===want))exp.push([bug,want]);
+      log.unshift(['Make '+text(bug)+' do '+OPS[want][0],tried.map((m,k)=>(m==='teacher'?'Teacher':'Specialist')+(k<tried.length-1||!ok?' ✗':' ✓')).join(', '),ok]);paint();
+    }
+    id('nf-note').textContent=live.v?'The specialist now takes most tasks and the large teacher rests.':'Each verified answer became a training example. Train a candidate when you have '+MIN_RECORDS+'.';
+    id('nf-run').disabled=false;paint();
+  }
+  function train(){
+    const next=fit(exp,name),a=exam(live),b=exam(next),fall=live.v?OPS.findIndex((_,k)=>a.f[k]-b.f[k]>MAX_DROP):-1,pass=b.acc>=MIN_ACC&&a.acc-b.acc<=.03&&fall<0,weak=b.f.indexOf(Math.min(...b.f));
+    id('nf-exam').tBodies[0].replaceChildren(...OPS.map((o,k)=>H('tr',null,H('th',{scope:'row'},o[0]),H('td',null,Math.round(a.f[k]*100)+'%'),H('td',{class:b.f[k]<.5?'bad':null},Math.round(b.f[k]*100)+'%'))));
+    id('nf-note').textContent='Candidate '+name+' trained on '+exp.length+' verified answers and scored '+Math.round(b.acc*100)+'% on '+HELD.length+' held-out tasks. '+(pass?'Promoted.':'Rejected, the current model stays. Weakest at '+OPS[weak][0]+(exp.some(e=>e[1]===weak)?'.':', which it has never seen.'));
+    if(pass){past.push(live);live=next;}name++;paint();
+  }
+  function paint(){
+    id('nf-log').replaceChildren(...log.slice(0,5).map(([a,b,ok])=>H('li',null,H('span',null,a),H('b',{class:ok?'':'bad'},b))));
+    const last=log.slice(0,12),t=last.length;
+    facts('nf-stats',[['Live specialist',live.v?'Version '+live.v:'Untrained'],['Verified examples',exp.length],['Tasks run',tasks],['Needed the teacher, last 12',t?last.filter(x=>x[1].includes('Teacher')).length:'–']]);
+    id('nf-train').disabled=exp.length<MIN_RECORDS;id('nf-back').disabled=!past.length;
+  }
+  function reset(){run++;R=rng(5);live=blank();past=[];hist=[];exp=[];log=[];tasks=0;calls={teacher:0,specialist:0};name=1;
+    id('nf-exam').tBodies[0].replaceChildren(...OPS.map(o=>H('tr',null,H('th',{scope:'row'},o[0]),H('td',null,'–'),H('td',null,'–'))));id('nf-run').disabled=false;id('nf-note').textContent='Run some tasks. Nothing is trusted until four test cases agree.';paint();}
+  id('nf-run').onclick=batch;id('nf-train').onclick=train;id('nf-back').onclick=()=>{live=past.pop();id('nf-note').textContent='Rolled back to '+(live.v?'version '+live.v:'the untrained model')+'. Old versions are never overwritten.';paint();};id('nf-reset').onclick=reset;reset();
+});
+
+/* ================= FORMICA: the colony from formica/colony.py and scent.py, with arithmetic in place of the model ================= */
+opened('demo-formica',()=>{
+  const CALLS={frontend:['cart','catalog','checkout','ads','recommend'],checkout:['cart','payment','shipping','email','currency','catalog'],recommend:['catalog'],shipping:['geo'],payment:['fraud','ledger'],cart:['basket'],catalog:['inventory']};
+  const AT={frontend:[220,30],ads:[52,92],recommend:[136,92],catalog:[220,104],checkout:[310,92],cart:[394,104],inventory:[92,166],currency:[176,178],email:[258,178],payment:[338,170],basket:[408,190],shipping:[128,240],fraud:[300,246],ledger:[384,262],geo:[62,290]};
+  const NAMES=Object.keys(AT),UP={};NAMES.forEach(n=>(CALLS[n]||[]).forEach(c=>(UP[c]=UP[c]||[]).push(n)));
+  const ANTS=8,BUDGET=44,WANDER=.15,FADE=.2,MISTAKES=.1,SHARE=[1,.5,.25,.125];
+  let trails=true,frame=0,truth='payment';
+  /* each service has four patches of evidence; only some of them changed when the alarm went off */
+  function outage(where,R){
+    const felt={[where]:1};let edge=[where];
+    while(edge.length){const next=[];edge.forEach(s=>(UP[s]||[]).forEach(c=>{if(!(c in felt)){felt[c]=felt[s]*(.45+R()*.4);next.push(c);}}));edge=next;}
+    const noisy=NAMES.filter(n=>!(n in felt)).sort(()=>R()-.5).slice(0,2),land={};
+    NAMES.forEach(s=>{const f=felt[s]||0,mine=s===where;land[s]=[
+      {kind:'metrics',role:mine?'source':noisy.includes(s)?'source':'normal',smell:mine?1:noisy.includes(s)?.35:0,why:mine?'CPU went from 21% to 94%':'CPU rose for half a minute'},
+      {kind:'metrics',role:f>.15?'victim':'normal',smell:Math.min(1,.3+f),why:'latency went up '+(1+3*f).toFixed(1)+' times'},
+      {kind:'logs',role:mine?'source':f>.15?'victim':'normal',smell:mine?1:.3+f*.6,why:mine?'“worker pool saturated”':'“upstream call timed out”'},
+      {kind:'traces',role:f>.15?'victim':'normal',smell:Math.min(1,.3+f),why:'its calls slowed down'}].sort(()=>R()-.5);});
+    return land;
+  }
+  function* hunt(where,follow,R){
+    const unread=outage(where,R),trail={},ledger={},fought={},duels={},ants=Array.from({length:ANTS},()=>({at:'frontend',mood:''}));let spent=0;
+    const force=c=>c.smell*({source:1,victim:.2}[c.role]||0);
+    const score=s=>{const k={};(ledger[s]||[]).forEach(c=>(k[c.kind]=k[c.kind]||[]).push(force(c)));return Object.values(k).reduce((a,v)=>a+v.sort((x,y)=>y-x).reduce((t,x,i)=>t+x*SHARE[i],0),0)+.15*clamp(duels[s]||0,-2,2);};
+    const board=()=>NAMES.map(s=>[s,score(s)]).sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?-1:1));
+    for(let tick=1;tick<=40&&spent<BUDGET;tick++){
+      for(const s in trail)trail[s]*=1-FADE;
+      const top=board().slice(0,4).filter(x=>x[1]>.3).map(x=>x[0]);let pair=null;
+      for(let i=0;i<top.length&&!pair;i++)for(let j=i+1;j<top.length&&!pair;j++)if((fought[top[i]+top[j]]||0)<2)pair=[top[i],top[j]];
+      const reads=[];
+      for(const a of ants){
+        const near=[...(CALLS[a.at]||[]),...(UP[a.at]||[])];
+        if(R()<WANDER)a.at=NAMES[R()*NAMES.length|0];
+        else if(!follow)a.at=[a.at,...near][R()*(near.length+1)|0];
+        else{const o=[a.at,...near],w=o.map(s=>(.2+(trail[s]||0))*(.1+unread[s].length/4)*(a.mood==='victim'&&(CALLS[a.at]||[]).includes(s)?3:1));let r=R()*w.reduce((x,y)=>x+y,0);a.at=o.find((_,i)=>(r-=w[i])<0)||a.at;}
+        if(unread[a.at].length&&spent<BUDGET){spent++;let c=unread[a.at].pop();if(R()<MISTAKES)c={...c,role:['source','victim','normal'][R()*3|0],smell:(1+R()*7|0)/9,why:'misread the evidence'};
+          a.mood=c.role;(ledger[a.at]=ledger[a.at]||[]).push(c);if(force(c))trail[a.at]=(trail[a.at]||0)+force(c);reads.push([a.at,c]);}
+      }
+      if(pair&&spent<BUDGET){spent++;fought[pair[0]+pair[1]]=(fought[pair[0]+pair[1]]||0)+1;const heat=s=>Math.max(0,...(ledger[s]||[]).filter(c=>c.role==='source').map(c=>c.smell)),h=[heat(pair[0]),heat(pair[1])];
+        if(R()<MISTAKES)h.reverse();if(h[0]!==h[1]){const[w,l]=h[0]>h[1]?pair:[pair[1],pair[0]];duels[w]=(duels[w]||0)+1;duels[l]=(duels[l]||0)-1;trail[w]=(trail[w]||0)+.5;trail[l]=(trail[l]||0)*.5;}}
+      yield{tick,ants:ants.map(a=>a.at),trail:{...trail},board:board(),spent,reads,ledger};
+      if(!NAMES.some(s=>unread[s].length)&&!pair)break;
+    }
+  }
+  const svg=id('fm-farm'),tunnels=S('g'),rooms=S('g'),crowd=S('g',{'aria-hidden':'true'}),node={};
+  NAMES.forEach(a=>(CALLS[a]||[]).forEach(b=>tunnels.append(S('line',{x1:AT[a][0],y1:AT[a][1],x2:AT[b][0],y2:AT[b][1]}))));
+  NAMES.forEach(n=>{const g=S('g',{class:'room',tabindex:0,role:'button','aria-label':'Break '+n,transform:`translate(${AT[n].join(' ')})`},S('ellipse',{rx:39,ry:19,class:'halo'}),S('ellipse',{rx:36,ry:16,class:'body'}),S('text',{y:5},n));
+    const hit=()=>start(n);g.onclick=hit;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();hit();}};node[n]=g;rooms.append(g);});
+  const ants=Array.from({length:ANTS},()=>{const c=S('circle',{r:3.4});crowd.append(c);return c;});
+  svg.replaceChildren(tunnels,rooms,crowd);
+  function place(at){at.forEach((s,i)=>{const a=i*2.4,r=i%3;ants[i].style.transform=`translate(${(AT[s][0]+Math.cos(a)*(30+r*6)).toFixed(1)}px,${(AT[s][1]+Math.sin(a)*(14+r*5)).toFixed(1)}px)`;});}
+  function draw(s){
+    place(s.ants);
+    NAMES.forEach(n=>{const k=clamp((s.trail[n]||0)/1.6,0,1);node[n].querySelector('.body').style.fill=`color-mix(in srgb,#141210 ${Math.round(k*100)}%,#EFE6D2)`;node[n].classList.toggle('hot',k>.5);});
+    const max=Math.max(1,s.board[0][1]);
+    id('fm-board').replaceChildren(...s.board.slice(0,4).map(([n,v])=>H('li',null,H('b',null,n),H('span',null,H('i',{style:`width:${clamp(v/max,0,1)*100}%`})),H('small',null,v.toFixed(2)))));
+    facts('fm-stats',[['Round',s.tick],['Patches read',s.spent+' of '+NAMES.length*4]]);
+  }
+  let run=0;
+  async function start(where){
+    truth=where||truth;const my=++run;let last;
+    NAMES.forEach(n=>{node[n].classList.toggle('broken',n===truth);node[n].classList.remove('pick');});
+    id('fm-note').textContent='You broke '+truth+'. The ants don’t know that.';
+    for(const s of hunt(truth,trails,rng(Math.random()*1e9|0))){last=s;draw(s);await wait(620);if(my!==run)return;}
+    const[n]=last.board[0],why=(last.ledger[n]||[]).filter(c=>c.role==='source').sort((a,b)=>b.smell-a.smell)[0];
+    node[n].classList.add('pick');
+    id('fm-note').textContent=(n===truth?'Found it: ':'Wrong this time: the colony blames ')+n+(why?'. Best clue: '+why.why+'.':'.')+(n===truth?'':' It was '+truth+'.');
+  }
+  id('fm-start').onclick=()=>{const o=NAMES.filter(n=>n!=='frontend'&&n!==truth);start(o[Math.random()*o.length|0]);};
+  flip('fm-trail',on=>{trails=!on;start(truth);});
+  id('fm-many').onclick=()=>{
+    run++;const win=[0,0],N=400;
+    for(let i=0;i<N;i++)[true,false].forEach((f,k)=>{const R=rng(i*31+7),w=NAMES[1+(R()*(NAMES.length-1)|0)];let s;for(s of hunt(w,f,R));if(s.board[0][0]===w)win[k]++;});
+    const p=win.map(x=>Math.round(x/N*100));
+    id('fm-note').textContent=N+' made-up outages each: with trails the colony is right '+p[0]+'% of the time, wandering at random '+p[1]+'%. '+(p[0]-p[1]>=5?'On this map the scent earns its keep.':p[0]>=p[1]?'On a map this small the trails barely help.':'On a map this small the trails don’t help.');
+  };
+  start('payment');
+});
+
+/* ================= ONECATALOG: real candidate pairs and scores from the repo's fictional catalogs ================= */
+opened('demo-onecatalog',()=>{
+  const DATA={"pairs":[["A-00007","B-00008",0.96,0,0.02],["A-00022","B-00023",0.957,0,0.51],["A-00017","B-00018",0.995,0,0.95],["A-00234","B-00264",0.997,1,1.0],["A-00234","B-00235",0.997,1,1.0],["A-00376","B-00404",0.579,0,1.0],["A-00232","B-00206",0.408,0,1.0]],"rec":[["A-00007","Moonfish",2023,89,"Animation","Nora Haddad",[2,7,24,54,63,76,106,142,150,158,163,182,190,216,222,227]],["A-00017","A House of Rain",2008,118,"Drama / Thriller","Kei Mori",[3,12,18,27,32,43,55,69,79,107,114,146,148,165,170,175,184,198,210,219,229,233,244]],["A-00022","Paper Lanterns",1987,132,"Animation","Noah Silva",[2,3,7,17,24,95,98,102,110,113,121,132,143,160,166,200,201,219,242]],["A-00232","Lost Lake",1998,91,"Drama","Mira Sen",[5,17,32,39,42,52,65,70,84,89,146,168,170,176,182,184,192,205,210,228,229,238,239,241,253,258]],["A-00234","Little Hotel",2010,86,"Science fiction","Asha Bell",[17,25,27,40,61,70,78,86,98,108,119,132,136,149,151,156,160,162,168,169,181,186,202,235,246]],["A-00376","Fading Village",2000,83,"Thriller","Luca Finch",[9,40,42,47,52,60,61,66,67,71,76,87,91,95,100,113,117,120,122,128,141,143,146,167,172,179,192,193,202,217,223,226,227,234,244,245]],["B-00008","Poisson de lune",2023,88,"Animation","",[11,13,33,35,41,62,68,75,109,110,120,134,148,156,173,224,249]],["B-00018","House of Rain",null,123,"Drama / Thriller","Kei Mori",[13,16,32,35,41,43,45,46,53,68,97,100,131,140,146,162,177,189,205,206,212,222,228,234]],["B-00023","Lanternes de papier",1987,127,"Animation","Noah Silva",[1,21,22,24,82,84,90,95,102,106,107,120,124,126,156,158,201,216,224,230,249,253]],["B-00206","Lost Lake",1984,124,"Drama","",[13,25,32,34,37,43,46,70,88,90,93,108,120,126,131,134,140,165,174,177,178,187,191,201,212,215,216,222,228,231,234,243,245,248,253,255,258]],["B-00235","Little Hotel",2009,87,"Science fiction","Asha Bell",[10,14,20,23,27,41,44,57,62,70,72,81,94,98,131,150,151,152,159,160,168,183,206,208,212,215,224,230,235,251]],["B-00264","Little Hotel",2010,87,"Science fiction","Ravi Nair",[5,18,23,34,43,45,46,55,58,82,86,96,98,117,120,125,129,140,150,156,157,160,173,174,182,194,230,243,251]],["B-00404","FADING · VILLAGE",2009,107,"Thriller","Amir Patel",[5,20,34,39,55,60,67,68,69,73,80,87,92,112,113,120,154,179,180,190,201,223,232,234,245,254]],["A-00216","Impossible Constellation",1998,136,"Thriller","Anya Park",[5,9,10,11,20,43,49,55,60,67,68,69,70,72,73,76,85,86,87,111,113,117,122,128,134,144,154,158,159,164,167,169,172,179,181,185,192,193,211,215,217,221,226,232,234,244,245,246,247]],["A-00077","Sunday Song",1980,126,"Science fiction / Animation","Eli Chen",[4,7,25,26,27,30,32,40,44,49,51,55,63,68,76,79,80,98,99,117,125,135,143,144,149,151,152,158,159,169,181,185,186,187,194,196,200,202,207,233,246,251,253]],["A-00195","Invisible Road",2012,108,"Drama / Thriller","Ravi Nair",[7,27,32,34,36,37,38,43,54,61,98,102,105,108,114,115,120,130,134,139,145,152,161,162,165,170,175,177,190,193,203,205,208,214,219,228,229,235,238,239,248,253]],["A-00390","Silver House",2012,139,"Thriller / Science fiction","Asha Bell",[4,5,10,11,20,21,30,42,48,55,66,67,69,72,80,86,87,102,113,117,123,128,147,161,167,172,179,185,190,192,193,202,217,223,225,226,232,233,238,247,248]],["A-00247","Silent Postcard",2015,125,"Drama","Ivo Moretti",[3,10,17,19,23,32,34,36,38,39,40,42,43,55,70,88,93,100,107,108,116,139,144,146,147,148,152,175,176,181,184,190,201,228,229,238,239,251,253,258]],["A-00074","Empty Island",1981,123,"Documentary / Thriller","Lea Martin",[6,8,12,15,20,29,47,48,60,64,72,78,79,94,98,100,103,106,115,122,141,151,153,162,174,175,179,186,196,204,213,218,222,227,229,252,255]],["A-00143","Hidden Island",2019,139,"Science fiction","Omar Laurent",[5,18,23,25,26,40,44,48,51,72,87,89,94,98,99,108,117,120,125,134,136,137,152,156,159,168,169,184,187,199,202,222,231,234,235,251,260]],["A-00104","Little Road",1983,95,"Science fiction","Kei Mori",[1,3,8,18,20,26,29,30,36,40,44,48,71,84,89,103,117,128,136,144,151,156,157,159,160,168,169,175,196,199,200,202,207,232,251,260]],["A-00192","Lost Camera",2019,83,"Thriller","Anya Park",[1,5,9,11,30,38,39,47,48,52,60,63,66,68,69,73,102,108,113,117,122,127,134,141,152,158,167,177,185,192,202,204,221,226,234]],["A-00003","Wavelength",2016,103,"Science fiction","Mira Sen",[8,23,25,27,28,29,30,34,36,61,72,79,102,108,112,116,125,129,136,151,152,156,165,186,187,194,202,207,208,215,230,245,251,260]],["A-00207","Sunday Library",2012,121,"Science fiction","Nora Haddad",[5,7,8,23,24,26,28,29,34,40,48,71,72,78,79,86,89,91,102,108,125,129,137,149,156,160,163,168,174,182,202,208,251,258]],["A-00332","Crimson Orchard",2012,119,"Science fiction / Drama","Eli Chen",[25,30,36,40,48,51,63,71,79,94,98,99,108,121,136,137,149,151,152,156,160,163,168,174,179,185,193,194,199,210,231,237,239,254]],["A-00344","Sunday Forest",1987,118,"Science fiction","Asha Bell",[18,19,20,27,30,48,61,69,76,79,89,94,95,128,129,150,151,163,166,181,185,188,196,199,202,207,208,211,215,235,239,246,254,260]],["A-00395","Secret Harbour",2015,83,"Science fiction","Rina Das",[23,24,28,36,48,70,78,86,87,89,94,102,108,134,156,159,161,169,174,179,182,185,186,187,195,200,208,209,226,227,230,235,246,254]],["A-00033","After the Signal",1987,103,"Science fiction","Ravi Nair",[5,8,28,29,30,38,40,44,60,61,64,78,79,86,117,125,136,143,156,157,169,174,181,184,186,194,202,215,223,231,254,259,260]],["A-00098","Silent Song",2008,134,"Thriller / Science fiction","Anya Park",[9,10,11,22,25,40,60,66,68,73,76,78,80,85,98,110,113,114,115,120,159,166,169,172,177,185,192,196,202,217,226,232,244]]]};
+  const REC=new Map(DATA.rec.map(r=>[r[0],{id:r[0],title:r[1],year:r[2],min:r[3],genre:r[4],by:r[5],seen:new Set(r[6])}]));
+  const SAME=new Set([0,1,2,4]);/* the answer key that ships with the generated data */
+  let at=0,merged,audit,tried;
+  const svc=r=>r.id[0]==='A'?'Service A':'Service B';
+  const root=r=>merged.find(m=>m.includes(r))||[r];
+  const viewers=ids=>new Set(ids.flatMap(i=>[...REC.get(i).seen]));
+  /* item-to-item: how much two audiences overlap, over whatever the catalog currently calls one title */
+  function near(ids){
+    const a=viewers(ids),done=new Set(),out=[];
+    for(const r of REC.keys()){const c=root(r);if(done.has(c[0])||c.includes(ids[0]))continue;done.add(c[0]);const b=viewers(c);let n=0;a.forEach(v=>{if(b.has(v))n++;});out.push([c,n/Math.sqrt(a.size*b.size),n]);}
+    return out.sort((x,y)=>y[1]-x[1]).slice(0,4);
+  }
+  function card(r){return H('div',null,H('small',null,svc(r)),H('b',null,r.title),H('span',null,[r.year??'Year missing',r.min+' min',r.genre].join(' · ')),H('span',null,r.by?'Directed by '+r.by:'Director missing'),H('em',null,r.seen.size+' viewers'));}
+  const say=t=>id('oc-note').textContent=t;
+  function paint(){
+    const[a,b,score,rule,sim]=DATA.pairs[at],A=REC.get(a),B=REC.get(b),on=merged.some(m=>m.includes(a)&&m.includes(b)),clash=!on&&merged.find(m=>m.includes(a)||m.includes(b));
+    id('oc-pair').replaceChildren(card(A),card(B));
+    facts('oc-facts',[['Model score',score.toFixed(2)],['Title similarity',Math.round(sim*100)+'%'],['Simple rule says',rule?'Same film':'Different']]);
+    const ids=on?[a,b]:[a];
+    id('oc-who').textContent=on?viewers(ids).size+' viewers, one history':A.seen.size+' and '+B.seen.size+' viewers, kept apart';
+    id('oc-recs').replaceChildren(...near(ids).map(([c,s,n])=>H('li',null,H('b',null,REC.get(c[0]).title),H('span',null,n+' shared, '+(c.length>1?'merged':'service '+c[0][0])))));
+    id('oc-merge').disabled=on||!!clash;id('oc-undo').disabled=!merged.length;
+    id('oc-audit').replaceChildren(...audit.slice(-3).reverse().map(t=>H('li',null,t)));
+    [...id('oc-list').children].forEach((x,i)=>{x.setAttribute('aria-pressed',String(i===at));const p=DATA.pairs[i];x.lastChild.textContent=merged.some(m=>m.includes(p[0])&&m.includes(p[1]))?'Merged':tried.has(i)?'Rejected':'';});
+    return clash;
+  }
+  function open(i){at=i;const clash=paint();say(clash?'Blocked: one of these is already linked to another record. A film can have one match per service.':'Same film or not? You decide.');}
+  id('oc-list').replaceChildren(...DATA.pairs.map((p,i)=>H('button',{type:'button',onclick:()=>open(i)},H('b',null,REC.get(p[0]).title),H('span',null,REC.get(p[1]).title+(REC.get(p[1]).year?' ('+REC.get(p[1]).year+')':'')),H('i'))));
+  id('oc-merge').onclick=()=>{const[a,b]=DATA.pairs[at];merged.push([a,b]);tried.delete(at);audit.push('Merged '+a+' and '+b);paint();say('Linked. Both source records are untouched, and '+viewers([a,b]).size+' viewers now count toward one title.');};
+  id('oc-reject').onclick=()=>{const[a,b]=DATA.pairs[at],k=merged.findIndex(m=>m.includes(a)&&m.includes(b));if(k>=0)merged.splice(k,1);tried.add(at);audit.push('Rejected '+a+' and '+b);paint();say('Kept as two films.');};
+  id('oc-undo').onclick=()=>{const m=merged.pop();audit.push('Undid '+m.join(' and '));paint();say('Undone. Each record has its own history back.');};
+  id('oc-key').onclick=()=>{const good=DATA.pairs.map((p,i)=>merged.some(m=>m.includes(p[0])&&m.includes(p[1]))===SAME.has(i)),wrong=good.findIndex(x=>!x);say(good.filter(Boolean).length+' of '+good.length+' pairs are right.'+(wrong>=0?' Look again at '+REC.get(DATA.pairs[wrong][0]).title+(SAME.has(wrong)?': it is one film under two names.':': those are two different films.'):' You matched the answer key.'));};
+  merged=[];audit=[];tried=new Set();open(0);
+});
 })();
 
 /* ---------- projects explorer: every project on a rail by category, one open at a time ---------- */
